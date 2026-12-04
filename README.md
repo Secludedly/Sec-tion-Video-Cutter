@@ -1,8 +1,14 @@
-# Sec(tion) Video Cutter 1.0.0 — By Secludedly
+# Sec(tion) Video Cutter 1.0.0
 
-A lossless (no re-encoding) video cutter for Windows. It is a modern rebuild of the idea behind
-FameRing "Smart Cutter for DV and DVB": seek to any frame, mark the parts to keep or remove, and
-write them into a new file with the original video/audio data copied bit-for-bit.
+- A lossless (no re-encoding) video cutter for Windows. 
+- It is a modern rebuild of FameRing's powerful "Smart Cutter for DV and DVB."
+- Reverse engineered with REA & rebuilt with Claude Code.
+- Seek to any frame, mark the parts to keep or remove, then write to a new file.
+- Keeps all original video/audio/subtitle data, copied bit-for-bit.
+- **NO ENCODING, SUPPORTS ALL VIDEO CODECS/FORMATS**
+
+## Original REA Content
+- Included in the ".DECOMPILED_REA_SOURCE" folder so you can build your own version.
 
 ## Running
 
