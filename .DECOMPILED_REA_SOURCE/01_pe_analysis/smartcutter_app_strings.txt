@@ -1,0 +1,2116 @@
+0189a7c0 A Noise gate audio filter
+0189a7dd A Anders
+0189a800 A [hrtf] Memory allocation error.
+0189a824 A [hrtf] Unable to design low-pass filter.
+0189a850 A [hrtf] ERROR: Sampling rate is not 48000 Hz (%d)!
+0189a888 A [hrtf] Mode is neither 'm', 's', nor '0' (%c).
+0189a8c0 A [hrtf] Using HRTF to mix %s discrete surround into L, R channels
+0189a904 A [hrtf] Using HRTF to mix stereo into L, R channels
+0189a93c A [hrtf] Using active matrix to decode 2 channel input, HRTF to mix %s matrix surround into L, R channels
+0189a9a5 A [hrtf] bogus decode_mode: %d
+0189a9c4 A [hrtf] Using active matrix to decode rear center channel
+0189a9fe A HRTF Headphone
+0189aab1 A #X=3G
+0189ae54 A i$.;m
+0189ae7e A %=p`B
+0189b1a6 A r;f5i;I
+0189b2a0 A j)&<$
+0189b45f A <+)'>
+0189b573 A ;rL-<
+0189b687 A ?ffffff
+0189b6c0 A Simple karaoke/voice-removal audio filter
+0189b6ea A karaoke
+0189b6f2 A Reynaldo H. Verdejo Pinochet
+0189b710 A ffffff
+0189b720 A ac3_fixed
+0189b72c A Audio LAVC, couldn't find encoder for codec %s.
+0189b760 A Audio LAVC, couldn't allocate context!
+0189b788 A [libaf] Reallocating memory in module %s, old len = %i, new len = %i
+0189b7d0 A [libaf] Could not allocate memory 
+0189b7f4 A avcodec_encode_audio got %d, pending %d.
+0189b820 A play return size %d, pending %d
+0189b844 A af_lavcac3enc reinit: %d, %d, %f, %d.
+0189b870 A Couldn't open codec %s, br=%d.
+0189b890 A af_lavcac3enc cmdline: %s.
+0189b8ac A %d:%d:%d
+0189b8b8 A af_lavcac3enc config spdif:%d, bitrate:%d, minchnum:%d.
+0189b8f4 A af_lavcac3enc unable set unsupported bitrate %d, use default bitrate (check manpage to see supported bitrates).
+0189b968 A runtime encode to ac3 using libavcodec
+0189b98f A lavcac3enc
+0189b99a A Ulion
+0189ba40 A out_sample_rate
+0189ba50 A in_sample_rate
+0189ba5f A filter_size
+0189ba6b A phase_shift
+0189ba77 A linear_interp
+0189ba85 A cutoff
+0189ba8c A in_sample_fmt
+0189ba9a A out_sample_fmt
+0189baa9 A in_channel_count
+0189baba A out_channel_count
+0189bacc A %d:%d:%d:%d:%lf
+0189badc A Sample frequency conversion using libavcodec
+0189bb09 A lavcresample
+0189bb16 A Michael Niedermayer
+0189bb57 A @[pan] The number of output channels must be between 1 and %i. Current value is %i
+0189bbb0 A :%f%n
+0189bbb8 A [pan] Pan level from channel %i to channel %i = %f
+0189bbec A Panning audio filter
+0189bc05 A Anders
+0189bc10 A inexact
+0189bc18 A exact
+0189bc1e A floating point
+0189bc2d A integer
+0189bc38 A [resample] Using linear interpolation. 
+0189bc64 A [resample] Using %s processing and %s frequecy conversion.
+0189bca0 A [resample] Linear interpolation step: 0x%016I64X.
+0189bcd4 A [resample] Unable to design prototype filter.
+0189bd04 A [resample] New filter designed up: %i down: %i
+0189bd34 A %i:%i:%i
+0189bd40 A [resample] The output sample frequency must be between 8kHz and 192kHz. Current value is %i 
+0189bda0 A [resample] Changing sample rate to %iHz
+0189bdc9 A Sample frequency conversion
+0189bde5 A resample
+0189bdee A Anders
+0189be14 A float
+0189be1a A tempo
+0189be25 A pitch
+0189be2b A tempo and speed
+0189be3c A [scaletempo] %.3f speed * %.3f scale_nominal = %.3f
+0189be71 A [scaletempo] Out of memory
+0189be90 A [scaletempo] %.2f stride_in, %i stride_out, %i standing, %i overlap, %i search, %i queue, %s mode
+0189bef3 A scale
+0189bef9 A stride
+0189bf00 A overlap
+0189bf08 A search
+0189bf0f A speed
+0189bf18 A [scaletempo] error parsing command line: value out of range: scale > 0
+0189bf60 A [scaletempo] error parsing command line: value out of range: stride > 0
+0189bfac A [scaletempo] error parsing command line: value out of range: 0 <= overlap <= 1
+0189bffc A [scaletempo] error parsing command line: value out of range: search >= 0
+0189c04c A [scaletempo] error parsing command line: value out of range: speed=[pitch|tempo|none|both]
+0189c0a8 A [scaletempo] %6.3f scale, %6.2f stride, %6.2f overlap, %6.2f search, speed = %s
+0189c0fc A [libaf] Reallocating memory in module %s, old len = %i, new len = %i
+0189c144 A [libaf] Could not allocate memory
+0189c168 A Scale audio tempo while maintaining pitch
+0189c192 A scaletempo
+0189c19d A Robert Juliano
+0189c1b8 A [sinesuppress] f:%8.2f: amp:%8.2f
+0189c1db A %f:%f
+0189c1e1 A Sine Suppress
+0189c1ef A sinesuppress
+0189c1fc A Michael Niedermayer
+0189c21f A @stats: n_samples: %lld
+0189c238 A stats: mean_volume: -%d dB
+0189c254 A stats: max_volume: -%d dB
+0189c26f A stats: histogram_%ddb: %lld
+0189c28c A Statistics audio filter
+0189c2a4 A stats
+0189c2aa A Nicolas George
+0189c2d8 A %f:%i
+0189c2e0 A [sub] Subwoofer channel number must be between  0 and %i current value is %i
+0189c330 A [sub] Cutoff frequency must be between 20Hz and 300Hz current value is %0.2f
+0189c380 A Audio filter for adding a sub-base channel
+0189c3af A Anders
+0189c3c3 A A[surround] Only stereo input is supported.
+0189c3f0 A [surround] Unable to design low-pass filter.
+0189c41e A [delay] Out of memory
+0189c438 A [surround] Invalid delay time, valid time values are 0ms to 1000ms current value is %0.3f ms
+0189c496 A Surround decoder filter
+0189c4ae A surround
+0189c4b8 A Steve Davies <steve@daviesfam.org>
+0189c4ec A sine sweep
+0189c4f7 A sweep
+0189c4fd A Michael Niedermayer
+0189c540 A %d:%f
+0189c546 A Volume normalizer filter
+0189c55f A volnorm
+0189c568 A Alex Beregszaszi & Pierre Lombard
+0189c5c5 A ztA[volume] Forgetting factor = %0.5f
+0189c5ec A %f:%i
+0189c5f4 A [volume] The maximum volume was %0.2fdB 
+0189c61e A Volume control audio filter
+0189c63a A volume
+0189c641 A Anders
+0189c746 A mulaw
+0189c74c A MULAW
+0189c764 A mpeg2
+0189c76a A MPEG2
+0189c770 A imaadpcm
+0189c779 A IMAADPCM
+0189c782 A float
+0189c788 A FLOAT
+0189c78e A unsigned
+0189c797 A UNSIGNED
+0189c7a0 A little-endian 
+0189c7af A big-endian 
+0189c7bb A mu-law 
+0189c7c3 A A-law 
+0189c7ca A MPEG-2 
+0189c7d7 A IMA-ADPCM 
+0189c7e2 A unknown format 
+0189c7f2 A %d-bit 
+0189c7fa A float 
+0189c801 A unsigned 
+0189c80b A signed 
+0189c81b A ac3le
+0189c821 A ac3be
+0189c827 A ac3ne
+0189c833 A u16le
+0189c839 A u16be
+0189c83f A u16ne
+0189c845 A s16le
+0189c84b A s16be
+0189c851 A s16ne
+0189c857 A u24le
+0189c85d A u24be
+0189c863 A u24ne
+0189c869 A s24le
+0189c86f A s24be
+0189c875 A s24ne
+0189c87b A u32le
+0189c881 A u32be
+0189c887 A u32ne
+0189c88d A s32le
+0189c893 A s32be
+0189c899 A s32ne
+0189c89f A floatle
+0189c8a7 A floatbe
+0189c8af A floatne
+0189c9c0 A [reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.
+0189cb8c A [reorder_ch] different channel count between src and dest: %x, %x
+0189cbd0 A [reorder_channel_copy] unsupport from %x to %x, %d * %d
+0189cc0c A [reorder_channel] different channel count between current and target: %x, %x
+0189cc5c A [reorder_channel] unsupported from %x to %x, %d * %d
+0189ccd2 A @B12@C7@b@.
+0189ccdf A @B12@C7@b@.
+0189cceb A @4->| 
+0189ccf2 A %d MB 
+0189ccf9 A  '%s' 
+0189cd09 A ./profile/de_lang.txt
+0189cd22 A ./profile/it_lang.txt
+0189cd3d A ./profile/user_lang.txt
+0189cd58 A please STOP playing before capture image file!
+0189cd87 A failed to allocate memory!
+0189cda4 A Warning : input path name too long, please shorten it to less than 250 bytes!
+0189cdf2 A handle to CutView empty!!!
+0189ce0d A none movie opened
+0189ce1f A converter already running
+0189ce3c A Notice : Segments are not from the same source movie!
+0189ce72 A CTRL+O : OPEN video
+0189ce86 A audio out or mute
+0189ce9d A go to previous file
+0189ceb6 A go to next file
+0189cec6 A Options
+0189cece A Options and tools
+0189cee5 A country and language
+0189ceff A help me
+0189cf07 A Fix Video File
+0189cf18 A Prepare Video File for TsMuxer
+0189cf37 A capture current frame
+0189cf52 A Merge to one output movie
+0189cf6c A clear
+0189cf72 A clear batch list
+0189cf83 A add batch
+0189cf8d A add segments into batch list
+0189cfaa A start batch list recording
+0189cfca A leave program
+0189cfd8 A play / stop
+0189cfe4 A forward one frame
+0189cff6 A backward one frame
+0189d009 A start transcoding
+0189d020 A open movie file
+0189d030 A fast forward
+0189d03d A fast backward
+0189d050 A full screen
+0189d05c A JUMP TO START POINT
+0189d070 A JUMP TO END POINT
+0189d082 A Clear
+0189d088 A clear all cut points
+0189d09d A Delete
+0189d0a4 A delete current cut point
+0189d0bd A Load Proj
+0189d0c7 A load cut points from project
+0189d0e4 A Save Proj
+0189d0ee A save cut points into project
+0189d10c A Action when duplicate name met while transcoding:
+0189d13e A Rename
+0189d145 A Replace
+0189d154 A Use source folder as destination directory
+0189d184 A Browse From Last Dir
+0189d199 A Subtitle Font File
+0189d1ac A Auto De-Interlace
+0189d1be A Purchase License
+0189d1cf A Activate Key Code
+0189d1e1 A Visit Us
+0189d1ed A Choose your prefered language
+0189d20c A Please reload program to take effect
+0189d234 A @B12@C7@b@.Result Point
+0189d24c A @B12@C7@b@.Input File
+0189d262 A @B12@C7@b@.Output Path
+0189d279 A @B12@C7@b@.Format
+0189d28b A @B12@C7@b@.Video
+0189d29c A @B12@C7@b@.Audio
+0189d2ae A Fmt : 
+0189d2b5 A Video : 
+0189d2be A Dim : 
+0189d2c5 A Audio : 
+0189d2ce A Len(sec) : 
+0189d2da A Frame Type
+0189d2e5 A Frame Type :  I
+0189d2f5 A Frame Type :  P
+0189d305 A Frame Type :  B
+0189d315 A @4->| NEW START POINT
+0189d32b A SET NEW START POINT
+0189d33f A NEW END POINT @->|
+0189d352 A SET NEW END POINT
+0189d364 A Capture
+0189d36c A Frame
+0189d372 A Start
+0189d378 A Batch!
+0189d37f A Transcoding Complete!
+0189d395 A %.2f x real time
+0189d3a6 A %d MB free
+0189d3b1 A Resume
+0189d3b8 A Pause
+0189d3c0 A please wait for message : Transcoding Complete!
+0189d3f0 A process:
+0189d3f9 A input movie name
+0189d40a A elapsed:
+0189d413 A remaining:
+0189d41e A total:
+0189d425 A speed:
+0189d42c A 1.0 x real time
+0189d43c A disk space:
+0189d448 A ~ MB free
+0189d452 A Preview
+0189d45a A Shutdown
+0189d463 A When Done
+0189d474 A Please Enable Full-Screen in Options
+0189d499 A Input Media
+0189d4a5 A Batch File Name(*.bth)
+0189d4bc A Project File Name(*.prj)
+0189d4d5 A Choose Audio Stream
+0189d4e9 A Empty
+0189d4f0 A This will cost more system resource!
+0189d518 A Please re-open movie to take effect!
+0189d540 A please stop playing back before you do this!
+0189d570 A error : key code shorter than 16 digits!
+0189d599 A program activated!
+0189d5ac A key code '%s' invalid!
+0189d5c4 A Fix for TsMuxer (slow the process)
+0189d5e8 A Compatible With Total Media Extreme
+0189d60c A Compatible With Old Display Adaptors
+0189d631 A Enable Full-Screen
+0189d644 A In Vista/Win7, may affect Remote Desktop
+0189d66d A Enable audio VU meter
+0189d684 A show audio vu meter in smart products
+0189d6aa A Preview of Transcoding
+0189d6c4 A Enable preview while transcoding
+0189d6e8 A cut movie: step by step tutorial
+0189d709 A User Define
+0189d715 A GoTo TimeCode
+0189d728 A Minute
+0189d72f A Second
+0189d738 A new font will take effect after Re-opening movie
+0189d769 A Insert Before
+0189d77c A Output Points
+0189d78a A Save Batch
+0189d795 A Load Batch
+0189d7a0 A Warning :
+0189d7aa A output path name
+0189d7be A too long,
+0189d7c8 A please shorten it to less than 250 bytes!
+0189d7f2 A MESSAGE
+0189d7fa A Open some file
+0189d809 A Save some file
+0189d818 A Please open the movie before you load its EDL file!
+0189d84c A EDL file name
+0189d85a A Detect AD
+0189d864 A Scan for Commercials and Advertisements
+0189d88c A Load EDL
+0189d898 A Set cut points by EDL file of current movie
+0189d8c4 A Leave
+0189d8cf A Jump to a specific time code
+0189d900 A %i %s 
+0189d910 A ao_dsound: DirectSound uninitialized
+0189d936 A DS_OK
+0189d93c A DS_NO_VIRTUALIZATION
+0189d951 A unknown
+0189d959 A DSERR_CONTROLUNAVAIL
+0189d96e A DSERR_INVALIDPARAM
+0189d981 A DSERR_INVALIDCALL
+0189d993 A DSERR_GENERIC
+0189d9a1 A DSERR_PRIOLEVELNEEDED
+0189d9b7 A DSERR_OUTOFMEMORY
+0189d9c9 A DSERR_BADFORMAT
+0189d9d9 A DSERR_UNSUPPORTED
+0189d9eb A DSERR_NODRIVER
+0189d9fa A DSERR_ALREADYINITIALIZED
+0189da13 A DSERR_NOAGGREGATION
+0189da27 A DSERR_BUFFERLOST
+0189da38 A DSERR_OTHERAPPHASPRIO
+0189da4e A DSERR_UNINITIALIZED
+0189da62 A DSERR_NOINTERFACE
+0189da74 A DSERR_ACCESSDENIED
+0189da87 A device
+0189da91 A -ao dsound commandline help:
+0189daae A Example: mplayer -ao dsound:device=1
+0189dad3 A   sets 1st device
+0189dae6 A Options:
+0189daef A   device=<device-number>
+0189db08 A     Sets device number, use -v to get a list
+0189db36 A DSOUND.DLL
+0189db44 A ao_dsound: cannot load DSOUND.DLL
+0189db67 A DirectSoundCreate
+0189db79 A DirectSoundEnumerateA
+0189db90 A ao_dsound: GetProcAddress FAILED
+0189dbb2 A ao_dsound: Output Devices:
+0189dbd0 A ao_dsound: cannot create a DirectSound device
+0189dc00 A ao_dsound: cannot set direct sound cooperative level
+0189dc38 A ao_dsound: DirectSound initialized
+0189dc5c A ao_dsound: DirectSound is emulated, waveOut may give better performance
+0189dca8 A ao_dsound: cannot get device capabilities
+0189dcd4 A ao_dsound: 8 channel audio not yet supported
+0189dd04 A ao_dsound: format %s not supported defaulting to Signed 16-bit Little-Endian
+0189dd54 A ao_dsound: Samplerate:%iHz Channels:%i Format:%s
+0189dd88 A ao_dsound: Buffersize:%d bytes (%d msec)
+0189ddb4 A ao_dsound: cannot create primary buffer (%s)
+0189dde4 A ao_dsound: cannot set primary buffer format (%s), using standard setting (bad quality)
+0189de3c A ao_dsound: primary buffer created
+0189de60 A ao_dsound: cannot create secondary (stream)buffer (%s)
+0189de98 A ao_dsound: secondary (stream)buffer created
+0189df3f A qWindows DirectSound audio output
+0189df61 A dsound
+0189df68 A Gabor Szecsi <deje@miki.hu>
+0189dfac A AO_MPEGPES, Unrecognized options
+0189dfce A /dev/dvb/adapter%d/audio0
+0189dfe8 A DVB card number must be between 1 and 4
+0189e011 A ao_mpegpes: %s
+0189e024 A [AO MPEGPES] %d Hz not supported, try to resample.
+0189e088 A MPEG-PES audio output
+0189e09e A mpegpes
+0189e0a6 A A'rpi
+0189e108 A Null audio output
+0189e120 A Tobias Diedrich <ranma+mplayer@tdiedrich.de>
+0189e180 A Could not seek to start, WAV size headers not updated!
+0189e1b8 A File larger than allowed for WAV files, may play truncated!
+0189e1f5 A audiodump.wav
+0189e203 A audiodump.pcm
+0189e211 A Stereo
+0189e222 A RAW PCM
+0189e22a A waveheader
+0189e240 A [AO PCM] File: %s (%s)
+0189e257 A PCM: Samplerate: %iHz Channels: %s Format %s
+0189e288 A [AO PCM] Info: Faster dumping is achieved with -vc null -vo null -ao pcm:fast
+0189e2d6 A [AO PCM] Info: To write WAVE files use -ao pcm:waveheader (default).
+0189e320 A [AO PCM] Failed to open %s for writing!
+0189e388 A RAW PCM/WAVE file writer audio output
+0189e3b2 A Atmosfear
+0189e3e0 A ao_win32: format %s not supported defaulting to Signed 16-bit Little-Endian
+0189e430 A ao_win32: Samplerate:%iHz Channels:%i Format:%s
+0189e461 A ao_win32: Buffersize:%d
+0189e47c A ao_win32: format not supported switching to default
+0189e4b4 A ao_win32: unable to open wave mapper device (result=%i)
+0189e4f0 A ao_win32: volume left:%f volume right:%f
+0189e51a A waveOut device closed
+0189e531 A buffer memory freed
+0189e588 A Windows waveOut audio output
+0189e5a5 A win32
+0189e5ac A Sascha Sommer <saschasommer@freenet.de>
+0189e600 A Available audio output drivers:
+0189e621 A ID_AUDIO_OUTPUTS
+0189e63d A [none]
+0189e644 A alsa9
+0189e64a A alsa1x
+0189e654 A audio_out: alsa9 and alsa1x modules were removed, use -ao alsa instead.
+0189e6a0 A Trying preferred audio driver '%.*s', options '%s'
+0189e6d4 A Failed to initialize audio driver '%s'
+0189e6fc A No such audio driver '%.*s'
+0189e71c A Trying every known audio driver...
+0189e8b6 A   ""%&%##"#&&(((00..88:EES
+0189e960 A BKTbBK
+0189e970 A bh~X~X=
+0189e98a A TbBKF
+0189e9b1 A sTbTb
+0189e9f0 A !{bhbh
+0189ea31 A XBKBKX
+0189ea5a A BKBK;
+0189ea7f A 2BKTb
+0189ea8f A (bh~X
+0189eb0f A 0!{bh
+0189f620 A getch2: can't get number of input events: %i
+0189f650 A getch: can't read input events
+0189f70c A getch2: %i can't get number of input events  [disabling console input]
+0189f759 A ASCII
+0189f75f A KOI8-R
+0189f766 A KOI8-RU
+0189f76e A ISO-8859-1
+0189f779 A ISO-8859-2
+0189f784 A ISO-8859-3
+0189f78f A ISO-8859-4
+0189f79a A ISO-8859-5
+0189f7a5 A ISO-8859-6
+0189f7b0 A ISO-8859-7
+0189f7bb A ISO-8859-8
+0189f7c6 A ISO-8859-9
+0189f7d1 A ISO-8859-15
+0189f7dd A UTF-8
+0189f880 A glob():ERROR:Sorry errfunc not supported by this implementation
+0189f8c0 A glob():ERROR:Sorry no flags supported by this globimplementation
+0189f920 A Setting process priority: %s
+0189f93e A realtime
+0189f94c A abovenormal
+0189f958 A normal
+0189f95f A belownormal
+0189f9c0 A Windows native
+018a0513 A &+>6)\
+018a053e A YM3g`R
+018a0547 A W:Yn]
+018a0557 A pv}0x
+018a07bb A US]CQ
+018a0980 A vorbis
+018a0dd5 A ,N}(qQ
+018a0e8d A IN|Fk
+018a0ef7 A {e*1!
+018a0f1b A !'bj{
+018a0f7f A zXwg$
+018a0fa6 A }z_#X%
+018a0fcd A $3zl?H&o%$zp3x&x
+018a1033 A (Tujy
+018a104b A )ac:y
+018a1055 A 7*yF9t)
+018a10bb A +;cQxoN
+018a10c3 A +)3@x
+018a1143 A .-_#w
+018a1213 A 3ll-u
+018a1266 A _t]?{5?
+018a128f A s;._6
+018a12b7 A s{KB7I"usF
+018a12c2 A o7&f_s
+018a1341 A -@:I9
+018a137a A x;tkXq)
+018a1397 A qBa*<
+018a13d2 A `=qgSp
+018a13f7 A oi#<>
+018a1432 A n?,S-o
+018a147b A @fnJn
+018a14b1 A D$BT<
+018a14b7 A mEHOB
+018a1516 A Yl~PPD]
+018a1522 A zD`)$l
+018a155b A EkSfk
+018a156e A /k}d!F
+018a1579 A kKFll
+018a157f A j(huFd
+018a15f3 A HB$Sib
+018a1677 A g@ouK
+018a16ce A 9fKI1M
+018a1715 A C&e)B
+018a1745 A Yldir
+018a174b A O"'Md
+018a1903 A W7R>]mi
+018a1dec A PKS}#
+018a1e9d A /`|,4o
+018a1f2b A !EL~{
+018a1f42 A ;"6MV{
+018a1f97 A z\^O$%
+018a1fe6 A :z3C0&Z
+018a1fee A +z,:`&
+018a206d A P2y@q\)K
+018a209f A x@gy*
+018a20ea A #,IH&x
+018a213d A XuwZ|(.
+018a216f A w.HA/
+018a21b3 A 0@u^v"
+018a21bb A 0#KKv
+018a21c6 A 8vveA11
+018a21f7 A u?:W2{j
+018a2281 A hd5F$Ut
+018a22a9 A lH6nn
+018a22da A X7qFjswD
+018a232f A rCzI9
+018a234b A 9Q23rV
+018a23ea A I=Ur_p
+018a23f2 A v=9XGp
+018a2479 A :^@=O
+018a24da A dBe3om
+018a2561 A {9EI}
+018a258e A !kxi6F
+018a2597 A kNk`F
+018a25f9 A +UHLZ
+018a260b A Hejaieb
+018a261b A H~9(i{
+018a262f A hscvI
+018a264b A I$"{h?
+018a26c7 A f-b|L$
+018a26e3 A Lg"Hfz;
+018a26ee A )f"TEM
+018a2722 A 4NmfTe
+018a2787 A c)56P;
+018a27b6 A !c{] Qq
+018a27f1 A R/Rrz!b
+018a28a2 A rUeHM_ _
+018a28ff A ].W0W
+018a2947 A \biyXT
+018a295d A z:\R%
+018a298b A YmYh[t*
+018a29a7 A Z{r)Z})
+018a2afe A )p8~Ir
+018a2b29 A L<~cG
+018a2c4a A tPFbXR
+018a2cb5 A jdv\3.w
+018a2ce3 A |qM0}V
+018a2e92 A o(#Nb)
+018a2eb6 A %1a/#2
+018a2ed2 A !8I.#9<
+018a2ee1 A %)<)]+=
+018a2f06 A 6EeK5F
+018a2fc9 A D&n@8
+018a2fd1 A .Qo.'
+018a2fd7 A oO!pp
+018a2fff A tr,Xu
+018a3007 A u330v
+018a3043 A zkU'{
+018a306b A }nuF}
+018a33f3 A -o?r.
+018a347b A >Z-p?
+018a34eb A L_*VM
+018a34f5 A [MN#v
+018a3537 A UQhFV/
+018a356f A \8gs\
+018a357f A ]x|#^
+018a3593 A _n82`
+018a35bb A cK~ dZ
+018a35d5 A k\f0V
+018a3633 A nUILn
+018a365f A qKcaq
+018a36db A xjp1xaX^x 
+018a37ad A 54~CID~g
+018a3dcb A #X::#mKt#
+018a3e69 A pa,)_
+018a3e99 A {M/bE
+018a3f57 A ;\AG;
+018a4039 A  NIf/
+018a4077 A Lz-7MG"uM
+018a40cd A T:RaivR,d
+018a40f1 A UST}x
+018a40ff A U,6?U
+018a4136 A 1XT"jX
+018a417b A [A]!\
+018a41a3 A ^C.>^Qus^-
+018a41df A abZMa
+018a421e A 8d8Rid
+018a4232 A )eCVYej
+018a4273 A h4i<h
+018a42bb A kuuEk
+018a433f A pT=;p
+018a4361 A uPq#Erq
+018a43df A uhb.u
+018a4406 A #v!R=v
+018a442e A !wTp:w
+018a4461 A .SxEwix
+018a4487 A yIy*y
+018a44be A )zP]<z
+018a454a A X|-0f|bss|C
+018a459e A V}Hxa}T
+018a45f6 A '~t 0~
+018a45fd A D8~<N@~
+018a460e A W~8q_~
+018a4616 A f~yin~
+018a51fa A _!WW|!
+018a527f A %^B:%
+018a52e3 A (>J$(
+018a5327 A *#u(*
+018a534b A +3]<+
+018a5392 A J-1-i-2K
+018a53ef A 0oC90H
+018a544f A 3s513
+018a5532 A 5:HWU:W
+018a5552 A 7;AcW;l
+018a56ee A !Hq|AH
+018a5716 A ]I"m}I
+018a57f3 A P(z(P
+018a581d A %XQQbvQ
+018a5839 A K+RN\IR
+018a5882 A DT,!bTy
+018a58a6 A MU*=kU
+018a58f1 A uvW<>
+018a592e A "Y"@?Y
+018a599e A /\jlJ\
+018a59ee A K^!'f^
+018a5a35 A =%`[1?`
+018a5a8d A "WbT7pb
+018a5aaf A c3e7c
+018a5ae1 A 5]d"lud
+018a5b69 A v|g,6
+018a5b87 A hb51h-
+018a5be6 A (jTL>j
+018a5c86 A [m'$om
+018a5d1e A  p/b2pz
+018a5d2a A Up!Xgp~
+018a5d9a A 1rb\Ar
+018a5de6 A ^sr8ns
+018a5e1a A #tBt2t&:AtM
+018a5e2a A ^tlEmth
+018a5e5f A u@a'u
+018a5e65 A `5uwTCu
+018a5efe A (w>S4w
+018a5faf A yJK%y
+018a6019 A .%z9|.zw
+018a6031 A h\z;yezm
+018a60b2 A k{azs{
+018a6119 A O,|l?3|
+018a6131 A kU|$'\|
+018a6146 A v|@O}|#
+018a61b3 A }|4"}
+018a61e2 A ^}*!d}/mi}
+018a61f2 A s}~#y}
+018a61f9 A Q~}#w
+018a6299 A =6~kI:~EN>~
+018a62a5 A LB~TDF~
+018a62ad A 5J~Z N~
+018a62d2 A l~nAp~
+018a7a37 A  ZS! 
+018a7a3d A d/ .x= 
+018a7a86 A .!]=<!sxJ!
+018a7a99 A 5u!8y
+018a7ade A h"?$w"}
+018a7b62 A G$>jV$1
+018a7ba9 A eP%t*_%
+018a7bf1 A B[&P&j&
+018a7c2d A I;'TFJ'
+018a7c35 A DY'uDh'
+018a7c7d A 6h(0Sw( q
+018a7cb2 A -)JO<)
+018a7d33 A +8N%+4
+018a7d3e A D+4oS+6
+018a7dbe A 2-ZNB-
+018a7dc6 A Q-nfa-@
+018a7e3b A /9F&/u
+018a7e81 A c10H#A0
+018a7e8e A `0sgp0
+018a8092 A j8O(z8
+018a8142 A /;u0?;JRO;@t_;V
+018a817e A !<-71<kZA<
+018a81bb A =aK#=
+018a824e A h?@=x?
+018a82bb A A*@+A
+018a838a A ^D> nDS!~D
+018a8401 A B=F)1MF
+018a8586 A 6L{`FL9
+018a85c3 A Mzm/M*
+018a868e A 0P/U?P
+018a8765 A B^Sb*mSC
+018a887e A `W?BoW
+018a88b6 A )X\&8X
+018a88c6 A bXODqX
+018a8905 A RFYuvTY
+018a89e2 A C\LBQ\^
+018a8a7a A D^_-R^#
+018a8abd A *&_SU3_/~@_
+018a8b5a A  a<k-a23:a
+018a8bab A bh%+b!
+018a8bb2 A 7bDLDb
+018a8c5e A KdN&WdADcd
+018a8cb1 A {GejcSemH_e
+018a8dab A hTb hh
+018a8dbd A 1MhM^Xh)
+018a8e6a A #j@H.j]
+018a8e82 A cjQ1nj
+018a8eea A tkAe~k
+018a8f2e A "lA/,l
+018a8f35 A M6l\i@l
+018a8f9d A X9mw'Cm
+018a9102 A tpvI}p(
+018a915a A 2qn;;qL
+018a9162 A Cq-8Lq
+018a91d5 A $5rYJ=r
+018a924e A $sF`,su*4s
+018a925e A Cs;wKs
+018a92d3 A t"X't
+018a9386 A bu2wiu
+018a941a A Zvg,av
+018a949a A $w_"+w
+018a94a1 A C1w#b7w
+018a9543 A x@D#x
+018a955a A ?xF+ExD
+018a9576 A fxM=lxW
+018a960a A -yZ92y
+018a962a A VyG+[y
+018a9639 A Zjyveoy~mty
+018a96ea A >zaECz
+018a96fe A Uz:"ZzM
+018a9716 A pzK?uzo
+018a97bd A H%{Ua){aw-{
+018a980d A ou{.Yy{"@}{
+018a98e6 A ;|&N?|%
+018a98fa A L|LYP|e
+018a991a A g|j-k|7~n|
+018a9a0e A #}^t&}%G)}
+018a9a25 A ~4}kG7}_
+018a9a36 A ?}yWB}
+018a9a46 A J}KHM}
+018a9a5e A Z}\w]}
+018a9a76 A j}/am}x
+018a9a82 A r}T<u}
+018a9bc6 A /~j&1~
+018a9bd1 A :5~wA7~.G9~?K;~
+018a9be1 A M=~uN?~
+018a9bf1 A FE~@AG~
+018a9bfd A 0K~D&M~
+018a9c22 A \~W~^~
+018a9c29 A c`~vGb~
+018a9c5d A yx~bIz~?
+018aa960 A const info : pos < indexBase[i].pos
+018aa984 A const index info : pos %d, does not have a gop!
+018aa9b8 A const_insert_gop : pos %d, end %d
+018aa9dc A const : internally continous items
+018aaa00 A const : reversely continous items
+018aaa22 A const : discard old items
+018aaa3c A const : new index items
+018aaa54 A const insert : null frame, pos %d, end %d
+018aaa80 A const insert : pos < indexBase[i].pos
+018aaaa8 A const insert : pos %d, end %d, does not have a gop!
+018aaae0 A const insert frame : pos %d, end %d, not in index range
+018aab1e A zDfacApi/dynamicIndex.c
+018aab38 A const_mem_pointer + size <= const_mem_size
+018aab64 A dyn : append_gop iGopPacketPos %I64d, 0x%I64x, iGopPos %I64d, 0x%I64x
+018aabac A dyn : end_gop gop end %I64d, 0x%I64x
+018aabd4 A dyn : parse_to_build_index failed %I64d, 0x%I64x
+018aac08 A dyn : no new index created %I64d, 0x%I64x
+018aac34 A dyn : naturally continous items
+018aac54 A dyn : reset_gops
+018aac68 A dyn : reversely continous items
+018aac88 A dyn : discard old items
+018aaca0 A dyn : new index items
+018aacb6 A hell : pos < indexBase[i].pos
+018aacd4 A find_index_node : pos %I64d, 0x%I64x, does not have a gop!
+018aad10 A gap : pos < tFrameNode->pos
+018aad2c A pos %I64d, 0x%I64x
+018aad3f A tFrameNode->pos %I64d, 0x%I64x
+018aad60 A find_index_node  : pos %I64d, 0x%I64x, should never be here!
+018aada0 A find_index_node : pos %I64d, 0x%I64x, not in index range
+018aaddc A pre_valid_frame : pos %I64d, 0x%I64x, does not have a gop!
+018aae18 A pre_valid_frame : pos %I64d, 0x%I64x
+018aae40 A pre_valid_frame : pos %I64d, 0x%I64x, not in index range
+018aae7a A too early to call me
+018aae90 A const info hell : pos < indexBase[i].pos
+018aaeb9 A pos >= indexBase[i].pos
+018aaed4 A avi index info : pos %d, does not have a gop!
+018aaf04 A avi_index_info : pos %d, should never be here
+018aaf38 A avi index info : pos %d, not in index range
+018aaf68 A avi_insert_gop : pos %d, end %d
+018aaf8c A avi : naturally continous items
+018aafac A avi : reset_gops
+018aafc0 A avi : reversely continous items
+018aafe0 A avi : discard old items
+018aaff8 A avi : new index items
+018ab040 A 30000/1001
+018ab04b A 24000/1001
+018ab056 A 60000/1001
+018ab061 A unknown fps
+018ab098 A scale=
+018ab09f A ,harddup
+018ab0a8 A -xvfwopts
+018ab0b2 A codec=vp6vfw.dll
+018ab0c3 A -xvidencopts
+018ab0d0 A fixed_quant=12
+018ab0df A bitrate=
+018ab0e8 A :max_bframes=0
+018ab0f7 A :par=ntsc43
+018ab103 A :par=pal43
+018ab10e A :par=ntsc169
+018ab11b A :par=pal169
+018ab127 A format=yv12
+018ab133 A MsVc17h264
+018ab13e A -ffourcc
+018ab147 A -x264encopts
+018ab154 A profile=main:aud:keyint=33:bitrate=
+018ab178 A :level=40:ref=2:mixed-refs:bframes=3:bime:weightb:b-rdo:direct=auto:b-pyramid:me=umh:subme=5:analyse=all:no-fast-pskip:filter=-2,-1
+018ab1fc A :level=41:subme=5:me=umh
+018ab218 A :level=30:cabac=0:ref=1:analyse=all:me=umh:subme=6:no-fast-pskip=1:trellis=1
+018ab268 A :bframes=3:ref=1:subme=5:me=umh:no-fast-pskip=1:trellis=1:cabac=0
+018ab2ac A :crf=22:level_idc=13:nopsnr:nossim
+018ab2cf A :level_idc=13:nopsnr:nossim
+018ab2eb A :level_idc=13:nocabac
+018ab304 A :level_idc=12:nocabac:bframes=0
+018ab324 A :bframes=0:global_header
+018ab33d A :ref=4:level=40
+018ab350 A :vbv-bufsize=30000:nal-hrd=vbr:pic-struct
+018ab37a A :bframes=1
+018ab385 A wmv9dmoe
+018ab38e A some unknown video encoder id
+018ab3ac A -lavcopts
+018ab3b6 A mpeg1video
+018ab3c1 A vcodec=mpeg2video:keyint=
+018ab3db A :vmax_b_frames=0:vbitrate=
+018ab3f8 A :vrc_buf_size=1835:vrc_maxrate=
+018ab418 A :sc_threshold=1000000000
+018ab431 A :ildct:ilme:mbd=2:top=1
+018ab449 A :threads=2
+018ab454 A :aspect=1/1
+018ab460 A :aspect=4/3
+018ab46c A :aspect=16/9
+018ab47c A vcodec=mpeg2video:keyint=15:vmax_b_frames=2:vbitrate=
+018ab4b4 A :vrc_buf_size=1835:vrc_maxrate=9800
+018ab4d8 A vcodec=h263p
+018ab4e8 A vcodec=flv:keyint=148:mbd=2:mv0:trell:v4mv:cbp:last_pred=3:predia=2:dia=2:precmp=2:cmp=2:subcmp=2:preme=2:vbitrate=
+018ab55c A vcodec=dvvideo
+018ab56b A jpegls
+018ab572 A pgmyuv
+018ab579 A vcodec=mpeg4:vbitrate=
+018ab595 A msmpeg4v1
+018ab59f A msmpeg4v2
+018ab5ac A vcodec=wmv1:vbitrate=600:vpass=1
+018ab5d0 A vcodec=wmv2:vbitrate=600:vpass=1
+018ab5f1 A vcodec=h264
+018ab5fd A vcodec=libx265:keyint=
+018ab614 A vcodec=libx265:keyint=15
+018ab630 A some unknown native video encoder id
+018ab714 A -srate
+018ab71b A -nosound
+018ab724 A -lameopts
+018ab72e A :aq=7:cbr
+018ab738 A -faacopts
+018ab742 A mpeg=4:object=2:br=
+018ab756 A some unknown audio encoder id
+018ab774 A acodec=ac3:abitrate=
+018ab789 A acodec=mp2:abitrate=
+018ab79e A acodec=libmp3lame:abitrate=
+018ab7ba A acodec=libfaac:abitrate=
+018ab7d3 A acodec=wmav2:abitrate=192
+018ab7f0 A some unknown native audio encoder id
+018ab857 A extension %s okay
+018ab86a A mencoder
+018ab873 A elementary
+018ab890 A output format extra id %d unknown
+018ab8b2 A -mpegopts
+018ab8bc A format=dvd:tsaf
+018ab8d5 A rawvideo
+018ab8e3 A rawaudio
+018ab8ff A .rmvb
+018ab90f A output format %d unknown
+018abc00 A I am nobody
+018abc0c A StopConvert(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x
+018abc58 A StopConvert()
+018abc68 A reset StopFlag to 0 in StopConvert()
+018abc8d A StopConvert(), 1 == PlayOver
+018abcaa A StopConvert() okay
+018abcc0 A StopPlay(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x
+018abd09 A StopPlay()
+018abd14 A reset StopFlag to 0 in StopPlay()
+018abd36 A StopPlay(), 1 == PlayOver
+018abd50 A StopPlay() okay
+018abd60 A StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x
+018abda9 A StopSeek()
+018abdb4 A StopSeek() okay
+018abdc4 A do_convert () 0
+018abdd4 A do_convert () 1
+018abde4 A do_convert () 2
+018abdf4 A do_convert () 3
+018abe04 A do_convert () 4
+018abe14 A do_convert () 5
+018abe24 A do_convert () 6
+018abe34 A do_convert () 7
+018abe44 A do_convert () 8
+018abe54 A validate_extension 0 0
+018abe6b A validate_extension 0 1
+018abe82 A validate_extension 1 0
+018abe9e A validate_extension 1 1
+018abeb5 A do_convert () 9
+018abec8 A @@@@@@@@ do smart cut @@@@@@@@
+018abee7 A input name is %s
+018abef9 A output name is %s
+018abf12 A temp.index.v
+018abf1f A temp.index.vk
+018abf2d A temp.ctts.v
+018abf39 A temp.sdtp.v
+018abf45 A temp.index.a
+018abf54 A transcoding in progress : %d%%
+018abf74 A user cancelled encoding
+018abf8c A $$$$$$$$ remove temp files $$$$$$$$
+018abfb0 A pre.part.cs
+018abfbc A pre.part.cs.inx
+018abfcc A pre.part.cs.ctts
+018abfdd A end.part.cs
+018abfe9 A end.part.cs.inx
+018abff9 A end.part.cs.ctts
+018ac010 A @@@@@@@@ do direct cut @@@@@@@@
+018ac030 A 1st.gop.ts
+018ac03b A 1st.gop.mpg
+018ac048 A fac.encoder fac.encoder fac.encoder
+018ac06c A 1st pts %f, dts %f
+018ac080 A 1st smart pts %d, dts %d
+018ac09a A BuildPackList2 0
+018ac0ab A mux.1st.pack.lst
+018ac0bc A BuildPackList2 1
+018ac0d4 A input pointer should be 0x%I64x, is now 0x%I64x
+018ac105 A pre.tab.ts
+018ac112 A pre.tab.lst
+018ac11e A SmartMergeVideo 0
+018ac130 A org.tab.pack.lst
+018ac141 A SmartMergeVideo 1
+018ac153 A fix_mpeg ext 0
+018ac162 A fix_mpeg ext 1
+018ac171 A ext.part.ts
+018ac17d A ext.part.lst
+018ac18a A SmartMergeVideo ext 0
+018ac1a0 A org.ext.pack.lst
+018ac1b1 A SmartMergeVideo ext 1
+018ac1c7 A SmartMergeVideo3 0
+018ac1da A fix_mpeg -0
+018ac1e6 A fix_mpeg -1
+018ac1f2 A org.1st.pack.lst
+018ac203 A SmartMergeVideo3 1
+018ac216 A fix_mpeg 0
+018ac221 A fix_mpeg 1
+018ac22c A middle part, from 0x%I64x to 0x%I64x
+018ac254 A output pointer is now 0x%I64x
+018ac273 A fix_mpeg +0
+018ac27f A fix_mpeg +1
+018ac28b A SmartMergeVideo ext2 0
+018ac2a2 A org.ext2.pack.lst
+018ac2b4 A SmartMergeVideo ext2 1
+018ac2cb A org.pre.pack.lst
+018ac2dc A org.end.pack.lst
+018ac2ed A pre.part.ts
+018ac2f9 A pre.part.mpg
+018ac306 A enc.pre.pack.lst
+018ac317 A end.part.ts
+018ac323 A end.part.mpg
+018ac330 A enc.end.pack.lst
+018ac347 A %I64x, %d
+018ac352 A 1st.cs
+018ac359 A mp4a should not be here 1
+018ac373 A mp4a should not be here 2
+018ac38d A god help!!!
+018ac399 A pre pts %f, dts %f
+018ac3ad A pre smart pts %d, dts %d
+018ac3c7 A BuildPackList 0
+018ac3d7 A BuildPackList 1
+018ac3e7 A end pts %f, dts %f
+018ac3fb A end smart pts %d, dts %d
+018ac415 A BuildPackList 2
+018ac425 A BuildPackList 3
+018ac435 A SmartMergeVideo2 0
+018ac448 A SmartMergeVideo2 1
+018ac45b A SmartMergeVideo4 0
+018ac46e A SmartMergeVideo4 1
+018ac484 A dummy -force3GPCompliance -create=
+018ac4a7 A dummy -create=
+018ac4b6 A  -rate=29.97 
+018ac4c4 A  -rate=25 
+018ac4cf A  -rate=24 
+018ac4da A  -rate=15 
+018ac4e5 A  -rate=10 
+018ac4f0 A mp4creator.exe
+018ac4ff A .psp.mp4
+018ac508 A dummy 
+018ac50f A atomavcpsp.ini
+018ac51e A atommp4psp.ini
+018ac52d A atomchanger.exe
+018ac53d A pmp_muxer_avc.exe
+018ac54f A .pmp.log
+018ac5ac A convertThreadFunction () 0
+018ac5c7 A first sec is %d
+018ac5d8 A init_fix_mpeg 0
+018ac5e8 A init_fix_mpeg 1
+018ac5f8 A ow_mode = pConfigEncoder->iOwMode
+018ac61c A use_src_dir || !strcmp(, chpOutputPath) 0
+018ac648 A use_src_dir || !strcmp(, chpOutputPath) 1
+018ac672 A if(i_link_output) 0
+018ac686 A if(i_link_output) 1
+018ac69c A strrchr(pConfigEncoder->chaInputName, '/') 0
+018ac6cc A strrchr(pConfigEncoder->chaInputName, '/') 1
+018ac6f9 A char * extension
+018ac70c A char * extension validate_extension 0
+018ac734 A char * extension validate_extension 1
+018ac75c A char * extension validate_extension 1 0
+018ac784 A char * extension validate_extension 1 1
+018ac7ac A use_enc_input_list_name(i)
+018ac7c8 A pConfigEncoder->chaInputName %s
+018ac7e9 A use_enc_input_list(i)
+018ac7ff A sizeof(ConfigEncoder)
+018ac815 A shut_down_when_done!!!
+018ac82c A convertThreadFunction () 1
+018ac848 A CreateThread hThreadConvert 0x%08x
+018ac86c A leftover on ts stream, why?
+018ac888 A FixFileThreadFunction () 0
+018ac8a3 A about to end
+018ac8b0 A user cancelled fixing
+018ac8c6 A FixFileThreadFunction () 1
+018ac8e4 A CreateThread hThreadFixFile 0x%08x
+018ac908 A CreateThread, hThreadPlay 0x%08x
+018ac92c A CreateThread, hThreadSeek 0x%08x
+018ac99c A MbP?`
+018ac9c0 A open_stream %s ...
+018ac9d4 A open_stream end
+018ac9e4 A demux_open ...
+018ac9f3 A demux_open end
+018aca04 A Video: Cannot read properties.
+018aca24 A [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f
+018aca66 A ID_FILENAME=%s
+018aca76 A ID_DEMUXER=%s
+018aca85 A No stream found.
+018aca97 A ID_VIDEO_FORMAT=%.4s
+018acaad A ID_VIDEO_FORMAT=0x%08X
+018acac5 A ID_VIDEO_BITRATE=%d
+018acada A ID_VIDEO_WIDTH=%d
+018acaed A ID_VIDEO_HEIGHT=%d
+018acb01 A ID_VIDEO_FPS=%5.3f
+018acb15 A ID_VIDEO_ASPECT=%1.4f
+018acb2c A ID_AUDIO_FORMAT=%.4s
+018acb42 A ID_AUDIO_FORMAT=%d
+018acb56 A ID_AUDIO_BITRATE=%d
+018acb6b A ID_AUDIO_RATE=%d
+018acb7d A ID_AUDIO_NCH=%d
+018acb8e A init index failed
+018acba0 A ID_LENGTH=%.2lf
+018acbb1 A myself
+018acbbc A pnmThumbnail:address
+018acbd5 A format=bgr24
+018acbe2 A scale=80:60
+018acbee A pnmThumbnail:
+018acbfc A scale=
+018acc04 A Error opening/initializing the selected video_out (-vo) device.
+018acc45 A _oldargs_
+018acc52 A ID_VIDEO_CODEC=%s
+018acc65 A we got thumb
+018acc72 A failed to get thumb
+018acc86 A scale=-1:-1
+018acc92 A expand
+018acc99 A format=rgb24
+018accab A %I64x, %d
+018accb8 A smart merge done, cur pos is 0x%I64x
+018acce0 A DynSyncPoint : can not find demanded pts by -1
+018acd0f A DynSyncPoint : hit file start
+018acd30 A stream_read: WARNING! s->buf_pos>s->buf_len
+018acd60 A FPS not specified in the header or invalid, use the -fps option.
+018acda2 A demux_seek 0
+018acdaf A AudSyncPoint 1
+018acdc0 A org.ext.pack.lst
+018acdd1 A GenVidPackListTs ext 0
+018acde8 A GenVidPackListTs ext 1
+018acdff A org.tab.pack.lst
+018ace10 A GenAllPackList 0
+018ace21 A GenAllPackList 1
+018ace32 A org.1st.pack.lst
+018ace43 A num_discard2 0
+018ace52 A num_discard2 1
+018ace61 A GenVidPackList2 0
+018ace73 A GenVidPackList2 1
+018ace85 A why can't we step forward!
+018acea0 A WholeEndFrame 0
+018aceb0 A WholeEndFrame 1
+018acec0 A demux_seek 2
+018acecd A AudSyncPoint 3
+018acedc A org.ext2.pack.lst
+018aceee A GenVidPackListTs ext2 0
+018acf06 A GenVidPackListTs ext2 1
+018acf1e A WholeFirstKey 0
+018acf2e A WholeFirstKey 1
+018ad03c A pre_valid_frame 0
+018ad04e A pre_valid_frame 1
+018ad060 A org.pre.pack.lst
+018ad071 A num_discard 0
+018ad07f A num_discard 1
+018ad08d A idr1recovery2 %d
+018ad09f A GenVidPackList 0
+018ad0b0 A GenVidPackList 1
+018ad0c1 A pre_valid_frame2 0
+018ad0d4 A pre_valid_frame2 1
+018ad0e7 A single_gop_info 0
+018ad0f9 A single_gop_info 1
+018ad10b A org.end.pack.lst
+018ad11c A GenVidPackList3 0
+018ad12e A GenVidPackList3 1
+018ad2a4 A init mp4smart index failed
+018ad3f0 A mp4smart_gop_pos 0
+018ad403 A mp4smart_gop_pos 1
+018ad416 A mp4smart_gop_pos 2
+018ad429 A mp4smart_gop_pos 3
+018ad538 A no sound
+018ad541 A unknown video
+018ad5a4 A in funcCloseMovieFile()
+018ad5bc A reset PlayOver to 1 in funcCloseMovieFile()
+018ad5e9 A *** uninit(0x%X)
+018ad5fb A uninit_acodec
+018ad609 A uninit_vcodec
+018ad617 A %s okay
+018ad620 A free_demuxer
+018ad62d A uninit_stream
+018ad63b A uninit_vo
+018ad645 A uninit_getch2
+018ad654 A [[[uninit getch2]]]
+018ad669 A uninit_vobsub
+018ad677 A uninit_spudec
+018ad685 A uninit_ao
+018ad68f A uninit_input
+018ad69c A sub_free
+018ad6a5 A funcCloseMovieFile() okay
+018ad6bf A video_read_frame
+018ad6d0 A check_framedrop
+018ad6e0 A decode_video
+018ad6ed A decode video
+018ad6fa A pts after filters MISSING
+018ad715 A pts value < previous
+018ad72b A exit_player
+018ad738 A CPUflags:  MMX: %d MMX2: %d 3DNow: %d 3DNow2: %d SSE: %d SSE2: %d
+018ad77c A Compiled for x86 CPU with extensions:
+018ad7a7 A  MMX2
+018ad7b2 A  SSE2
+018ad7bc A dec : codecs configure failed, bizzard!
+018ad7e4 A Cannot load bitmap font: %s
+018ad801 A font/font.desc
+018ad810 A /usr/local/share/mplayer/font/font.desc
+018ad838 A Using %s timing
+018ad84c A allocate dynamic memory failed
+018ad870 A playThreadFunction() 0
+018ad887 A Starting playback...
+018ad89d A play_audio
+018ad8a8 A decode_audio
+018ad8b9 A FATAL: Could not initialize video filters (-vf) or video output (-vo).
+018ad901 A vo_check_events
+018ad911 A calc_sleep_time
+018ad921 A flip_page
+018ad92b A sleep_timer
+018ad937 A av_sync
+018ad940 A need sync : audio pts %f, video pts %f, audio_delay %f
+018ad97a A            ************************************************
+018ad9b6 A            **** Your system is too SLOW to play this!  ****
+018ad9f2 A            ************************************************
+018ada2f A Possible reasons, problems, workarounds:
+018ada58 A - Most common: broken/buggy _audio_ driver
+018ada83 A   - Try -ao sdl or use the OSS emulation of ALSA.
+018adab5 A   - Experiment with different values for -autosync, 30 is a good start.
+018adafd A - Slow video output
+018adb11 A   - Try a different -vo driver (-vo help for a list) or try -framedrop!
+018adb59 A - Slow CPU
+018adb64 A   - Don't try to play a big DVD/DivX on a slow CPU! Try some of the lavdopts,
+018adbb2 A     e.g. -vfm ffmpeg -lavdopts lowres=1:fast:skiploopfilter=all.
+018adbf3 A - Broken file
+018adc01 A   - Try various combinations of -nobps -ni -forceidx -mc 0.
+018adc3d A - Slow media (NFS/SMB mounts, DVD, VCD etc)
+018adc69 A   - Try -cache 8192.
+018adc7e A - Are you using -cache to play a non-interleaved AVI file?
+018adcb9 A   - Try -nocache.
+018adccb A Read DOCS/HTML/en/video.html for tuning/speedup tips.
+018add01 A If none of this helps you, read DOCS/HTML/en/bugreports.html.
+018add41 A autoq
+018add47 A play audio_out->reset 0
+018add5f A play audio_out->reset 1
+018add77 A play 1 audio_out->reset 0
+018add91 A play 1 audio_out->reset 1
+018addab A 1 == StopFlag
+018addb9 A play 2 audio_out->reset 0
+018addd3 A play 2 audio_out->reset 1
+018added A 1 == PauseFlag
+018addfc A playThreadFunction() 1
+018ade14 A myself
+018ade1b A -font
+018ade25 A directx
+018ade2d A d:\tdj.mpg
+018ade3d A direct3d:
+018ade47 A vobsub
+018ade4e A Cannot load subtitles: %s
+018ade6e A sub_forced_only
+018ade7e A open_stream
+018ade8a A demux_open
+018ade95 A demux_open2
+018adea1 A video_read_properties
+018adeb8 A Video: Cannot read properties.
+018aded8 A [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f
+018adf1a A width %d
+018adf24 A height %d
+018adf2f A fps %f
+018adf38 A FPS not specified in the header or invalid, use the -fps option.
+018adf7a A audio only
+018adf85 A read_subtitles_file
+018adf99 A ID_FILENAME=%s
+018adfa9 A ID_DEMUXER=%s
+018adfb8 A ID_VIDEO_FORMAT=%.4s
+018adfce A ID_VIDEO_FORMAT=0x%08X
+018adfe6 A ID_VIDEO_BITRATE=%d
+018adffb A ID_VIDEO_WIDTH=%d
+018ae00e A ID_VIDEO_HEIGHT=%d
+018ae022 A ID_VIDEO_FPS=%5.3f
+018ae036 A ID_VIDEO_ASPECT=%1.4f
+018ae04d A ID_AUDIO_FORMAT=%.4s
+018ae063 A ID_AUDIO_FORMAT=%d
+018ae077 A ID_AUDIO_BITRATE=%d
+018ae08c A ID_AUDIO_RATE=%d
+018ae09e A ID_AUDIO_NCH=%d
+018ae0af A preinit_libvo
+018ae0c0 A Error opening/initializing the selected video_out (-vo) device.
+018ae101 A init_video_filters
+018ae114 A _oldargs_
+018ae121 A scale
+018ae127 A blackframe
+018ae132 A init_video_codec
+018ae143 A ID_VIDEO_CODEC=%s
+018ae158 A AutoQ: setting quality to %d.
+018ae177 A init_vo
+018ae17f A ID_AUDIO_CODEC=%s
+018ae192 A av_init
+018ae19a A Audio: no sound
+018ae1ac A Freeing %d unused audio chunks.
+018ae1cd A Video: no video
+018ae1e0 A Freeing %d unused video chunks.
+018ae204 A FPS forced to be %5.3f  (ftime: %5.3f).
+018ae22d A init index failed
+018ae25c A ID_LENGTH=%.2lf
+018ae26d A seek_vobsub_reset
+018ae27f A facApi/facPlay.c
+018ae292 A I am wasted!
+018ae2a0 A const_actual_start : i64_pts_ms %d > i64GopEnd %d
+018ae2d4 A const_actual_start : i64_pts_ms %d < i64GopPos %d
+018ae308 A avi_actual_start : never be here
+018ae329 A pFrameNode
+018ae334 A decode_without_output rewind file
+018ae356 A received re-meet first signal
+018ae374 A normal seek to restart pos %I64d, 0x%I64x, gop pts %f, frame pts %f, frame pos %I64d, 0x%I64x
+018ae3d4 A bizzard : it should be 0 starting!
+018ae3f8 A end of file while decoding audio data for vu
+018ae428 A ###seek thread normal end %I64d, 0x%I64x
+018ae452 A funcDecodeOneFrame : eof
+018ae46d A noname.edl
+018ae478 A %.2f%c%.2f%c0
+018ae487 A facStepForward : eof
+018ae49c A total time used %d(ms), read %d, render %d, decode %d
+018ae4d3 A rawdv seek : eof
+018ae4e4 A 98:32
+018ae4f8 A -1:-1
+018ae51f A A333333
+018ae548 A 333333
+018ae5b8 A over the frame we need!
+018ae5d0 A p_decoder_point->i64DecOrderPos, %I64d, 0x%I64x,
+018ae601 A  p_seek_point->i64DecOrderPos %I64d, 0x%I64x
+018ae62f A facApi/facPreroll.c
+018ae648 A ++seek function %I64d, 0x%I64x
+018ae668 A normal seek to restart pos %I64d, 0x%I64x, gop pts %f, frame pts %f, frame pos %I64d, 0x%I64x
+018ae6c8 A no more room for long range search 1
+018ae6f0 A no more room for long range search 2
+018ae715 A rewind file
+018ae724 A --seek function normal end %I64d, 0x%I64x
+018ae750 A after seek function pos %I64d
+018ae76f A goto point %I64d, 0x%I64x
+018ae78c A ==========================================================================
+018ae7d8 A Error at audio filter chain pre-init!
+018ae800 A Could not open/initialize audio device -> no sound.
+018ae838 A can not init audio output device
+018ae85c A AO: [%s] %dHz %dch %s (%d bytes per sample)
+018ae88c A AO: Description: %s
+018ae8a0 A AO: Author: %s
+018ae8b0 A AO: Comment: %s
+018ae8c4 A Couldn't find matching filter/ao format!
+018ae8f0 A DynSyncPoint : can not find demanded pts by -1
+018ae91f A DynSyncPoint : hit file start
+018ae940 A ConstSyncPoint : can not find demanded pts by -1
+018ae974 A ConstSyncPoint :  hit file start
+018ae995 A PrerollFromSeek() start
+018ae9b0 A flv : not supported any more...
+018ae9d0 A pts after preroll audio %f, video %f
+018ae9f6 A iDiscardSize %d, ulBound %d
+018aea13 A iDiscardSize now is %d
+018aea2b A preroll decode_audio 0
+018aea42 A preroll decode_audio 1
+018aea5c A end of file while discarding audio data
+018aea84 A memmove 0
+018aea8e A memmove 1
+018aea98 A leftover sh_audio->a_out_buffer_len %d
+018aeac0 A PrerollFromSeek() okay
+018aeade A zDInternal error, put_bits buffer too small
+018aeb0c A ./ffmpeg/libavcodec/put_bits.h
+018aeb2b A s->buf_ptr < s->buf_end
+018aeb43 A Assertion %s failed at %s:%d
+018aeb61 A no enough pid counter slots
+018aeb7d A facApi/fixMpeg.c
+018aeb90 A 0 >= * ip_size_coded
+018aeba5 A N > 0
+018aebab A leftover on ts stream, why?
+018aebc8 A no enough packets in audio pre part
+018aebec A no enough packets in audio end part
+018aec10 A why N <= 0, is_start %d
+018aec29 A not implemented yet
+018aec43 A Gpause
+018aec4a A progress unable
+018aec5f A %d/%d
+018aec6c A 00:00:00
+018aecd7 A Bitem %d, %s
+018aece5 A 00:00:00.000
+018aecf7 A noname.png
+018aed09 A seg %d is selected
+018aed1d A fac cut open %s start
+018aed34 A new size of thumb %dx%d
+018aed4d A invalid movie duration
+018aed64 A %dx%d
+018aed6a A fac cut open %s end
+018aed7f A .[fix]
+018aed86 A facFixFile 0
+018aed93 A facFixFile 1
+018aeda2 A item %d: %s
+018aede6 A %f %f %d
+018aedf0 A edl : i64pos is 0x%x, i64pos2 is 0x%x
+018aee18 A edl : i64pos is 0x%x, i64SeekRange - 1 is 0x%x
+018aee48 A noname.edl
+018aee53 A Smart Cutter for DV and DVB
+018aee6f A MovieShop Quick Movie Editor
+018aee98 A @circle
+018aef70 A 00:00:00.000 - 00:00:00.000
+018aef8c A add list MiddleMpiToThumb 0
+018aefa8 A add list MiddleMpiToThumb 1
+018aefc4 A add smart1movieshop0 0 %d
+018aefdf A add smart1movieshop0 1 %d
+018aeffa A add list 0
+018af005 A add list 1
+018af010 A stop play 0
+018af01c A stop play 1
+018af028 A is_same_source_movie 0
+018af03f A is_same_source_movie 1
+018af056 A convert MiddleMpiToThumb 0
+018af071 A convert MiddleMpiToThumb 1
+018af08c A convert facCloseMovieFile 0
+018af0a8 A convert facCloseMovieFile 1
+018af0c4 A cut_convert_movie 0
+018af0d8 A cut_convert_movie 1
+018af0ec A context menu
+018af0fc A move, src %d, dst %d, size %d
+018af11b A context menu whole
+018af1f2 A SMART CUT PS/TS
+018af202 A Smart Video
+018af20e A Smart Audio
+018af22f A ATo apply this option, pleaes EXIT the program and run it again!
+018af271 A Font File Name(*.ttf)
+018af295 A  [-100 to +100]
+018af2a5 A i_height %d
+018af2b2 A i_width %d
+018af2c0 A full speed run progress : %d%%
+018af2e7 A publisher.ini
+018af2fc A http://reg.fame-ring.com/index.html
+018af320 A http://www.fame-ring.com/index.html
+018af349 A FameRing
+018af3ad A MovieShopBrowser
+018af414 A http://www.fame-ring.com/without.re-encoding.html
+018af446 A mailto:support@fame-ring.com
+018af464 A False input '%s' for hex value
+018af483 A seeking invalid position
+018af578 A key string is %s
+018af58a A ./profile/key.txt
+018af59c A %.12f
+018af5a4 A SOFTWARE\Digital River\SoftwarePassport\
+018af5cd A BuyURL
+018af5d4 A http://www.fame-ring.com/store.html
+018af5f8 A http://www.regnow.com/contact.html
+018af61b A help.chm
+018af624 A Configurations
+018af634 A Frame Accurate Movie EngineeRing
+018af655 A Stream Fix
+018af660 A TME Mode
+018af669 A mail : support@@fame-ring.com
+018af687 A version : 1.11.3
+018af698 A Whole  GOP  Mode
+018af6a9 A GOP Cut or Frame Accurate Cut
+018af6c7 A Pos:(0x)
+018af79b A Video Setting
+018af7a9 A Bps(kb):
+018af7b7 A vAspect:
+018af7cd A Fps(vs):
+018af7d6 A 29.97(ntsc)
+018af7e2 A 25(pal)
+018af7ea A 24(film)
+018af7f3 A 15(anim)
+018af7fc A 10(3gp)
+018af804 A 23.97(ext)
+018af80f A 59.94(ext)
+018af81a A 30(ext)
+018af822 A 50(ext)
+018af82a A 60(ext)
+018af834 A -1 x -1 means keep original size
+018af855 A Width
+018af85f A Height
+018af8a8 A Audio Setting
+018af8ba A Samp/S:
+018af8c2 A 48000
+018af8c8 A 44100
+018af8ce A 32000
+018af8d4 A 22050
+018af8da A VolGain:
+018af8e3 A Gain : 0 [-100 to +100]
+018af924 A Logo Image File Name(*.jpg;*.png;*.bmp)
+018af94c A *.jpg;*.png;*.bmp
+018af95e A new logo file '%s' selected
+018af990 A only '*.jpg *.png *.bmp *.raw' supported!
+018af9bc A Output Image File Name(*.jpg;*.png;*.bmp;*.raw)
+018af9ec A *.jpg;*.png;*.bmp;*.raw
+018afa18 A current : 
+018afa26 A key code APP_BRO %d
+018afa3b A key code APP_CUT %d
+018afa50 A key code APP_BRO_CUT %d
+018afa69 A key code error
+018afa78 A 00:00:00.000 - 00:00:00.000
+018afa94 A len of lvstr is %d
+018afaa8 A Font File Name(*.cfp)
+018afac0 A %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d
+018afaf8 A save profile : %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d
+018afb80 A YouTube
+018afb88 A profile %s selected
+018afb9d A PspAvc
+018afba4 A PspXvid
+018afbac A PspDivx
+018afbb4 A PspPmp
+018afbbb A iPodAvc
+018afbc3 A iPodXvid
+018afbcc A iPodDivx
+018afbd5 A Archos
+018afbdc A AppleTV
+018afbfa A iPhone
+018afc05 A NOKIA
+018afc0b A SonyEr
+018afc14 A reset profile : %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d
+018afc5c A Default
+018afc64 A load profile : %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d
+018afcac A GetConfigValues () 0, smart1movieshop0 %d
+018afcd7 A GetConfigValues () 1
+018afcec A callbackConvert () 0
+018afd01 A chaInputFileName %s
+018afd16 A bro1cut2 %d
+018afd23 A cut batch convert
+018afd35 A dummy.mpg
+018afd3f A strlen(chaInputFileName)
+018afd58 A GetEncoderConfig 0
+018afd6b A GetEncoderConfig () 0
+018afd84 A please at least select a input file
+018afda8 A GetEncoderConfig 1
+018afdbb A GetConfigValues 0
+018afdcd A GetConfigValues 1
+018afddf A input name %s
+018afdee A output name %s
+018afdfe A GetEncoderConfig () 1
+018afe14 A facConvert 0
+018afe21 A facConvert 1
+018afe2e A Convert Movie Format
+018afe48 A Default
+018afe50 A Reset to Default Profile
+018afe69 A Current Profile Is :
+018afe8d A Set Vid
+018afe95 A Set Video Parameters
+018afeaa A Set Aud
+018afeb2 A Set Audio Parameters
+018afed1 A Accept Settings
+018afee1 A Convert
+018afee9 A Start Converting
+018afefa A Cancel
+018aff8c A Batch Convert Movie Format
+018affa7 A ConvertPanel 0
+018affb6 A ConvertPanel 1
+018affc8 A callbackConvert 0, smart1movieshop0 %d
+018afff0 A callbackConvert 1
+018b0002 A Batch Convert Movie Set
+018b0033 A REAL9 AUDIO
+018b003f A MPEG2 VIDEO
+018b004b A AVC/H264
+018b0054 A MPEG4 VIDEO
+018b0065 A VFW VP6
+018b006d A DV VIDEO
+018b007e A YUV YV12
+018b0087 A REAL9 VIDEO
+018b0093 A SMART CUT PS/TS
+018b00a3 A OUTPUT MPEG PS
+018b00b2 A OUTPUT MPEG TS
+018b00c1 A OUTPUT DVD
+018b00cc A OUTPUT AVI
+018b00d7 A OUTPUT QT MOV
+018b00e5 A OUTPUT MP4
+018b00f0 A OUTPUT FLV
+018b00fb A OUTPUT RMVB
+018b0107 A OUTPUT WMV
+018b0112 A OUTPUT MKV
+018b011d A OUTPUT DV
+018b0127 A OUTPUT MXF
+018b0132 A OUTPUT RAWVIDEO
+018b0142 A OUTPUT RAWAUDIO
+018b0154 A unknown pos type
+018b0165 A %02d:%02d:%02d.%03d
+018b0179 A %02d:%02d:%02d
+018b0189 A ERROR: %s
+018b0194 A CANCEL
+018b019c A Video
+018b01a2 A *.{m2ts,mts,ts,trp,tp,mpg,mpeg,vob,mp4,mov,rec}
+018b01d3 A Browse Folder
+018b01e3 A ./profile/vs_browser.ini
+018b0206 A ./profile/key.txt
+018b021b A ./profile/vs_fame.ini
+018b0231 A ./profile/mfi.ini
+018b0244 A CreateProcess failed!
+018b025a A child process exits!
+018b026f A OpenProcessToken
+018b0280 A SeShutdownPrivilege
+018b0294 A AdjustTokenPrivileges
+018b02aa A ExitWindowsEx
+018b02b8 A Crop Image
+018b02cc A right
+018b02d2 A bottom
+018b02de A Cancel
+018b0310 A Resize Image
+018b031d A old width
+018b0327 A old height
+018b0332 A new width
+018b033c A new height
+018b0364 A File Name : 
+018b0371 A File Dimension : 
+018b0383 A %dx%dx%d
+018b038c A File Format : 
+018b039b A fac_desktop.bmp
+018b03ab A WallPaper Set to '%s'
+018b03c1 A Hovering
+018b03ca A Convert File Format
+018b03de A View Media
+018b03e9 A Edit Media
+018b03f4 A Physically Delete File
+018b0414 A Remove from Batch
+018b0426 A Media Info
+018b0431 A incoming data len %d
+018b0447 A leading char is %c
+018b045b A wrap box drag %s
+018b046d A incoming data processed okay
+018b048a A wrap box start drag %s
+018b04dc A Image File
+018b04e7 A *.{jpg,png,bmp,raw}
+018b050c A only '*.jpg *.png *.bmp *.raw' supported!
+018b0549 A you should not get this!
+018b0562 A Dimension : 
+018b056f A Format : 
+018b0579 A prev not get image
+018b058c A next not get image
+018b059f A File Name
+018b05a9 A go back
+018b05b1 A go back to browser
+018b05c4 A save to other format
+018b05d9 A open image file
+018b05e9 A save to other image file
+018b0602 A delete current image file
+018b061c A add current image file to media bin
+018b0640 A open previous image file
+018b0659 A open next image file
+018b066e A start slide show
+018b067f A to and back from full screen
+018b069c A zoom in(+)
+018b06a7 A zoom out(-)
+018b06b3 A view in actual size
+018b06c7 A best fit to windows
+018b06db A fit to windows width
+018b06f0 A fit to windows height
+018b0706 A rotate left
+018b0712 A rotate right
+018b071f A rotate 180 degrees
+018b0732 A flip horizontal
+018b0742 A flip vertical
+018b0750 A crop image
+018b075b A resize image
+018b0768 A set image as wall paper
+018b0780 A image property
+018b078f A help document
+018b0840 A &Next Image
+018b084c A &Previous Image
+018b085c A S&lide Show
+018b0868 A Toggle &Full Screen
+018b087c A &File
+018b0882 A &Open
+018b0888 A Save As
+018b0890 A &Save
+018b0896 A &Delete
+018b089e A &Close
+018b08a5 A &View / Zoom
+018b08b2 A Zoom &In(+)
+018b08be A Zoom &Out(-)
+018b08cb A &ActualSize
+018b08d7 A &BestFit
+018b08e0 A Fit&Width
+018b08ea A Fit&Height
+018b08f5 A &Modify
+018b08fd A Conver&t
+018b0906 A &Resize
+018b090e A &Crop
+018b0914 A Rotate Left
+018b0920 A Rotate Right
+018b092d A Rotate 180
+018b0938 A Flip Horizontal
+018b0948 A Flip Vertical
+018b0956 A &Add to Media Bin
+018b0968 A Set &WallPapaer
+018b0978 A Pr&operty
+018b0982 A Quick Image Editor
+018b0998 A Pause
+018b099e A Resume
+018b09a5 A jpg format selected
+018b09b9 A raw format selected
+018b09cd A png format selected
+018b09e1 A bmp format selected
+018b09f5 A already running...
+018b0a0b A received stop_convert_flag a
+018b0a28 A received stop_convert_flag b
+018b0a45 A done!
+018b0a50 A convert image : get_rgb_image %s
+018b0a77 A Convert Image Format
+018b0a9c A Quality:
+018b0aaa A Convert
+018b0af4 A Batch Convert Image Format
+018b0b3b A Thumb::URI
+018b0b46 A file://%s
+018b0b50 A Thumb::MTime
+018b0b62 A Thumb::Image::Width
+018b0b79 A Thumb::Image::Height
+018b0b91 A Thumb::Mimetype
+018b0ba1 A image/jpeg
+018b0bcc A jpeg depth is %d
+018b0bde A Thumb::
+018b0be6 A Thumb::URI
+018b0bf1 A Thumb::MTime
+018b0c03 A Thumb::Image::Width
+018b0c17 A Thumb::Image::Height
+018b0c2c A Thumb::Mimetype
+018b0c3f A can't open %s
+018b0c50 A bmp buf alloc failed
+018b0c68 A bmp file %s open failed
+018b0c8b A ./cache/
+018b0c97 A %08x_%05d
+018b0ca1 A ./cache/cache.log
+018b0cb3 A ./cache/cache2.log
+018b0cc8 A 1.4.3
+018b0cd0 A PNG Failed to init png pointer
+018b0cf0 A PNG Failed to init png infopointer
+018b0d13 A PNG Internal error!
+018b0d2c A MSGTR_LIBVO_PNG_ErrorOpeningForWriting
+018b0d53 A PNG Init IO
+018b0d5f A PNG Write Info
+018b0d6e A PNG Set BGR Conversion
+018b0d88 A MSGTR_LIBVO_PNG_ErrorInCreatePng
+018b0da9 A PNG Creating Row Pointers
+018b0dc3 A PNG Writing Image Data
+018b0dda A PNG Write End
+018b0de8 A PNG Destroy Write Struct
+018b0e1b A ./1280x800.raw
+018b0e2a A bro/photo/SwsFunc.c
+018b0e45 A out.raw
+018b0e4d A sws test ends
+018b0e5b A sws run end
+018b0e74 A what a bizzard, should have thumb cache here
+018b0ea1 A impossible
+018b0eac A Jpeg Photo
+018b0eb7 A Png Photo
+018b0ec1 A Bmp Photo
+018b0ecb A Raw Photo
+018b0ed5 A unknowm photo format
+018b0eea A ./cache/
+018b0ef8 A Current Frame As Thumb
+018b0f0f A Open Movie File
+018b0f1f A Movie Property
+018b0f2e A Previous Movie
+018b0f3d A Next Movie
+018b0f48 A Auto Next
+018b0f54 A file : %s
+018b0f5e A format : %s
+018b0f6a A video : %s
+018b0f75 A dim : %dx%d
+018b0f81 A audio : %s
+018b0f8c A len(sec) : %f
+018b0f9c A change thumb nail of current movie
+018b0fc0 A please STOP playing before setting thumb!
+018b0ff1 A button undefined
+018b1015 A you should not get this!
+018b102e A prev not get image
+018b1041 A next not get image
+018b1054 A +++++++++++PlayOpenFile %s start
+018b1076 A 00:00:00.000
+018b1083 A invalid movie duration
+018b109c A +++++++++++PlayOpenFile %s end
+018b10bc A open file
+018b10c8 A handle to xidQuickView empty!!!
+018b10e8 A Volume
+018b10f4 A play window
+018b1100 A 01:23:45.678
+018b1111 A go back seconds
+018b1125 A go back one frame
+018b1137 A play/pause
+018b1146 A go forward one frame
+018b115f A go forward seconds
+018b1172 A capture current frame to file
+018b1190 A mute or speak
+018b119e A movie tools
+018b1218 A C:\Windows
+018b1223 A out%dx%dx%dx%d.png
+018b1236 A no icon found
+018b1244 A node name %s
+018b1252 A abs_path %s
+018b125f A label %s
+018b1269 A insert tree failed
+018b127c A Net Work
+018b1285 A My Computer
+018b1291 A we got CSIDL_DRIVES
+018b12a5 A we got CSIDL_NETWORK
+018b12ba A absolute path is : 
+018b12ce A gdz : bizzard
+018b12dc A Now Enum My Computer
+018b12f2 A disk!!!
+018b12fa A CSIDL_NETWORK is %s
+018b130f A CSIDL_DRIVES is %s
+018b1323 A display name is : 
+018b1338 A cb_BatchMovie called
+018b134d A Batch Movie Convert
+018b1364 A handle to xidQuickView empty!!!
+018b1384 A cb_BatchPhoto called
+018b1399 A search_list_cb %s
+018b13ac A GetWindowPlacement return %d
+018b13ca A err 2 is 0x%08x
+018b13db A File Name : 
+018b13e8 A File Time : 
+018b13f5 A File Size : 
+018b1404 A file %s get_movie_info failed
+018b1423 A Clear Media Batch
+018b1435 A SetWindowPlacement return %d
+018b1453 A drop box got drop %s
+018b146c A quick movie editor unregistered!
+018b148d A opening...
+018b1498 A opened okay
+018b14a4 A file %s get_photo_info failed
+018b14c3 A %dx%dx%d
+018b14cc A %dx%d : %.3f(s)
+018b14dc A selected: %s
+018b14ec A %d items found and put into batch
+018b150e A no item found
+018b151c A added/selected: %s
+018b1530 A Hovering
+018b1539 A Convert File Format
+018b154d A View Media
+018b1558 A Edit Media
+018b1563 A Physically Delete File
+018b1583 A Remove from Batch
+018b1595 A Media Info
+018b15a0 A incoming data len %d
+018b15b6 A leading char is %c
+018b15ca A wrap box drag %s
+018b15dc A incoming data processed okay
+018b15f9 A wrap box start drag %s
+018b164c A Smart Mate for DV and DVB
+018b1666 A MovieShop Browser
+018b1678 A label
+018b167e A Go to Web Browser
+018b1690 A Go to Web Mail
+018b16a0 A Add current location to bookmarks
+018b16c4 A Reload content of current location
+018b16e7 A quick movie editor
+018b16fa A quick photo editor
+018b1710 A Help ducuments, support and About us
+018b1735 A Search in viewed media files
+018b1752 A Quick Search 
+018b1760 A Folders
+018b1768 A Desktop
+018b1770 A C:\Windows
+018b177b A desktop path is : 
+018b1791 A Favorites
+018b179e A Go To Parent Directory
+018b17ba A Convert
+018b17c4 A Convert File Into Other Format
+018b17e3 A Batch
+018b17e9 A Add File Into Media Batch
+018b1803 A Remove
+018b180a A Delete File From Disk
+018b1820 A ThumbNails
+018b182b A Details
+018b1838 A Change File List View
+018b185d A Sort File List
+018b186c A Media Batch  <Drag & Drop files here>
+018b1892 A Photos
+018b189c A Convert Photos Into Other Format
+018b18bd A Movies
+018b18c4 A Convert Movies Into Other Format
+018b18ea A Hide Media Batch
+018b18fb A Directory
+018b1905 A File Name
+018b190f A Fmt Description
+018b191f A Dimensions
+018b192a A Show Media Batch
+018b1a00 A C:/DragTest/
+018b1a0d A &File
+018b1a13 A &Open File
+018b1a1e A &New Folder
+018b1a2a A &Property
+018b1a34 A E&xit
+018b1a3a A &Edit
+018b1a40 A Paste
+018b1a46 A Select &All
+018b1a52 A UnSelect All
+018b1a5f A Reverse Selection
+018b1a71 A Add to Media Batch
+018b1a84 A Quick Search
+018b1a91 A Rename
+018b1a98 A Delete
+018b1a9f A &View
+018b1aa5 A Show Folders &Tree
+018b1ab8 A Show F&avorites
+018b1ac8 A Show Media &Batch
+018b1ada A View Thumbnails
+018b1aea A View Details
+018b1af7 A Refresh
+018b1aff A &Tool
+018b1b05 A &Convert File Format
+018b1b1a A &View Media
+018b1b26 A &Edit Media
+018b1b32 A Go On &Web
+018b1b3d A Send E&mail
+018b1b49 A &Load Bookmark
+018b1b58 A &Save Bookmark
+018b1b67 A &Options
+018b1b70 A &Help
+018b1b76 A Content
+018b1b7e A &About
+018b1c4c A Dummy Window
+018b1cdc A num of selected is %d
+018b1cf9 A %s %s %d %d:%d:%d %d
+018b1d3a A %d/%d/%02d %d:%02d %s
+018b1daa A %.1f GB
+018b1db2 A %.1f MB
+018b1dba A %.1f KB
+018b1dc2 A %d bytes
+018b1dcb A %d media(s) 
+018b1e20 A not message for context menu
+018b1e44 A Really send '%s' to the Recycle Bin?
+018b1e69 A Really delete '%s'?
+018b1e80 A Really send these %d files to the Recycle Bin?
+018b1eaf A Really delete these %d files?
+018b1ecd A Notice
+018b1ed4 A Preparing to delete...
+018b1eeb A Deleting files...
+018b1f74 A Hovering
+018b1f80 A file %s get_photo_info failed
+018b1f9f A %dx%dx%d
+018b1fa8 A file %s get_movie_info failed
+018b1fc7 A %dx%d : %.3f(s)
+018b1fd7 A not message for drop on entry
+018b2044 A @-12DnArrow 
+018b2051 A @-18UpArrow 
+018b2108 A New Folder
+018b2113 A Rename
+018b211a A Delete
+018b2121 A Convert File Format
+018b2135 A View Media
+018b2140 A Edit Media
+018b2154 A Paste
+018b215a A Add To Media Batch
+018b216d A Add To Favorites
+018b2192 A Floppy Disk
+018b219e A Removable Disk
+018b21ad A Local Disk
+018b21b8 A Compact Disk
+018b21c5 A Network Disk
+018b21d2 A RAM Disk
+018b21db A Location
+018b21e4 A File Types
+018b21ef A Directory
+018b21f9 A All Files (*)
+018b2208 A Go back one directory in the history
+018b2230 A Go forward one directory in the history
+018b2258 A Go to the parent directory
+018b2273 A Refresh this directory
+018b228a A Delete file(s)
+018b2299 A Create new directory
+018b22ae A List mode
+018b22b8 A Wide list mode
+018b22c7 A Detail mode
+018b22d4 A Could not create directory '%s'. You may not have permission to perform this operation.
+018b232c A An error ocurred while trying to delete '%s'.
+018b235a A File '%s' already exists!
+018b2374 A Unable to rename '%s' to '%s'
+018b24a0 A New Folder
+018b24ab A Name New Folder :
+018b24bd A New Folder tree: %s in %s
+018b24d8 A New Name :
+018b24e3 A Rename tree: %s
+018b24f4 A label before rename %s
+018b250c A label after rename %s
+018b2523 A Delete tree: %s
+018b2534 A tree copy empty node
+018b2549 A tree copy null node
+018b255d A Cut Paste tree: %s --> %s
+018b2578 A Copy Paste tree: %s --> %s
+018b2594 A context tree invalid input: %s
+018b25b4 A Bookmark tree: %s
+018b25c7 A Drop tree: %s --> %s
+018b25dd A Drop tree bypass input: %s
+018b25f9 A Drop tree invalid input: %s
+018b2688 A Rename
+018b268f A Delete
+018b269f A Paste
+018b26a5 A Add To Favorites
+018b26be A pAError Deleting Path %s
+018b270c A Error Copying Path %s
+018b2723 A Error Moving Path %s
+018b2739 A sys new path %s
+018b274c A sys rename path from %s to %s
+018b276b A sys delete path %s
+018b2780 A sys coping file from %s to %s
+018b27a0 A sys moving file from %s to %s
+018b27e4 A brow new folder from %s to %s
+018b2803 A brow rename from %s to %s
+018b281e A brow delete %s
+018b282e A brow cut paste from %s to %s
+018b284c A brow drag drop from %s to %s
+018b286a A brow add favorite %s
+018b2880 A tree reload path %s
+018b2895 A tree add favorite %s
+018b2904 A about:blank
+018b2915 A mailto:
+018b2920 A Clear All Bookmarks
+018b2934 A Import from file
+018b2945 A Export to file
+018b2954 A Delete This
+018b2960 A Property
+018b2969 A delete bookmark : %s
+018b297f A BookMark Name for path : %s
+018b2a18 A DISPLAY
+018b2a20 A C:/DragTest/seek.mpg
+018b2a35 A Purchase a Key Code
+018b2a49 A Continue Trial
+018b2a58 A Not a Registered Version
+018b2a71 A avc.ts
+018b2a78 A bye test_main
+018b2a88 A uibro.txt
+018b2a92 A arg 0 is %s
+018b2a9f A ./profile/user.cfp
+018b2ab6 A arg 1 is %s
+018b2ac4 A :) Byebye ProCut......
+018b2adb A arg %d is %s
+018b2ae9 A discard arg 1 : %s
+018b2b00 A Registered as Browser but running from Framer!
+018b2b2f A GetWindowPlacement return %d
+018b2b4d A err 1 is 0x%08x
+018b2b5e A SetWindowPlacement return %d
+018b2b7c A err 1.5 is 0x%08x
+018b2b8f A ./profile/vs_bookmark.log
+018b2ba9 A directory when exit %s
+018b2bc4 A is_show_bin %d, is_thumbview %d, i_sort_method %d
+018b2bf7 A :) Byebye Browser......
+018b2c13 A ./profile/vs_broswer.log
+018b2c2c A %s opening...
+018b2c3b A %s opened okay
+018b2c4c A what a bizzard, should have thumb cache here
+018b2c79 A ./cache/
+018b2c88 A scrollH : visible %d, value %d
+018b2ca8 A scrollV : visible %d, value %d
+018b2f00 A !!&((())%%%"
+018b2f82 A ERROR, too many payload bits read: %u > %d. Please. report with a link to a sample
+018b30c3 A ANo error
+018b30d0 A Gain control not yet implemented
+018b30f4 A Pulse coding not allowed in short blocks
+018b311d A Invalid huffman codebook
+018b3136 A Scalefactor out of range
+018b314f A Unable to find ADTS syncword
+018b316c A Channel coupling not yet implemented
+018b3194 A Channel configuration not allowed in error resilient frame
+018b31d0 A Bit error in error resilient scalefactor decoding
+018b3204 A Error decoding huffman scalefactor (bitstream error)
+018b323c A Error decoding huffman codeword (bitstream error)
+018b3270 A Non existent huffman codebook number found
+018b329b A Invalid number of channels
+018b32b8 A Maximum number of bitstream elements exceeded
+018b32e6 A Input data buffer too small
+018b3302 A Array index out of range
+018b331c A Maximum number of scalefactor bands exceeded
+018b3349 A Quantised value out of range
+018b3366 A LTP lag out of range
+018b337b A Invalid SBR parameter decoded
+018b339c A SBR called without being initialised
+018b33c4 A Unexpected channel configuration change
+018b33ec A Error in program_config_element
+018b340c A First SBR frame is not the same as first AAC frame
+018b3440 A Unexpected fill element with SBR data
+018b3468 A Not all elements were provided with SBR data
+018b3495 A LTP decoding not available
+018b34b0 A Output data buffer too small
+018b34e0 A libfaad2/faad2mdct.c
+018b34f5 A N % 8 == 0
+018b354b A <jNe:b
+018b35fb A <_DC;
+018b363b A <_=u;
+018b384b A <4H"<
+018b385b A <3B%<$
+018b387b A <a1+<
+018b38d3 A <i`;<
+018b38e5 A K><9^
+018b391d A uH<$A
+018b39c3 A <Z`f<MD
+018b39d3 A <x-i<*
+018b39ed A \m<Yv
+018b39fb A <a$p<
+018b3a13 A <5Kt<
+018b3fbf A <i1|<h
+018b3fcf A <Ity<g
+018b4051 A 6c<4i
+018b405f A <"e`<
+018b4077 A <`&\<i 
+018b4087 A <7OY<3
+018b40af A <4,R<
+018b40cf A <vmL<
+018b418f A <UW)<
+018b41af A <#f#<
+018b41bf A <)k <(
+018b45cb A =9_Q=
+018b45eb A =SPm=
+018b460f A =bNr=
+018b46c7 A =\3s<
+018b471a A 4=k!^:
+018b4779 A =4=Q4
+018b477f A ;O"4=
+018b47b7 A ;:33=e
+018b4845 A y0<`I/=
+018b487a A -=&wN<2/-=N
+018b4892 A ,=}4[<s/,=no_<
+018b48ba A *=BEp<
+018b4957 A <! "=
+018b4c8d A : =~|
+018b4c9b A <g@!=S
+018b4ccb A <~+$=
+018b4d3e A *=Nis<
+018b4d69 A `^<UE,=l%Z<
+018b4d9a A D<L3.=
+018b4dd2 A &<)'0=
+018b4dfb A <TY1=;
+018b4e4b A ;9=3=
+018b4e53 A ;$d3=
+018b4e83 A ;G)4=
+018b4e8d A D4=AHv;
+018b4e9a A d;kt4=
+018b4f13 A =gWk9
+018b4f3b A =UAE:
+018b4feb A =MKI;S
+018b5023 A =bxy;19
+018b5235 A s-<f{
+018b528b A <kQ?<u+
+018b52cb A <*(L<k
+018b52db A <WXO<
+018b532b A <l&_<dU
+018b533b A <oHb<
+018b5383 A <KBp<
+018b5393 A <<Vs<
+018b5941 A  |<2h
+018b5969 A }t<Cp
+018b5987 A <}Tn<
+018b5997 A <H<k<
+018b59a7 A <~!h<
+018b59cf A <wS`<
+018b5a2f A <~ZM<
+018b5a57 A <fZE<
+018b5a67 A <W#B<
+018b5aa7 A <.25<
+018b5abf A <mO0<3D
+018b5ad7 A <Rh+<
+018b5ae7 A <:!(<
+018b5aff A <$3#<
+018b5d07 A =\YU;
+018b5e0b A ='-0;
+018b5e23 A =`4!<
+018b5e9b A =`}3=
+018b5eab A =$iD=
+018b5fb9 A ^><vo
+018b5ff2 A :=Qh&:

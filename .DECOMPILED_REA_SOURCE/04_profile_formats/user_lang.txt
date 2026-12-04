@@ -1,0 +1,324 @@
+;MSG_StopPlayThenCap
+please STOP playing before capture image file!
+;MSG_FailedAlloc 	
+failed to allocate memory!
+;MSG_InPathTooLong 
+Warning : input path name too long, please shorten it to less than 250 bytes!
+;MSG_CutViewEmpty 	
+Window of CutView empty!!!
+;MSG_NoneOpen 		
+none movie opened
+;MSG_ConvRunning 	
+converter already running
+;MSG_DiffSrc 		
+Notice : Segments are not from the same source movie!
+;MSG_InProp 		
+CTRL+O : OPEN video
+;MSG_TtMute 		
+audio out or mute
+;MSG_LblPrev 		
+Prev
+;MSG_TtPrev 		
+go to previous file
+;MSG_LblNext 		
+Next
+;MSG_TtNext 		
+go to next file
+;MSG_LblOpt 		
+Options
+;MSG_TtOpt 		
+Options and tools
+;MSG_LblLang 		
+Lang
+;MSG_TtLang 		
+country and language
+;MSG_LblHelp 		
+Help
+;MSG_TtHelp 		
+help me
+;MSG_LblFixVideo	
+Fix Video File
+;MSG_TtFixVideo	
+Prepare Video File for TsMuxer
+;MSG_TtCapture 	
+capture current frame
+;MSG_LblLink 		
+link
+;MSG_TtLink 		
+Merge to one output movie
+;MSG_LblClearBatch	
+clear
+;MSG_TtClearBatch	
+clear batch list
+;MSG_LblAddBatch 	
+add batch
+;MSG_TtAddBatch 	
+add segments into batch list
+;MSG_TtStartBatch 	
+start batch list recording
+;MSG_LblExit 		
+Exit
+;MSG_TtExit 		
+leave program
+;MSG_TtPlayStop 	
+play / stop
+;MSG_TtStepForw 	
+forward one frame
+;MSG_TtStepBack 	
+backward one frame
+;MSG_TtRedCircle 	
+start transcoding
+;MSG_LblOpen 		
+OPEN
+;MSG_TtOpen 		
+open movie file
+;MSG_TtFforward 	
+fast forward
+;MSG_TtFbackward 	
+fast backward
+;MSG_LblFull 		
+FULL
+;MSG_TtFull 		
+full screen
+;MSG_TtGoStart		
+JUMP TO START POINT
+;MSG_TtGoEnd		
+JUMP TO END POINT
+;MSG_LblClearSegs	
+Clear
+;MSG_TtClearSegs	
+clear all cut points
+;MSG_LblDelSeg		
+Delete
+;MSG_TtDelSeg		
+delete current cut point
+;MSG_LblLoadPrj	
+Load Proj
+;MSG_TtLoadPrj		
+load cut points from project
+;MSG_LblSavePrj	
+Save Proj
+;MSG_TtSavePrj		
+save cut points into project
+;MSG_ActDupName	
+Action when duplicate name met while transcoding:
+;MSG_Rename 		
+Rename
+;MSG_Replace 		
+Replace
+;MSG_Skip 			
+Skip
+;MSG_UseSrc 		
+Use source folder as destination directory
+;MSG_Path 			
+path
+;MSG_BroLast 		
+Browse From Last Dir
+;MSG_SubFont 		
+Subtitle Font File
+;MSG_AutoDeInt 	
+Auto De-Interlace
+;MSG_Purchase 		
+Purchase License
+;MSG_Activate 		
+Activate Key Code
+;MSG_VisitUs 		
+Visit Us
+;MSG_Okay 			
+OK
+;MSG_ChooseLang	
+Choose your prefered language
+;MSG_ReloadLang	
+Please reload program to take effect
+;MSG_BatchRes
+Result Point
+;MSG_BatchInp
+Input File
+;MSG_BatchOut
+Output Path
+;MSG_BatchFmt
+Format
+;MSG_BatchVid
+Video
+;MSG_BatchAud
+Audio
+;MSG_PropFmt
+Fmt : 
+;MSG_PropVid
+Video : 
+;MSG_PropDim
+Dim : 
+;MSG_PropAud
+Audio : 
+;MSG_PropLen
+Len(sec) : 
+;MSG_FrameType
+Frame Type
+;MSG_FrameTypeI
+Frame Type :  I
+;MSG_FrameTypeP
+Frame Type :  P
+;MSG_FrameTypeB
+Frame Type :  B
+;MSG_LblInPnt
+NEW START POINT
+;MSG_TtInPnt
+SET NEW START POINT
+;MSG_LblOutPnt
+NEW END POINT
+;MSG_TtOutPnt
+SET NEW END POINT
+;MSG_LblCapFrmCapture
+Capture
+;MSG_LblCapFrmFrame
+Frame
+;MSG_LblStaBthStart
+Start
+;MSG_LblStaBthBatch
+Batch
+;MSG_TransComplete
+Transcoding Complete!
+;MSG_MonRealTime
+real time
+;MSG_MonFree
+free
+;MSG_MonResume
+Resume
+;MSG_MonPause
+Pause
+;MSG_MonTitle
+please wait for message : Transcoding Complete!
+;MSG_MonProcess
+process:
+;MSG_MonInName
+input movie name
+;MSG_MonElapsed
+elapsed:
+;MSG_MonRemaining
+remaining:
+;MSG_MonTotal
+total:
+;MSG_MonSpeed
+speed:
+;MSG_Mon1RealTime
+1.0 x real time
+;MSG_MonSpace
+disk space:
+;MSG_Mon1Free
+~ MB free
+;MSG_Mon1Preview
+Preview
+;MSG_MonShutDown1
+Shutdown
+;MSG_MonShutDown2
+When Done
+;MSG_MonExit
+Exit
+;MSG_LblAo
+Ao
+;MSG_LblMute
+Mu
+;MSG_Full
+Please Enable Full-Screen in Options
+;MSG_InputMedia
+Input Media
+;MSG_BatchName
+Batch File Name
+;MSG_ProjName
+Project File Name
+;MSG_ChooseAudio
+Choose Audio Stream
+;MSG_AudioEmpty
+Empty
+;MSG_SlowMode
+This will cost more system resource!
+;MSG_FullMode
+Please re-open movie to take effect!
+;MSG_VuMeter
+Please re-open movie to take effect!
+;MSG_MustStopPlay
+please stop playing back before you do this!
+;MSG_KeyShort
+error : key code shorter than 16 digits!
+;MSG_Activated	
+program activated!
+;MSG_KeyInvalid1
+key code
+;MSG_KeyInvalid2
+invalid!
+;MSG_TtStreamFix
+Fix for TsMuxer (slow the process)
+;MSG_TtTmeMode
+Compatible With Total Media Extreme
+;MSG_TtSlowMode
+Compatible With Old Display Adaptors
+;MSG_LblEnableFull
+Enable Full-Screen
+;MSG_TtEnableFull
+In Vista/Win7, may affect Remote Desktop
+;MSG_LblEnableVu
+Enable audio VU meter
+;MSG_TtEnableVu
+show audio vu meter in smart products
+;MSG_LblOptPreview
+Preview of Transcoding
+;MSG_TtOptPreview
+Enable preview while transcoding
+;MSG_LblTutorial
+cut movie: step by step tutorial
+;MSG_LblUserDefine
+User Define
+;MSG_TitleGotoTC
+GoTo TimeCode
+;MSG_LblHour
+Hour
+;MSG_LblMinute
+Minute
+;MSG_LblSecond
+Second
+;MSG_NewFont
+new font will take effect after Re-opening movie
+;MSG_BatchInsert
+Insert Before
+;MSG_BatchDelete
+Delete
+;MSG_BatchView
+View
+;MSG_BatchPoints
+Output Points
+;MSG_BatchSave
+Save Batch
+;MSG_BatchLoad
+Load Batch
+;MSG_OutPathTooLong1
+Warning :
+;MSG_OutPathTooLong2
+output path name
+;MSG_OutPathTooLong3
+too long,
+;MSG_OutPathTooLong4
+please shorten it to less than 250 bytes!
+;MSG_Message
+MESSAGE
+;MSG_OpenSomeFile
+Open some file
+;MSG_SaveSomeFile
+Save some file
+;MSG_OpenBeforeAD
+Please open the movie before you load its EDL file!
+;MSG_EdlName
+EDL file name
+;MSG_LblDetectAD
+Detect AD
+;MSG_TtDetectAD
+Scan for Commercials and Advertisements
+;MSG_LblLoadEdl
+Load EDL
+;MSG_TtLoadEdl
+Set cut points by EDL file of current movie
+;MSG_Leave
+Leave
+;MSG_LblGoto
+Goto
+;MSG_TtGoto
+Jump to a specific time code

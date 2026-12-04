@@ -1,0 +1,1299 @@
+entry	name	depth	size	strings
+00540160	FUN_00540160	0	16874	Windows native | Windows native
+00579d90	FUN_00579d90	0	1065	[hrtf] Memory allocation error.\n | [hrtf] Unable to design low-pass filter.\n
+0057a464	FUN_0057a464	0	7745	[hrtf] Using HRTF to mix %s discrete surround into L, R channels\n | [hrtf] Using HRTF to mix stereo into L, R channels\n | [hrtf] Using active matrix to decode 2 channel input, HRTF to mix %s matrix surround into L, R channels\n | [hrtf] bogus decode_mode: %d\n | [hrtf] Using active matrix to decode rear center channel\n
+0057c8c8	FUN_0057c8c8	0	932	af_lavcac3enc reinit: %d, %d, %f, %d.\n | Couldn't open codec %s, br=%d.\n | af_lavcac3enc cmdline: %s.\n | %d:%d:%d | af_lavcac3enc config spdif:%d, bitrate:%d, minchnum:%d.\n | af_lavcac3enc unable set unsupported bitrate %d, use default bitrate (check manpage to see supported bitrates).\n
+0057cef4	FUN_0057cef4	0	994	out_sample_rate | in_sample_rate | filter_size | phase_shift | linear_interp | cutoff | in_sample_fmt | out_sample_fmt | in_channel_count | out_channel_count | %d:%d:%d:%d:%lf
+0057d53c	FUN_0057d53c	0	896	:%f%n | [pan] Pan level from channel %i to channel %i = %f\n
+0057e860	FUN_0057e860	0	1955	inexact | inexact | exact | exact | floating point | floating point | integer | integer | [resample] Using linear interpolation. \n | [resample] Using %s processing and %s frequecy conversion.\n | [resample] Linear interpolation step: 0x%016I64X.\n | [resample] Unable to design prototype filter.\n | [resample] New filter designed up: %i down: %i\n | %i:%i:%i | [resample] The output sample frequency must be between 8kHz and 192kHz. Current value is %i \n | [resample] Changing sample rate to %iHz\n
+0057f408	FUN_0057f408	0	3000	float | float | tempo | tempo | tempo | tempo | pitch | pitch | pitch | pitch | tempo and speed | tempo and speed | [scaletempo] %.3f speed * %.3f scale_nominal = %.3f\n | [scaletempo] Out of memory\n | [scaletempo] %.2f stride_in, %i stride_out, %i standing, %i overlap, %i search, %i queue, %s mode\n | scale | stride | overlap | search | speed | [scaletempo] error parsing command line: value out of range: scale > 0\n | [scaletempo] error parsing command line: value out of range: stride > 0\n | [scaletempo] error parsing command line: value out of range: 0 <= overlap <= 1\n | [scaletempo] error parsing command line: value out of range: search >= 0\n | [scaletempo] error parsing command line: value out of range: speed=[pitch|tempo|none|both]\n | [scaletempo] %6.3f scale, %6.2f stride, %6.2f overlap, %6.2f search, speed = %s\n
+00580088	FUN_00580088	0	520	[libaf] Reallocating memory in module %s, old len = %i, new len = %i\n | [libaf] Could not allocate memory\n
+00580334	FUN_00580334	0	388	[sinesuppress] f:%8.2f: amp:%8.2f\n
+005804f0	FUN_005804f0	0	260	%f:%f
+00580718	FUN_00580718	0	847	stats: mean_volume: -%d dB\n | stats: max_volume: -%d dB\n | stats: histogram_%ddb: %lld\n
+00580cd0	FUN_00580cd0	0	628	%f:%i | [sub] Subwoofer channel number must be between  0 and %i current value is %i\n | [sub] Cutoff frequency must be between 20Hz and 300Hz current value is %0.2f
+00581e34	FUN_00581e34	0	232	%d:%f
+00582814	FUN_00582814	0	1039	%f:%i | [volume] The maximum volume was %0.2fdB \n
+00583964	FUN_00583964	0	406	mulaw | MULAW | mpeg2 | MPEG2 | imaadpcm | IMAADPCM | float | FLOAT | unsigned | UNSIGNED
+00583b54	FUN_00583b54	0	450	little-endian  | big-endian  | mu-law  | A-law  | MPEG-2  | IMA-ADPCM  | unknown format  | %d-bit  | float  | unsigned  | signed 
+00583d2c	FUN_00583d2c	0	50	mulaw
+00583d60	FUN_00583d60	0	74	mulaw | mulaw
+00583dac	FUN_00583dac	0	1119	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00584230	FUN_00584230	0	1547	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00584860	FUN_00584860	0	1779	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00584f5c	FUN_00584f5c	0	66	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00585280	FUN_00585280	0	898	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00585610	FUN_00585610	0	1117	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00585a7c	FUN_00585a7c	0	864	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00585de4	FUN_00585de4	0	544	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00586010	FUN_00586010	0	279	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00586128	FUN_00586128	0	1322	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+00586660	FUN_00586660	0	603	[reorder_ch] Unsupported sample size: %d, please report this error on the MPlayer mailing list.\n
+005868c8	FUN_005868c8	0	1935	[reorder_ch] different channel count between src and dest: %x, %x\n | [reorder_channel_copy] unsupport from %x to %x, %d * %d\n
+00587070	FUN_00587070	0	1613	[reorder_channel] different channel count between current and target: %x, %x\n | [reorder_channel] unsupported from %x to %x, %d * %d\n
+00587f64	FUN_00587f64	0	1505	Jump to a specific time code
+005885ec	FUN_005885ec	0	11518	@C7@b@. | @B12@C7@b@. | @B12@C7@b@. | @B12@C7@b@. | @B12@C7@b@. | @B12@C7@b@. | 4->|  | d MB  | '%s' 
+0058b300	FUN_0058b300	0	300	./profile/de_lang.txt | ./profile/it_lang.txt | ./profile/user_lang.txt
+0058b454	FUN_0058b454	0	20	./profile/de_lang.txt
+0058b468	FUN_0058b468	0	20	./profile/it_lang.txt
+0058b47c	FUN_0058b47c	0	1505	Jump to a specific time code
+0058c1b8	FUN_0058c1b8	0	3331	ao_dsound: DirectSound uninitialized\n | ao_dsound: DirectSound uninitialized\n | ao_dsound: DirectSound uninitialized\n | DS_OK | DS_OK | DS_OK | DS_OK | DS_OK | DS_OK | DS_NO_VIRTUALIZATION | DS_NO_VIRTUALIZATION | DS_NO_VIRTUALIZATION | DS_NO_VIRTUALIZATION | DS_NO_VIRTUALIZATION | DS_NO_VIRTUALIZATION | unknown | unknown | unknown | unknown | unknown | unknown | DSERR_CONTROLUNAVAIL | DSERR_CONTROLUNAVAIL | DSERR_CONTROLUNAVAIL | DSERR_CONTROLUNAVAIL | DSERR_CONTROLUNAVAIL | DSERR_CONTROLUNAVAIL | DSERR_INVALIDPARAM | DSERR_INVALIDPARAM | DSERR_INVALIDPARAM | DSERR_INVALIDPARAM | DSERR_INVALIDPARAM | DSERR_INVALIDPARAM | DSERR_INVALIDCALL | DSERR_INVALIDCALL | DSERR_INVALIDCALL | DSERR_INVALIDCALL | DSERR_INVALIDCALL | DSERR_INVALIDCALL | DSERR_GENERIC | DSERR_GENERIC | DSERR_GENERIC | DSERR_GENERIC | DSERR_GENERIC | DSERR_GENERIC | DSERR_PRIOLEVELNEEDED | DSERR_PRIOLEVELNEEDED | DSERR_PRIOLEVELNEEDED | DSERR_PRIOLEVELNEEDED | DSERR_PRIOLEVELNEEDED | DSERR_PRIOLEVELNEEDED | DSERR_OUTOFMEMORY | DSERR_OUTOFMEMORY | DSERR_OUTOFMEMORY | DSERR_OUTOFMEMORY | DSERR_OUTOFMEMORY | DSERR_OUTOFMEMORY | DSERR_BADFORMAT | DSERR_BADFORMAT | DSERR_BADFORMAT | DSERR_BADFORMAT | DSERR_BADFORMAT | DSERR_BADFORMAT | DSERR_UNSUPPORTED | DSERR_UNSUPPORTED | DSERR_UNSUPPORTED | DSERR_UNSUPPORTED | DSERR_UNSUPPORTED | DSERR_UNSUPPORTED | DSERR_NODRIVER | DSERR_NODRIVER | DSERR_NODRIVER | DSERR_NODRIVER | DSERR_NODRIVER | DSERR_NODRIVER | DSERR_ALREADYINITIALIZED | DSERR_ALREADYINITIALIZED | DSERR_ALREADYINITIALIZED | DSERR_ALREADYINITIALIZED | DSERR_ALREADYINITIALIZED | DSERR_ALREADYINITIALIZED | DSERR_NOAGGREGATION | DSERR_NOAGGREGATION | DSERR_NOAGGREGATION | DSERR_NOAGGREGATION | DSERR_NOAGGREGATION | DSERR_NOAGGREGATION | DSERR_BUFFERLOST | DSERR_BUFFERLOST | DSERR_BUFFERLOST | DSERR_BUFFERLOST | DSERR_BUFFERLOST | DSERR_BUFFERLOST | DSERR_OTHERAPPHASPRIO | DSERR_OTHERAPPHASPRIO | DSERR_OTHERAPPHASPRIO | DSERR_OTHERAPPHASPRIO | DSERR_OTHERAPPHASPRIO | DSERR_OTHERAPPHASPRIO | DSERR_UNINITIALIZED | DSERR_UNINITIALIZED | DSERR_UNINITIALIZED | DSERR_UNINITIALIZED | DSERR_UNINITIALIZED | DSERR_UNINITIALIZED | DSERR_NOINTERFACE | DSERR_NOINTERFACE | DSERR_NOINTERFACE | DSERR_NOINTERFACE | DSERR_NOINTERFACE | DSERR_NOINTERFACE | DSERR_ACCESSDENIED | DSERR_ACCESSDENIED | DSERR_ACCESSDENIED | DSERR_ACCESSDENIED | DSERR_ACCESSDENIED | DSERR_ACCESSDENIED | device | \n-ao dsound commandline help:\nExample: mplayer -ao dsound:device=1\n  sets 1st device\n\nOptions:\n  device=<device-number>\n    Sets device number, use -v to get a list\n | DSOUND.DLL | ao_dsound: cannot load DSOUND.DLL\n | DirectSoundCreate | DirectSoundEnumerateA | ao_dsound: GetProcAddress FAILED\n | ao_dsound: Output Devices:\n | ao_dsound: cannot create a DirectSound device\n | ao_dsound: cannot set direct sound cooperative level\n | ao_dsound: DirectSound initialized\n | ao_dsound: DirectSound is emulated, waveOut may give better performance\n | ao_dsound: cannot get device capabilities\n | ao_dsound: 8 channel audio not yet supported\n | ao_dsound: format %s not supported defaulting to Signed 16-bit Little-Endian\n | ao_dsound: Samplerate:%iHz Channels:%i Format:%s\n | ao_dsound: Buffersize:%d bytes (%d msec)\n | ao_dsound: cannot create primary buffer (%s)\n | ao_dsound: cannot set primary buffer format (%s), using standard setting (bad quality) | ao_dsound: primary buffer created\n | ao_dsound: cannot create secondary (stream)buffer (%s)\n | ao_dsound: secondary (stream)buffer created\n
+0058d074	FUN_0058d074	0	889	AO_MPEGPES, Unrecognized options\n | /dev/dvb/adapter%d/audio0 | /dev/dvb/adapter%d/audio0 | /dev/dvb/adapter%d/audio0 | /dev/dvb/adapter%d/audio0 | DVB card number must be between 1 and 4\n | ao_mpegpes: %s\n | [AO MPEGPES] %d Hz not supported, try to resample.\n
+0058e1fc	FUN_0058e1fc	0	1107	ao_win32: format %s not supported defaulting to Signed 16-bit Little-Endian\n | ao_win32: Samplerate:%iHz Channels:%i Format:%s\n | ao_win32: Buffersize:%d\n | ao_win32: format not supported switching to default\n | ao_win32: unable to open wave mapper device (result=%i)\n
+0058e758	FUN_0058e758	0	223	waveOut device closed\n | buffer memory freed\n
+0058e83c	FUN_0058e83c	0	161	dsound | Windows waveOut audio output | win32 | Available audio output drivers:\n | ID_AUDIO_OUTPUTS\n |  %s %s\n
+0058e8e0	FUN_0058e8e0	0	607	dsound | win32 | [none] | [none] | [none] | lsa1x | audio_out: alsa9 and alsa1x modules were removed, use -ao alsa instead.\n | Trying preferred audio driver '%.*s', options '%s'\n | Failed to initialize audio driver '%s'\n | No such audio driver '%.*s'\n | Trying every known audio driver...\n
+005a3480	FUN_005a3480	0	91	getch2: %i can't get number of input events  [disabling console input]\n
+005a34fc	FUN_005a34fc	0	129	ASCII | KOI8-R
+005a3584	FUN_005a3584	0	275	glob():ERROR:Sorry errfunc not supported by this implementation | glob():ERROR:Sorry no flags supported by this globimplementation
+005a36dc	FUN_005a36dc	0	143	Setting process priority: %s\n | realtime | realtime | realtime
+005a9208	FUN_005a9208	0	1804	vorbis | vorbis
+005ae938	FUN_005ae938	0	525	const info : pos < indexBase[i].pos | const index info : pos %d, does not have a gop!\n
+005aeb48	FUN_005aeb48	0	810	const_insert_gop : pos %d, end %d\n | const : internally continous items | const : reversely continous items | const : discard old items | const : new index items
+005aee7c	FUN_005aee7c	0	791	const insert : null frame, pos %d, end %d\n | const insert : pos < indexBase[i].pos | const insert : pos %d, end %d, does not have a gop!\n | const insert frame : pos %d, end %d, not in index range\n
+005af430	FUN_005af430	0	74	const_mem_pointer + size <= const_mem_size
+005af850	FUN_005af850	0	260	const_mem_pointer + size <= const_mem_size | dyn : append_gop iGopPacketPos %I64d, 0x%I64x, iGopPos %I64d, 0x%I64x\n
+005af954	FUN_005af954	0	66	dyn : end_gop gop end %I64d, 0x%I64x\n
+005afa84	FUN_005afa84	0	105	dyn : end_gop gop end %I64d, 0x%I64x\n
+005b0244	FUN_005b0244	0	626	hell : pos < indexBase[i].pos | find_index_node : pos %I64d, 0x%I64x, does not have a gop!\n | gap : pos < tFrameNode->pos | pos %I64d, 0x%I64x\ntFrameNode->pos %I64d, 0x%I64x\n | find_index_node  : pos %I64d, 0x%I64x, should never be here!\n | find_index_node : pos %I64d, 0x%I64x, not in index range\n
+005b0514	FUN_005b0514	0	675	hell : pos < indexBase[i].pos | gap : pos < tFrameNode->pos | pos %I64d, 0x%I64x\ntFrameNode->pos %I64d, 0x%I64x\n | pre_valid_frame : pos %I64d, 0x%I64x, does not have a gop!\n | pre_valid_frame : pos %I64d, 0x%I64x\n | pre_valid_frame : pos %I64d, 0x%I64x, not in index range\n
+005b07c4	FUN_005b07c4	0	450	hell : pos < indexBase[i].pos | pre_valid_frame : pos %I64d, 0x%I64x, does not have a gop!\n
+005b0994	FUN_005b0994	0	552	hell : pos < indexBase[i].pos | pre_valid_frame : pos %I64d, 0x%I64x, does not have a gop!\n
+005b0bc4	FUN_005b0bc4	0	439	hell : pos < indexBase[i].pos | pre_valid_frame : pos %I64d, 0x%I64x, does not have a gop!\n
+005b0d8c	FUN_005b0d8c	0	442	hell : pos < indexBase[i].pos | pre_valid_frame : pos %I64d, 0x%I64x, does not have a gop!\n
+005b1134	FUN_005b1134	0	317	hell : pos < indexBase[i].pos
+005b1384	FUN_005b1384	0	649	too early to call me
+005b1800	FUN_005b1800	0	617	const info hell : pos < indexBase[i].pos | pos >= indexBase[i].pos | avi index info : pos %d, does not have a gop!\n | avi_index_info : pos %d, should never be here\n | avi index info : pos %d, not in index range\n
+005b1a70	FUN_005b1a70	0	1451	avi_insert_gop : pos %d, end %d\n | avi : naturally continous items | avi : reset_gops | avi : reset_gops | avi : reversely continous items | avi : discard old items | avi : new index items
+005b20d8	FUN_005b20d8	0	644	0000/1001 | 4000/1001 | 0000/1001 | unknown fps
+005b2424	FUN_005b2424	0	8316	scale= | scale= | ,harddup | ,harddup | xvfwopts | codec=vp6vfw.dll | codec=vp6vfw.dll | -xvidencopts | -xvidencopts | fixed_quant=12 | fixed_quant=12 | bitrate= | bitrate= | :max_bframes=0 | :max_bframes=0 | =ntsc43 | par=pal43 | par=ntsc169 | =pal169 | at=yv12 | MsVc17h264 | -ffourcc | -ffourcc | -ffourcc | -x264encopts | -x264encopts | profile=main:aud:keyint=33:bitrate= | profile=main:aud:keyint=33:bitrate= | :level=40:ref=2:mixed-refs:bframes=3:bime:weightb:b-rdo:direct=auto:b-pyramid:me=umh:subme=5:analyse=all:no-fast-pskip:filter=-2,-1 | :level=40:ref=2:mixed-refs:bframes=3:bime:weightb:b-rdo:direct=auto:b-pyramid:me=umh:subme=5:analyse=all:no-fast-pskip:filter=-2,-1 | :level=41:subme=5:me=umh | :level=41:subme=5:me=umh | :level=30:cabac=0:ref=1:analyse=all:me=umh:subme=6:no-fast-pskip=1:trellis=1 | :level=30:cabac=0:ref=1:analyse=all:me=umh:subme=6:no-fast-pskip=1:trellis=1 | :bframes=3:ref=1:subme=5:me=umh:no-fast-pskip=1:trellis=1:cabac=0 | :bframes=3:ref=1:subme=5:me=umh:no-fast-pskip=1:trellis=1:cabac=0 | :crf=22:level_idc=13:nopsnr:nossim | :crf=22:level_idc=13:nopsnr:nossim | :level_idc=13:nopsnr:nossim | :level_idc=13:nopsnr:nossim | :level_idc=13:nocabac | :level_idc=13:nocabac | :level_idc=12:nocabac:bframes=0 | :level_idc=12:nocabac:bframes=0 | :bframes=0:global_header | :bframes=0:global_header | :ref=4:level=40 | :ref=4:level=40 | :vbv-bufsize=30000:nal-hrd=vbr:pic-struct | :vbv-bufsize=30000:nal-hrd=vbr:pic-struct | :bframes=1 | :bframes=1 | mv9dmoe | some unknown video encoder id | -lavcopts | -lavcopts | peg1video | vcodec=mpeg2video:keyint= | vcodec=mpeg2video:keyint= | :vmax_b_frames=0:vbitrate= | :vmax_b_frames=0:vbitrate= | :vmax_b_frames=0:vbitrate= | :vmax_b_frames=0:vbitrate= | :vrc_buf_size=1835:vrc_maxrate= | :vrc_buf_size=1835:vrc_maxrate= | :sc_threshold=1000000000 | :sc_threshold=1000000000 | :ildct:ilme:mbd=2:top=1 | :ildct:ilme:mbd=2:top=1 | :threads=2 | :threads=2 | :aspect=1/1 | :aspect=1/1 | :aspect=1/1 | :aspect=1/1 | :aspect=1/1 | :aspect=1/1 | ect=4/3 | ect=4/3 | ect=4/3 | ect=4/3 | :aspect=16/9 | :aspect=16/9 | :aspect=16/9 | :aspect=16/9 | vcodec=mpeg2video:keyint=15:vmax_b_frames=2:vbitrate= | vcodec=mpeg2video:keyint=15:vmax_b_frames=2:vbitrate= | :vrc_buf_size=1835:vrc_maxrate=9800 | :vrc_buf_size=1835:vrc_maxrate=9800 | :vrc_buf_size=1835:vrc_maxrate=9800 | :vrc_buf_size=1835:vrc_maxrate=9800 | codec=h263p | vcodec=flv:keyint=148:mbd=2:mv0:trell:v4mv:cbp:last_pred=3:predia=2:dia=2:precmp=2:cmp=2:subcmp=2:preme=2:vbitrate= | vcodec=flv:keyint=148:mbd=2:mv0:trell:v4mv:cbp:last_pred=3:predia=2:dia=2:precmp=2:cmp=2:subcmp=2:preme=2:vbitrate= | vcodec=dvvideo | vcodec=dvvideo | pegls | gmyuv | vcodec=mpeg4:vbitrate= | vcodec=mpeg4:vbitrate= | smpeg4v1 | smpeg4v2 | vcodec=wmv1:vbitrate=600:vpass=1 | vcodec=wmv1:vbitrate=600:vpass=1 | vcodec=wmv2:vbitrate=600:vpass=1 | vcodec=wmv2:vbitrate=600:vpass=1 | ec=h264 | vcodec=libx265:keyint= | vcodec=libx265:keyint= | vcodec=libx265:keyint=15 | vcodec=libx265:keyint=15 | some unknown native video encoder id
+005b44c0	FUN_005b44c0	0	520	-srate | -srate
+005b46cc	FUN_005b46cc	0	1887	-lavcopts | -lavcopts | -srate | -srate | -nosound | -nosound | -lameopts | -lameopts | aq=7:cbr | -faacopts | -faacopts | mpeg=4:object=2:br= | mpeg=4:object=2:br= | some unknown audio encoder id | acodec=ac3:abitrate= | acodec=ac3:abitrate= | acodec=mp2:abitrate= | acodec=mp2:abitrate= | acodec=libmp3lame:abitrate= | acodec=libmp3lame:abitrate= | acodec=libfaac:abitrate= | acodec=libfaac:abitrate= | acodec=wmav2:abitrate=192 | acodec=wmav2:abitrate=192 | some unknown native audio encoder id
+005b4ff0	FUN_005b4ff0	0	149	extension %s okay\n
+005b508c	FUN_005b508c	0	5678	scale= | scale= | ,harddup | ,harddup | -nosound | -nosound | extension %s okay\n | extension %s okay\n | mencoder | mencoder | elementary | elementary | elementary | elementary | elementary | elementary | output format extra id %d unknown | -mpegopts | -mpegopts | format=dvd:tsaf | format=dvd:tsaf | rawvideo | rawvideo | rawaudio | rawaudio | .rmvb | output format %d unknown
+005b66e8	FUN_005b66e8	0	20	I am nobody
+005b67cc	FUN_005b67cc	0	380	StopConvert(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopConvert() | reset StopFlag to 0 in StopConvert() | StopConvert(), 1 == PlayOver | StopConvert() okay
+005b6948	FUN_005b6948	0	377	StopPlay(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopPlay() | reset StopFlag to 0 in StopPlay() | StopPlay(), 1 == PlayOver | StopPlay() okay
+005b6ac4	FUN_005b6ac4	0	247	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005b6cf4	FUN_005b6cf4	0	28219	do_convert () 0 | do_convert () 1 | do_convert () 2 | do_convert () 3 | do_convert () 4 | do_convert () 5 | do_convert () 6 | do_convert () 7 | do_convert () 7 | do_convert () 7 | do_convert () 8 | do_convert () 8 | do_convert () 8 | validate_extension 0 0 | validate_extension 0 0 | validate_extension 0 0 | validate_extension 0 1 | validate_extension 0 1 | validate_extension 0 1 | validate_extension 1 0 | validate_extension 1 0 | validate_extension 1 0 | validate_extension 1 1 | validate_extension 1 1 | validate_extension 1 1 | do_convert () 9 | do_convert () 9 | do_convert () 9 | do_convert () 9 | @@@@@@@@ do smart cut @@@@@@@@ | @@@@@@@@ do smart cut @@@@@@@@ | @@@@@@@@ do smart cut @@@@@@@@ | input name is %s\n | input name is %s\n | input name is %s\n | input name is %s\n | output name is %s\n | output name is %s\n | output name is %s\n | output name is %s\n | temp.index.v | temp.index.v | temp.index.vk | temp.index.vk | temp.ctts.v | temp.ctts.v | temp.sdtp.v | temp.sdtp.v | temp.index.a | temp.index.a | transcoding in progress : %d%%\n | transcoding in progress : %d%%\n | transcoding in progress : %d%%\n | transcoding in progress : %d%%\n | user cancelled encoding | user cancelled encoding | user cancelled encoding | user cancelled encoding | $$$$$$$$ remove temp files $$$$$$$$ | $$$$$$$$ remove temp files $$$$$$$$ | $$$$$$$$ remove temp files $$$$$$$$ | pre.part.cs | pre.part.cs | pre.part.cs | pre.part.cs | pre.part.cs | pre.part.cs.inx | pre.part.cs.inx | pre.part.cs.ctts | pre.part.cs.ctts | end.part.cs | end.part.cs | end.part.cs | end.part.cs | end.part.cs | end.part.cs.inx | end.part.cs.inx | end.part.cs.ctts | end.part.cs.ctts | @@@@@@@@ do direct cut @@@@@@@@ | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.ts | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | 1st.gop.mpg | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | fac.encoder fac.encoder fac.encoder | 1st pts %f, dts %f\n | 1st pts %f, dts %f\n | 1st smart pts %d, dts %d\n | 1st smart pts %d, dts %d\n | BuildPackList2 0 | BuildPackList2 0 | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | mux.1st.pack.lst | BuildPackList2 1 | BuildPackList2 1 | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | input pointer should be 0x%I64x, is now 0x%I64x\n | pre.tab.ts | pre.tab.ts | pre.tab.ts | pre.tab.ts | pre.tab.ts | pre.tab.ts | pre.tab.lst | pre.tab.lst | pre.tab.lst | pre.tab.lst | pre.tab.lst | pre.tab.lst | SmartMergeVideo 0 | SmartMergeVideo 0 | org.tab.pack.lst | org.tab.pack.lst | org.tab.pack.lst | org.tab.pack.lst | SmartMergeVideo 1 | SmartMergeVideo 1 | fix_mpeg ext 0 | fix_mpeg ext 0 | fix_mpeg ext 1 | fix_mpeg ext 1 | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.ts | ext.part.lst | ext.part.lst | ext.part.lst | ext.part.lst | ext.part.lst | ext.part.lst | ext.part.lst | ext.part.lst | ext.part.lst | SmartMergeVideo ext 0 | SmartMergeVideo ext 0 | org.ext.pack.lst | org.ext.pack.lst | org.ext.pack.lst | org.ext.pack.lst | SmartMergeVideo ext 1 | SmartMergeVideo ext 1 | SmartMergeVideo3 0 | SmartMergeVideo3 0 | SmartMergeVideo3 0 | SmartMergeVideo3 0 | fix_mpeg -0 | fix_mpeg -0 | fix_mpeg -1 | fix_mpeg -1 | org.1st.pack.lst | org.1st.pack.lst | org.1st.pack.lst | org.1st.pack.lst | org.1st.pack.lst | SmartMergeVideo3 1 | SmartMergeVideo3 1 | fix_mpeg 0 | fix_mpeg 0 | fix_mpeg 1 | fix_mpeg 1 | middle part, from 0x%I64x to 0x%I64x\n | middle part, from 0x%I64x to 0x%I64x\n | output pointer is now 0x%I64x\n | output pointer is now 0x%I64x\n | fix_mpeg +0 | fix_mpeg +0 | fix_mpeg +1 | fix_mpeg +1 | SmartMergeVideo ext2 0 | org.ext2.pack.lst | org.ext2.pack.lst | SmartMergeVideo ext2 1 | org.pre.pack.lst | org.pre.pack.lst | org.pre.pack.lst | org.pre.pack.lst | org.end.pack.lst | org.end.pack.lst | org.end.pack.lst | org.end.pack.lst | pre.part.ts | pre.part.ts | pre.part.ts | pre.part.ts | pre.part.ts | pre.part.ts | pre.part.ts | pre.part.mpg | pre.part.mpg | pre.part.mpg | pre.part.mpg | pre.part.mpg | pre.part.mpg | pre.part.mpg | enc.pre.pack.lst | enc.pre.pack.lst | enc.pre.pack.lst | enc.pre.pack.lst | enc.pre.pack.lst | enc.pre.pack.lst | end.part.ts | end.part.ts | end.part.ts | end.part.ts | end.part.ts | end.part.ts | end.part.ts | end.part.mpg | end.part.mpg | end.part.mpg | end.part.mpg | end.part.mpg | end.part.mpg | end.part.mpg | enc.end.pack.lst | enc.end.pack.lst | enc.end.pack.lst | enc.end.pack.lst | enc.end.pack.lst | enc.end.pack.lst | %I64x, %d\n | %I64x, %d\n | 1st.cs | 1st.cs | mp4a should not be here 1 | mp4a should not be here 2 | god help!!! | god help!!! | pre pts %f, dts %f\n | pre smart pts %d, dts %d\n | BuildPackList 0 | BuildPackList 1 | end pts %f, dts %f\n | end smart pts %d, dts %d\n | BuildPackList 2 | BuildPackList 3 | SmartMergeVideo2 0 | SmartMergeVideo2 0 | SmartMergeVideo2 1 | SmartMergeVideo2 1 | SmartMergeVideo4 0 | SmartMergeVideo4 0 | SmartMergeVideo4 1 | dummy -force3GPCompliance -create= | dummy -force3GPCompliance -create= | dummy -force3GPCompliance -create= | dummy -force3GPCompliance -create= | dummy -create= | dummy -create= | dummy -create= | dummy -create= | -rate=29.97  | -rate=25  | -rate=25  | -rate=24  | -rate=15  |  -rate=10  |  -rate=10  | mp4creator.exe | mp4creator.exe | psp.mp4 | ummy  | ummy  | atomavcpsp.ini | atomavcpsp.ini | atommp4psp.ini | atommp4psp.ini | atomchanger.exe | pmp_muxer_avc.exe | .pmp.log | .pmp.log
+005be4b4	FUN_005be4b4	0	538	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay | CreateThread hThreadConvert 0x%08x\n
+005be6d8	FUN_005be6d8	0	384	leftover on ts stream, why?
+005be860	FUN_005be860	0	2468	1st.gop.ts | 1st.gop.mpg | mux.1st.pack.lst | org.tab.pack.lst | org.1st.pack.lst | org.pre.pack.lst | org.end.pack.lst | pre.part.ts | pre.part.mpg | enc.pre.pack.lst | end.part.ts | end.part.mpg | enc.end.pack.lst | first sec is %d\n | shut_down_when_done!!! | FixFileThreadFunction () 0 | about to end | user cancelled fixing | FixFileThreadFunction () 1
+005bf224	FUN_005bf224	0	537	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay | CreateThread hThreadFixFile 0x%08x\n
+005bf444	FUN_005bf444	0	495	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay | CreateThread, hThreadPlay 0x%08x\n
+005bf778	FUN_005bf778	0	240	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005bf868	FUN_005bf868	0	251	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005bf968	FUN_005bf968	0	336	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005bfab8	FUN_005bfab8	0	336	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005bfc0c	FUN_005bfc0c	0	251	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005bfd24	FUN_005bfd24	0	142	CreateThread, hThreadPlay 0x%08x\n
+005bfdf0	FUN_005bfdf0	0	409	CreateThread, hThreadSeek 0x%08x\n
+005c0194	FUN_005c0194	0	257	StopSeek(), hThreadConvert 0x%08x hThreadPlay 0x%08x hThreadSeek 0x%08x\n | StopSeek() | StopSeek() okay
+005c03c8	FUN_005c03c8	0	2544	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | ID_FILENAME=%s\n | ID_DEMUXER=%s\n | No stream found.\n | ID_VIDEO_FORMAT=%.4s\n | ID_VIDEO_FORMAT=0x%08X\n | ID_VIDEO_BITRATE=%d\n | ID_VIDEO_WIDTH=%d\n | ID_VIDEO_HEIGHT=%d\n | ID_VIDEO_FPS=%5.3f\n | ID_VIDEO_ASPECT=%1.4f\n | ID_AUDIO_FORMAT=%.4s\n | ID_AUDIO_FORMAT=%d\n | ID_AUDIO_BITRATE=%d\n | ID_AUDIO_RATE=%d\n | ID_AUDIO_NCH=%d\n | init index failed | ID_LENGTH=%.2lf\n | ID_LENGTH=%.2lf\n | no sound | no sound | unknown video
+005c0dd8	FUN_005c0dd8	0	2604	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | ID_FILENAME=%s\n | ID_DEMUXER=%s\n | No stream found.\n | ID_VIDEO_FORMAT=%.4s\n | ID_VIDEO_FORMAT=0x%08X\n | ID_VIDEO_BITRATE=%d\n | ID_VIDEO_WIDTH=%d\n | ID_VIDEO_HEIGHT=%d\n | ID_VIDEO_FPS=%5.3f\n | ID_VIDEO_ASPECT=%1.4f\n | myself | pnmThumbnail:address | format=bgr24 | scale=80:60 | pnmThumbnail: | pnmThumbnail: | scale= | scale= | Error opening/initializing the selected video_out (-vo) device.\n | _oldargs_ | ID_VIDEO_CODEC=%s\n | we got thumb | failed to get thumb
+005c1a48	FUN_005c1a48	0	639	myself | pnmThumbnail:address | format=bgr24 | scale=80:60 | pnmThumbnail: | pnmThumbnail: | scale= | scale= | Error opening/initializing the selected video_out (-vo) device.\n | _oldargs_
+005c1d24	FUN_005c1d24	0	601	myself | pnmThumbnail:address | format=bgr24 | pnmThumbnail: | pnmThumbnail: | Error opening/initializing the selected video_out (-vo) device.\n | _oldargs_ | scale=-1:-1 | expand
+005c1fd4	FUN_005c1fd4	0	909	myself | pnmThumbnail:address | pnmThumbnail: | pnmThumbnail: | Error opening/initializing the selected video_out (-vo) device.\n | _oldargs_ | scale=-1:-1 | expand | format=rgb24
+005c236c	FUN_005c236c	0	1171	%I64x, %d\n | %I64x, %d\n | %I64x, %d\n | smart merge done, cur pos is 0x%I64x\n
+005c2810	FUN_005c2810	0	908	DynSyncPoint : can not find demanded pts by -1 | DynSyncPoint : hit file start
+005c2bac	FUN_005c2bac	0	2369	stream_read: WARNING! s->buf_pos>s->buf_len\n
+005c34f0	FUN_005c34f0	0	6260	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | No stream found.\n | init index failed | FPS not specified in the header or invalid, use the -fps option.\n | demux_seek 0 | demux_seek 0 | AudSyncPoint 1 | AudSyncPoint 1 | org.ext.pack.lst | GenVidPackListTs ext 0 | GenVidPackListTs ext 1 | org.tab.pack.lst | GenAllPackList 0 | GenAllPackList 1 | org.1st.pack.lst | num_discard2 0 | num_discard2 1 | GenVidPackList2 0 | GenVidPackList2 1 | why can't we step forward! | WholeEndFrame 0 | WholeEndFrame 1 | demux_seek 2 | demux_seek 2 | AudSyncPoint 3 | AudSyncPoint 3 | org.ext2.pack.lst | GenVidPackListTs ext2 0 | GenVidPackListTs ext2 1 | WholeFirstKey 0 | WholeFirstKey 1
+005c4da0	FUN_005c4da0	0	7975	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | No stream found.\n | init index failed | FPS not specified in the header or invalid, use the -fps option.\n | demux_seek 0 | demux_seek 0 | AudSyncPoint 1 | AudSyncPoint 1 | org.ext.pack.lst | GenVidPackListTs ext 0 | GenVidPackListTs ext 1 | org.tab.pack.lst | GenAllPackList 0 | GenAllPackList 1 | org.1st.pack.lst | num_discard2 0 | num_discard2 1 | GenVidPackList2 0 | GenVidPackList2 1 | WholeEndFrame 0 | WholeEndFrame 1 | demux_seek 2 | demux_seek 2 | AudSyncPoint 3 | AudSyncPoint 3 | WholeFirstKey 0 | WholeFirstKey 1 | pre_valid_frame 0 | pre_valid_frame 1 | org.pre.pack.lst | num_discard 0 | num_discard 1 | idr1recovery2 %d\n | GenVidPackList 0 | GenVidPackList 1 | pre_valid_frame2 0 | pre_valid_frame2 1 | single_gop_info 0 | single_gop_info 1 | org.end.pack.lst | GenVidPackList3 0 | GenVidPackList3 1
+005c6d30	FUN_005c6d30	0	1184	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | No stream found.\n | init index failed
+005c7248	FUN_005c7248	0	2228	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | No stream found.\n | FPS not specified in the header or invalid, use the -fps option.\n | pre_valid_frame 0 | pre_valid_frame 1 | pre_valid_frame2 0 | pre_valid_frame2 0 | pre_valid_frame2 1 | pre_valid_frame2 1 | init mp4smart index failed
+005c7b28	FUN_005c7b28	0	1910	open_stream %s ...\n | open_stream end | demux_open ... | demux_open end | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | No stream found.\n | FPS not specified in the header or invalid, use the -fps option.\n | init mp4smart index failed | mp4smart_gop_pos 0 | mp4smart_gop_pos 1 | mp4smart_gop_pos 2 | mp4smart_gop_pos 2 | mp4smart_gop_pos 3 | mp4smart_gop_pos 3
+005c8afc	FUN_005c8afc	0	1140	in funcCloseMovieFile() | reset PlayOver to 1 in funcCloseMovieFile() | \n*** uninit(0x%X)\n | uninit_acodec | uninit_vcodec | uninit_vcodec | uninit_vcodec | %s okay\n | %s okay\n | %s okay\n | free_demuxer | uninit_stream | uninit_vo | uninit_vo | uninit_vo | uninit_getch2 | \n[[[uninit getch2]]]\n | uninit_vobsub | uninit_spudec | uninit_ao | uninit_ao | uninit_ao | uninit_input | sub_free | funcCloseMovieFile() okay
+005c8f70	FUN_005c8f70	0	1662	video_read_frame | video_read_frame | check_framedrop | check_framedrop | check_framedrop | decode_video | decode video | decode video | pts after filters MISSING\n | pts value < previous\n
+005c96a0	FUN_005c96a0	0	840	exit_player
+005c99fc	FUN_005c99fc	0	1095	Windows native | CPUflags:  MMX: %d MMX2: %d 3DNow: %d 3DNow2: %d SSE: %d SSE2: %d\n | Compiled for x86 CPU with extensions: |  MMX2 |  SSE2 | dec : codecs configure failed, bizzard! | Cannot load bitmap font: %s\n | font/font.desc | /usr/local/share/mplayer/font/font.desc | Using %s timing\n | allocate dynamic memory failed
+005c9e50	FUN_005c9e50	0	1129	in funcCloseMovieFile() | reset PlayOver to 1 in funcCloseMovieFile() | \n*** uninit(0x%X)\n | uninit_acodec | uninit_vcodec | uninit_vcodec | uninit_vcodec | %s okay\n | %s okay\n | %s okay\n | free_demuxer | uninit_stream | uninit_vo | uninit_vo | uninit_vo | uninit_getch2 | \n[[[uninit getch2]]]\n | uninit_vobsub | uninit_spudec | uninit_ao | uninit_ao | uninit_ao | uninit_input | sub_free | funcCloseMovieFile() okay
+005cb288	FUN_005cb288	0	5113	myself | -font | directx | d:\tdj.mpg | direct3d: | direct3d: | vobsub | Cannot load subtitles: %s\n | sub_forced_only | open_stream | demux_open | demux_open2 | video_read_properties | Video: Cannot read properties.\n | [V] filefmt:%d  fourcc:0x%X  size:%dx%d  fps:%5.2f  ftime:=%6.4f\n | width %d\n | height %d\n | fps %f\n | FPS not specified in the header or invalid, use the -fps option.\n | audio only | read_subtitles_file | ID_FILENAME=%s\n | ID_DEMUXER=%s\n | ID_VIDEO_FORMAT=%.4s\n | ID_VIDEO_FORMAT=0x%08X\n | ID_VIDEO_BITRATE=%d\n | ID_VIDEO_WIDTH=%d\n | ID_VIDEO_HEIGHT=%d\n | ID_VIDEO_FPS=%5.3f\n | ID_VIDEO_ASPECT=%1.4f\n | ID_AUDIO_FORMAT=%.4s\n | ID_AUDIO_FORMAT=%d\n | ID_AUDIO_BITRATE=%d\n | ID_AUDIO_RATE=%d\n | ID_AUDIO_NCH=%d\n | preinit_libvo | Error opening/initializing the selected video_out (-vo) device.\n | init_video_filters | _oldargs_ | _oldargs_ | _oldargs_ | scale | blackframe | init_video_codec | ID_VIDEO_CODEC=%s\n | AutoQ: setting quality to %d.\n | init_vo | ID_AUDIO_CODEC=%s\n | av_init | Audio: no sound\n | Freeing %d unused audio chunks.\n | Video: no video\n | Video: no video\n | Freeing %d unused video chunks.\n | FPS forced to be %5.3f  (ftime: %5.3f).\n | init index failed | 98:32 | -1:-1
+005cc6f0	FUN_005cc6f0	0	1422	no sound | ID_LENGTH=%.2lf\n | ID_LENGTH=%.2lf\n
+005ccca0	FUN_005ccca0	0	257	ID_LENGTH=%.2lf\n | ID_LENGTH=%.2lf\n
+005cd100	FUN_005cd100	0	1200	facApi/facPlay.c | I am wasted!
+005cd6a0	FUN_005cd6a0	0	477	const_actual_start : i64_pts_ms %d > i64GopEnd %d\n | const_actual_start : i64_pts_ms %d > i64GopEnd %d\n | const_actual_start : i64_pts_ms %d < i64GopPos %d\n
+005cd880	FUN_005cd880	0	295	facApi/facPlay.c | avi_actual_start : never be here | pFrameNode
+005cdc94	FUN_005cdc94	0	2467	facApi/facPlay.c | facApi/facPlay.c | facApi/facPlay.c | pFrameNode | pFrameNode | pFrameNode | decode_without_output rewind file | received re-meet first signal
+005ce908	FUN_005ce908	0	9039	seek_vobsub_reset | facApi/facPlay.c | facApi/facPlay.c | facApi/facPlay.c | pFrameNode | pFrameNode | pFrameNode | normal seek to restart pos %I64d, 0x%I64x, gop pts %f, frame pts %f, frame pos %I64d, 0x%I64x\n | bizzard : it should be 0 starting! | end of file while decoding audio data for vu | ###seek thread normal end %I64d, 0x%I64x\n
+005d167c	FUN_005d167c	0	322	funcDecodeOneFrame : eof
+005d17f8	FUN_005d17f8	0	432	noname.edl | %.2f%c%.2f%c0\n
+005d19b4	FUN_005d19b4	0	277	noname.edl | %.2f%c%.2f%c0\n
+005d1b2c	FUN_005d1b2c	0	512	noname.edl | facStepForward : eof | total time used %d(ms), read %d, render %d, decode %d\n
+005d1e80	FUN_005d1e80	0	1478	rawdv seek : eof
+005d2c88	FUN_005d2c88	0	315	over the frame we need! | p_decoder_point->i64DecOrderPos, %I64d, 0x%I64x,\n p_seek_point->i64DecOrderPos %I64d, 0x%I64x\n | facApi/facPreroll.c
+005d2dcc	FUN_005d2dcc	0	1565	++seek function %I64d, 0x%I64x\n | normal seek to restart pos %I64d, 0x%I64x, gop pts %f, frame pts %f, frame pos %I64d, 0x%I64x\n | no more room for long range search 1 | no more room for long range search 2 | rewind file | --seek function normal end %I64d, 0x%I64x\n | after seek function pos %I64d\n
+005d33fc	FUN_005d33fc	0	190	goto point %I64d, 0x%I64x\n
+005d35a4	FUN_005d35a4	0	891	==========================================================================\n | ==========================================================================\n | Error at audio filter chain pre-init!\n | Could not open/initialize audio device -> no sound.\n | can not init audio output device | AO: [%s] %dHz %dch %s (%d bytes per sample)\n | AO: Description: %s\nAO: Author: %s\n | AO: Comment: %s\n | Couldn't find matching filter/ao format!\n
+005d3980	FUN_005d3980	0	1260	DynSyncPoint : can not find demanded pts by -1 | DynSyncPoint : hit file start
+005d3e7c	FUN_005d3e7c	0	1739	ConstSyncPoint : can not find demanded pts by -1 | ConstSyncPoint :  hit file start
+005d457c	FUN_005d457c	0	1745	PrerollFromSeek() start | flv : not supported any more... | pts after preroll audio %f, video %f\n | iDiscardSize %d, ulBound %d\n | iDiscardSize now is %d\n | iDiscardSize now is %d\n | preroll decode_audio 0 | preroll decode_audio 1 | end of file while discarding audio data | memmove 0 | memmove 1 | leftover sh_audio->a_out_buffer_len %d\n | PrerollFromSeek() okay
+005d4ca4	FUN_005d4ca4	0	2366	./ffmpeg/libavcodec/put_bits.h | s->buf_ptr < s->buf_end | Assertion %s failed at %s:%d\n
+005d569c	FUN_005d569c	0	102	no enough pid counter slots | facApi/fixMpeg.c
+005d6870	FUN_005d6870	0	2372	./ffmpeg/libavcodec/put_bits.h | s->buf_ptr < s->buf_end | Assertion %s failed at %s:%d\n | facApi/fixMpeg.c | facApi/fixMpeg.c | 0 >= * ip_size_coded | N > 0
+005d71c0	FUN_005d71c0	0	680	facApi/fixMpeg.c | leftover on ts stream, why?
+005d74a4	FUN_005d74a4	0	640	facApi/fixMpeg.c | facApi/fixMpeg.c | no enough packets in audio pre part | no enough packets in audio end part
+005d772c	FUN_005d772c	0	2986	./ffmpeg/libavcodec/put_bits.h | s->buf_ptr < s->buf_end | Assertion %s failed at %s:%d\n | why N <= 0, is_start %d\n
+005d82f0	FUN_005d82f0	0	1139	leftover on ts stream, why?
+005d8838	FUN_005d8838	0	1150	not implemented yet
+005d941c	FUN_005d941c	0	2567	00:00:00 | 00:00:00 | 00:00:00
+005d9eec	FUN_005d9eec	0	573	0:00:00.000
+005da25c	FUN_005da25c	0	74	noname.png | noname.png
+005dd66c	FUN_005dd66c	0	3196	fac cut open %s start\n | new size of thumb %dx%d\n | invalid movie duration | %dx%d | fac cut open %s end\n
+005de9ec	FUN_005de9ec	0	321	0:00:00.000
+005dec44	FUN_005dec44	0	1056	0:00:00.000
+005df068	FUN_005df068	0	253	item %d: %s\n
+005e0768	FUN_005e0768	0	705	%f %f %d | edl : i64pos is 0x%x, i64pos2 is 0x%x\n | edl : i64pos is 0x%x, i64SeekRange - 1 is 0x%x\n
+005e0a38	FUN_005e0a38	0	362	0:00:00.000
+005e0cd0	FUN_005e0cd0	0	9630	0:00:00.000 | Smart Cutter for DV and DVB | MovieShop Quick Movie Editor | @circle
+005e3528	FUN_005e3528	0	800	0:00:00.000 | 0:00:00.000 | 0:00:00.000 | 00:00:00.000 - 00:00:00.000 | 00:00:00.000 - 00:00:00.000 | SMART CUT PS/TS | Smart Video | Smart Audio
+005e3aa4	FUN_005e3aa4	0	880	add list MiddleMpiToThumb 0 | add list MiddleMpiToThumb 1 | add smart1movieshop0 0 %d\n | add smart1movieshop0 1 %d\n | add list 0 | add list 1
+005e4efc	FUN_005e4efc	0	230	Font File Name(*.ttf) | Font File Name(*.ttf)
+005e50e4	FUN_005e50e4	0	170	 [-100 to +100] |  [-100 to +100]
+005e51c8	FUN_005e51c8	0	41	i_height %d\n
+005e54ac	FUN_005e54ac	0	63	http://www.fame-ring.com/without.re-encoding.html
+005e54ec	FUN_005e54ec	0	63	mailto:support@fame-ring.com
+005e552c	FUN_005e552c	0	187	False input '%s' for hex value | seeking invalid position
+005e570c	FUN_005e570c	0	314	SOFTWARE\Digital River\SoftwarePassport\ | SOFTWARE\Digital River\SoftwarePassport\ | BuyURL
+005e5984	FUN_005e5984	0	63	help.chm
+005e59c4	FUN_005e59c4	0	5638	Configurations | Frame Accurate Movie EngineeRing | Stream Fix | TME Mode | mail : support@@fame-ring.com | version : 1.11.3 | Whole  GOP  Mode | GOP Cut or Frame Accurate Cut | Pos:(0x)
+005e8148	FUN_005e8148	0	1699	Video Setting | Bps(kb): | vAspect: | Fps(vs): | 29.97(ntsc) | 25(pal) | 24(film) | 15(anim) | 10(3gp) | 23.97(ext) | 59.94(ext) | 30(ext) | 50(ext) | 60(ext) | -1 x -1 means keep original size | Width | Height
+005e8850	FUN_005e8850	0	1009	Bps(kb): | Audio Setting | Samp/S: | 48000 | 44100 | 32000 | 22050 | VolGain: | Gain : 0 [-100 to +100]
+005e90ac	FUN_005e90ac	0	446	only '*.jpg *.png *.bmp *.raw' supported!
+005e9274	FUN_005e9274	0	122	Output Image File Name(*.jpg;*.png;*.bmp;*.raw) | Output Image File Name(*.jpg;*.png;*.bmp;*.raw) | g;*.png;*.bmp;*.raw
+005e9598	FUN_005e9598	0	632	current : 
+005ea5e8	FUN_005ea5e8	0	430	00:00:00.000 - 00:00:00.000 | 00:00:00.000 - 00:00:00.000 | len of lvstr is %d\n
+005ea798	FUN_005ea798	0	437	00:00:00.000 - 00:00:00.000 | 00:00:00.000 - 00:00:00.000 | len of lvstr is %d\n
+005eb1b4	FUN_005eb1b4	0	479	Font File Name(*.cfp) | Font File Name(*.cfp) | %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d | save profile : %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d\n
+005eb394	FUN_005eb394	0	197	%d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d
+005eb45c	FUN_005eb45c	0	183	%d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d
+005ec510	FUN_005ec510	0	2104	YouTube | YouTube | profile %s selected\n | spAvc | spXvid | spDivx | spPmp | PodAvc | PodXvid | iPodDivx | iPodDivx | Archos | Archos | AppleTV | AppleTV | iPhone | iPhone | NOKIA | NOKIA | SonyEr | SonyEr
+005eceac	FUN_005eceac	0	463	Font File Name(*.cfp) | Font File Name(*.cfp) | %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d | load profile : %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d, %d\n
+005ed07c	FUN_005ed07c	0	306	GetConfigValues () 0, smart1movieshop0 %d\n | GetConfigValues () 1
+005ed1b0	FUN_005ed1b0	0	1603	callbackConvert () 0 | chaInputFileName %s\n | bro1cut2 %d\n | cut batch convert | ummy.mpg | strlen(chaInputFileName) | GetEncoderConfig 0 | GetEncoderConfig () 0 | please at least select a input file | GetEncoderConfig 1 | GetEncoderConfig 1 | GetConfigValues 0 | GetConfigValues 1 | input name %s\n | output name %s\n | GetEncoderConfig () 1 | facConvert 0 | facConvert 1
+005ed808	FUN_005ed808	0	266	GetEncoderConfig () 0 | please at least select a input file | GetConfigValues 0 | GetConfigValues 1 | input name %s\n | output name %s\n | GetEncoderConfig () 1
+005ed918	FUN_005ed918	0	4412	YouTube | iPodDivx | Archos | AppleTV | iPhone | NOKIA | SonyEr | Convert Movie Format | Load\nDefault | Reset to Default Profile | Current Profile Is : | Set Vid | Set Video Parameters | Set Aud | Set Audio Parameters | Accept Settings | Convert | Start Converting | Cancel
+005eeb94	FUN_005eeb94	0	265	Convert Movie Format | Batch Convert Movie Format
+005eed10	FUN_005eed10	0	588	ConvertPanel 0 | ConvertPanel 1 | callbackConvert 0, smart1movieshop0 %d\n | callbackConvert 1
+005eef64	FUN_005eef64	0	205	Batch Convert Movie Set
+005ef048	FUN_005ef048	0	346	unknown pos type
+005ef218	FUN_005ef218	0	223	%02d:%02d:%02d.%03d
+005ef2f8	FUN_005ef2f8	0	134	%02d:%02d:%02d
+005ef380	FUN_005ef380	0	370	ERROR: %s\n | CANCEL\n
+005ef4fc	FUN_005ef4fc	0	453	ERROR: %s\n | CANCEL\n
+005ef6cc	FUN_005ef6cc	0	428	ERROR: %s\n | CANCEL\n | Video *.{m2ts,mts,ts,trp,tp,mpg,mpeg,vob,mp4,mov,rec}\n
+005ef880	FUN_005ef880	0	368	ERROR: %s\n | CANCEL\n | Browse Folder
+005efedc	FUN_005efedc	0	505	./profile/vs_fame.ini
+005f00dc	FUN_005f00dc	0	1098	./profile/vs_fame.ini | ./profile/mfi.ini
+005f05ac	FUN_005f05ac	0	201	CreateProcess failed! | child process exits!
+005f0700	FUN_005f0700	0	227	OpenProcessToken | SeShutdownPrivilege | AdjustTokenPrivileges | ExitWindowsEx
+005f0b40	FUN_005f0b40	0	2030	Crop Image | right | bottom | Cancel
+005f13c4	FUN_005f13c4	0	1245	Cancel | Resize Image | old width | old height | new width | new height
+005f190c	FUN_005f190c	0	466	File Name :  | File Name :  | File Dimension :  | File Dimension :  | %dx%dx%d | File Format :  | File Format : 
+005f1ae4	FUN_005f1ae4	0	244	fac_desktop.bmp | fac_desktop.bmp | WallPaper Set to '%s'
+005f2380	FUN_005f2380	0	513	Image File *.{jpg,png,bmp,raw}\n | Image File *.{jpg,png,bmp,raw}\n | only '*.jpg *.png *.bmp *.raw' supported!
+005f3520	FUN_005f3520	0	553	you should not get this!
+005f374c	FUN_005f374c	0	1177	%dx%dx%d | Image File *.{jpg,png,bmp,raw}\n | Image File *.{jpg,png,bmp,raw}\n | Dimension :  | Dimension :  | Format :  | Format : 
+005f3be8	FUN_005f3be8	0	292	prev not get image
+005f3d0c	FUN_005f3d0c	0	1104	%dx%dx%d | Dimension :  | Dimension :  | Format :  | Format : 
+005f4168	FUN_005f4168	0	380	next not get image
+005f6814	FUN_005f6814	0	226	Quick Image Editor
+005f6984	FUN_005f6984	0	56	jpg format selected
+005f69bc	FUN_005f69bc	0	56	raw format selected
+005f69f4	FUN_005f69f4	0	56	png format selected
+005f6a2c	FUN_005f6a2c	0	56	bmp format selected
+005f70d4	FUN_005f70d4	0	2014	Pause | Pause | Convert Image Format | Quality: | Convert
+005f792c	FUN_005f792c	0	107	Convert Image Format
+005f799c	FUN_005f799c	0	88	Batch Convert Image Format
+005f7f3c	FUN_005f7f3c	0	1521	Thumb::URI\nfile://%s | Thumb::MTime\n%llu | Thumb::Image::Width\n%i | Thumb::Image::Height\n%i | Thumb::Mimetype\nimage/jpeg
+005f88d8	FUN_005f88d8	0	75	jpeg depth is %d\n
+005f9810	FUN_005f9810	0	892	humb:: | Thumb::URI | Thumb::URI | Thumb::MTime | Thumb::MTime | Thumb::Image::Width | Thumb::Image::Width | Thumb::Image::Height | Thumb::Image::Height | Thumb::Mimetype | Thumb::Mimetype
+005f9ca4	FUN_005f9ca4	0	355	can't open %s\n
+005f9e58	FUN_005f9e58	0	1094	bmp buf alloc failed | bmp file %s open failed\n
+005faca8	FUN_005faca8	0	1943	./cache/ | ./cache/ | ./cache/ | ./cache/ | ./cache/ | ./cache/ | ./cache/ | ./cache/ | %08x_%05d
+005fb444	FUN_005fb444	0	281	./cache/cache.log
+005fb560	FUN_005fb560	0	622	./cache/ | ./cache/ | ./cache/ | ./cache/
+005fb7d8	FUN_005fb7d8	0	222	./cache/cache.log | ./cache/cache.log | ./cache/cache.log | ./cache/cache2.log | ./cache/cache2.log
+005fb8bc	FUN_005fb8bc	0	620	1.4.3 | PNG Failed to init png pointer | PNG Failed to init png infopointer | PNG Internal error! | MSGTR_LIBVO_PNG_ErrorOpeningForWriting | PNG Init IO | PNG Write Info | PNG Set BGR Conversion
+005fbb30	FUN_005fbb30	0	297	MSGTR_LIBVO_PNG_ErrorInCreatePng | PNG Creating Row Pointers | PNG Writing Image Data | PNG Write End | PNG Destroy Write Struct
+005fc950	FUN_005fc950	0	506	./1280x800.raw | bro/photo/SwsFunc.c | out.raw | sws test ends
+005fcb60	FUN_005fcb60	0	390	bro/photo/SwsFunc.c | sws run end
+005fcd88	FUN_005fcd88	0	253	what a bizzard, should have thumb cache here
+005fce8c	FUN_005fce8c	0	223	impossible | Jpeg Photo | Jpeg Photo | Png Photo | Png Photo | Bmp Photo | Bmp Photo | Raw Photo | Raw Photo | unknowm photo format | unknowm photo format
+005fcf74	FUN_005fcf74	0	914	./cache/ | ./cache/
+005fd340	FUN_005fd340	0	794	./cache/ | ./cache/
+005fd71c	FUN_005fd71c	0	686	Current Frame As Thumb | Open Movie File | Movie Property | Previous Movie | Next Movie | Auto Next
+005fda7c	FUN_005fda7c	0	103	change thumb nail of current movie | please STOP playing before setting thumb!
+005fdc3c	FUN_005fdc3c	0	215	button undefined
+005fe62c	FUN_005fe62c	0	553	you should not get this!
+005fe858	FUN_005fe858	0	292	prev not get image
+005fe97c	FUN_005fe97c	0	380	next not get image
+005feb40	FUN_005feb40	0	1238	+++++++++++PlayOpenFile %s start\n | 0:00:00.000 | invalid movie duration | +++++++++++PlayOpenFile %s end\n
+005ff3ec	FUN_005ff3ec	0	571	button undefined | handle to xidQuickView empty!!!
+005ff6e8	FUN_005ff6e8	0	2614	0:00:00.000 | Volume | play window | 01:23:45.678 | go back seconds | go back one frame | play/pause | go forward one frame | go forward seconds | capture current frame to file | mute or speak | movie tools
+0060052c	FUN_0060052c	0	190	C:\Windows | C:\Windows
+00600a44	FUN_00600a44	0	544	no icon found | node name %s\n | abs_path %s\n | label %s\n | insert tree failed
+00600c70	FUN_00600c70	0	3189	Net Work | Net Work | My Computer | My Computer | we got CSIDL_DRIVES | we got CSIDL_NETWORK | absolute path is :  | absolute path is :  | gdz : bizzard | gdz : bizzard | Now Enum My Computer\n | disk!!! | CSIDL_NETWORK is %s\n | CSIDL_DRIVES is %s\n | display name is :  | display name is : 
+00601bcc	FUN_00601bcc	0	3177	Net Work | Net Work | My Computer | My Computer | we got CSIDL_DRIVES | we got CSIDL_NETWORK | absolute path is :  | absolute path is :  | gdz : bizzard | gdz : bizzard | Now Enum My Computer\n | disk!!! | CSIDL_NETWORK is %s\n | CSIDL_DRIVES is %s\n | display name is :  | display name is : 
+00602b80	FUN_00602b80	0	266	cb_BatchMovie called | Batch Movie Convert | handle to xidQuickView empty!!!
+00602c8c	FUN_00602c8c	0	43	cb_BatchPhoto called
+00602cbc	FUN_00602cbc	0	54	search_list_cb %s\n
+00602d2c	FUN_00602d2c	0	143	GetWindowPlacement return %d\n | err 2 is 0x%08x\n
+00602f44	FUN_00602f44	0	366	File Name :  | File Name :  | File Time :  | File Time :  | File Size :  | File Size : 
+006030e8	FUN_006030e8	0	487	handle to xidQuickView empty!!! | file %s get_movie_info failed\n
+0060349c	FUN_0060349c	0	143	GetWindowPlacement return %d\n | err 2 is 0x%08x\n
+00603a54	FUN_00603a54	0	326	GetWindowPlacement return %d\n | GetWindowPlacement return %d\n | SetWindowPlacement return %d\n
+00603e9c	FUN_00603e9c	0	154	GetWindowPlacement return %d\n | SetWindowPlacement return %d\n
+00603f38	FUN_00603f38	0	154	GetWindowPlacement return %d\n | SetWindowPlacement return %d\n
+00604140	FUN_00604140	0	274	GetWindowPlacement return %d\n | SetWindowPlacement return %d\n
+006042e8	FUN_006042e8	0	93	opening... | opening...
+00604348	FUN_00604348	0	93	opened okay | opened okay
+006043a8	FUN_006043a8	0	609	file %s get_movie_info failed\n | file %s get_photo_info failed\n | %dx%dx%d | %dx%d : %.3f(s)
+00604610	FUN_00604610	0	583	file %s get_movie_info failed\n | file %s get_photo_info failed\n | %dx%dx%d | %dx%d : %.3f(s)
+0060485c	FUN_0060485c	0	309	selected: %s\n | %d items found and put into batch | no item found
+00604994	FUN_00604994	0	215	selected: %s\n | added/selected: %s\n
+00604ac0	FUN_00604ac0	0	510	handle to xidQuickView empty!!! | file %s get_movie_info failed\n
+00604ccc	FUN_00604ccc	0	340	GetWindowPlacement return %d\n | GetWindowPlacement return %d\n | SetWindowPlacement return %d\n | SetWindowPlacement return %d\n
+00604e24	FUN_00604e24	0	205	GetWindowPlacement return %d\n | SetWindowPlacement return %d\n
+0060a4bc	FUN_0060a4bc	0	184	Dummy Window
+0060d154	FUN_0060d154	0	250	num of selected is %d\n | num of selected is %d\n
+0060d254	FUN_0060d254	0	250	num of selected is %d\n | num of selected is %d\n
+0060d3e8	FUN_0060d3e8	0	821	%s %s %d %d:%d:%d %d | %d/%d/%02d %d:%02d %s
+0060e6f0	FUN_0060e6f0	0	5637	%.1f GB | %.1f GB | %.1f MB | %.1f MB | %.1f KB | %.1f KB | %d bytes | %d bytes | %d media(s)  | %d media(s) 
+0060fed0	FUN_0060fed0	0	529	not message for context menu
+006100e8	FUN_006100e8	0	2276	Really send '%s' to the Recycle Bin? | Really delete '%s'? | Really send these %d files to the Recycle Bin? | Really delete these %d files? | Notice | Preparing to delete... | Deleting files...
+00610aa0	FUN_00610aa0	0	2448	num of selected is %d\n | num of selected is %d\n | num of selected is %d\n
+0061344c	FUN_0061344c	0	545	not message for drop on entry
+0061367c	FUN_0061367c	0	6268	@-12DnArrow  | @-12DnArrow  | @-12DnArrow  | @-12DnArrow  | @-18UpArrow  | @-18UpArrow  | @-18UpArrow  | @-18UpArrow 
+006180e8	FUN_006180e8	0	1568	[%s]\n | [%s]\n | [%s]\n | [%s]\n | [%s]\n | [%s]\n | [%s]\n | [%s]\n | [%s]\n |   %s\n |   %s\n |   %s\n |   %s\n |   %s\n |   %s\n |   %s\n |   %s\n |   %s\n
+0061e014	FUN_0061e014	0	8201	New Folder | Name New Folder : | New Folder tree: %s in %s\n | New Name : | Rename tree: %s\n | label before rename %s\n | label after rename %s\n | Delete tree: %s\n | tree copy empty node | tree copy empty node | tree copy null node | tree copy null node | Cut Paste tree: %s --> %s\n | Copy Paste tree: %s --> %s\n | context tree invalid input: %s\n | Bookmark tree: %s\n | Drop tree: %s --> %s\n | Drop tree bypass input: %s\n | Drop tree invalid input: %s\n
+00623438	FUN_00623438	0	75	New Folder | Rename | Delete | Paste | Add To Favorites
+00625e18	FUN_00625e18	0	478	Error Copying Path %s\n
+00626044	FUN_00626044	0	478	Error Moving Path %s\n
+006263ec	FUN_006263ec	0	515	sys new path %s\n | sys rename path from %s to %s\n | sys delete path %s\n | sys coping file from %s to %s\n | sys moving file from %s to %s\n
+00626600	FUN_00626600	0	2413	brow new folder from %s to %s\n | brow rename from %s to %s\n | brow delete %s\n | brow cut paste from %s to %s\n | brow drag drop from %s to %s\n | brow add favorite %s\n | tree reload path %s\n | tree reload path %s\n | tree reload path %s\n | tree add favorite %s\n
+0062754c	FUN_0062754c	0	63	mailto:
+00627d80	FUN_00627d80	0	410	BookMark Name for path : %s
+00627f68	FUN_00627f68	0	236	DISPLAY | C:/DragTest/seek.mpg
+00628134	FUN_00628134	0	70	avc.ts | bye test_main
+00628a24	FUN_00628a24	0	394	./profile/vs_broswer.log | %s opening...\n | %s opened okay\n
+00628bdc	FUN_00628bdc	0	421	what a bizzard, should have thumb cache here
+00628ec4	FUN_00628ec4	0	717	what a bizzard, should have thumb cache here | ./cache/ | ./cache/
+006291cc	FUN_006291cc	0	707	./cache/ | ./cache/
+00629530	FUN_00629530	0	132	scrollH : visible %d, value %d\n | scrollV : visible %d, value %d\n
+0062bb04	FUN_0062bb04	0	25	!!&((())%%%"
+0062bce0	FUN_0062bce0	0	2278	\nERROR, too many payload bits read: %u > %d. Please. report with a link to a sample\n
+0062cf68	FUN_0062cf68	0	195	libfaad2/faad2mdct.c | N % 8 == 0
+019afe58	FUN_019afe58	0	254	%.12f
+019e95a0	FUN_019e95a0	0	2843	Hovering | Convert File Format | View Media | Edit Media | Physically Delete File | Remove from Batch | Media Info | incoming data len %d\n | leading char is %c\n | wrap box drag %s\n | incoming data processed okay | wrap box start drag %s\n
+019ea1f8	FUN_019ea1f8	0	1961	drop box got drop %s\n
+019f157c	FUN_019f157c	0	868	%dx%dx%d | Dimension :  | Dimension :  | Format :  | Format : 
+019f253c	FUN_019f253c	0	747	Clear Media Batch
+01989430	FUN_01989430	1	49	
+0053d5c8	FUN_0053d5c8	1	215	
+005527f4	FUN_005527f4	1	768	
+004da65c	FUN_004da65c	1	262	
+00545ac8	FUN_00545ac8	1	57	
+0053cca8	FUN_0053cca8	1	5	
+005526a0	FUN_005526a0	1	336	
+0055637c	FUN_0055637c	1	11	
+0040cbb4	FUN_0040cbb4	1	238	
+00559924	FUN_00559924	1	473	
+004107b0	FUN_004107b0	1	80	
+004dbb7c	FUN_004dbb7c	1	703	
+00526744	FUN_00526744	1	4728	
+005a3888	FUN_005a3888	1	12	
+00506664	FUN_00506664	1	4783	
+005a3914	FUN_005a3914	1	30	
+005467ec	FUN_005467ec	1	386	
+0052f008	FUN_0052f008	1	196	
+0053f780	FUN_0053f780	1	182	
+004dc488	FUN_004dc488	1	47	
+0055afa4	FUN_0055afa4	1	81	
+0053dd18	FUN_0053dd18	1	164	
+00554890	FUN_00554890	1	6707	
+005a3894	FUN_005a3894	1	65	
+004d9be8	FUN_004d9be8	1	245	
+0052daf0	FUN_0052daf0	1	39	
+00556470	FUN_00556470	1	226	
+005467a0	FUN_005467a0	1	72	
+00410a40	FUN_00410a40	1	172	
+00552fdc	FUN_00552fdc	1	839	
+0053ccd4	FUN_0053ccd4	1	174	
+0053cab0	FUN_0053cab0	1	239	
+0055332c	FUN_0055332c	1	634	
+005452e4	FUN_005452e4	1	167	
+00552af8	FUN_00552af8	1	758	
+0053c5d8	FUN_0053c5d8	1	104	
+0053d744	FUN_0053d744	1	228	
+0053d550	FUN_0053d550	1	119	
+0053ddbc	FUN_0053ddbc	1	1250	
+005535a8	FUN_005535a8	1	133	
+00545b60	FUN_00545b60	1	207	
+00545814	FUN_00545814	1	83	
+0050bdfc	FUN_0050bdfc	1	3158	
+005491ec	FUN_005491ec	1	128	
+005563fc	FUN_005563fc	1	111	
+0053f530	FUN_0053f530	1	357	
+00546060	FUN_00546060	1	38	
+005459b4	FUN_005459b4	1	43	
+0052f444	FUN_0052f444	1	49	
+0053eedc	FUN_0053eedc	1	624	
+0055a24c	FUN_0055a24c	1	91	
+00545fd4	FUN_00545fd4	1	134	
+0053e2b4	FUN_0053e2b4	1	1821	
+004db5ec	FUN_004db5ec	1	186	
+0053fa78	FUN_0053fa78	1	949	
+0053cc70	FUN_0053cc70	1	51	
+0053c32c	FUN_0053c32c	1	374	
+00559884	FUN_00559884	1	155	
+004da4ac	FUN_004da4ac	1	77	
+0052b854	FUN_0052b854	1	20	
+00574304	FUN_00574304	1	35	
+0053d878	FUN_0053d878	1	1167	
+00515ef8	FUN_00515ef8	1	161	
+0053cba4	FUN_0053cba4	1	203	
+0052b7bc	FUN_0052b7bc	1	48	
+0052b830	FUN_0052b830	1	34	
+00574434	FUN_00574434	1	172	
+004dc390	FUN_004dc390	1	166	
+005466b0	FUN_005466b0	1	232	
+0054c558	FUN_0054c558	1	43	
+004da76c	FUN_004da76c	1	246	
+0053cd84	FUN_0053cd84	1	1661	
+00552df4	FUN_00552df4	1	487	
+0053f154	FUN_0053f154	1	536	
+0055aff8	FUN_0055aff8	1	60	
+0053fee0	FUN_0053fee0	1	631	
+0052db18	FUN_0052db18	1	818	
+004dbe4c	FUN_004dbe4c	1	257	
+0054538c	FUN_0054538c	1	123	
+0053d6a0	FUN_0053d6a0	1	164	
+00544904	FUN_00544904	1	2106	
+0040d170	FUN_0040d170	1	760	
+004da90c	FUN_004da90c	1	1895	
+004db44c	FUN_004db44c	1	280	
+0053f394	FUN_0053f394	1	248	
+00546204	FUN_00546204	1	1174	
+00515b34	FUN_00515b34	1	341	
+00551fb0	FUN_00551fb0	1	1761	
+00545150	FUN_00545150	1	395	
+0053f378	FUN_0053f378	1	27	
+00559584	FUN_00559584	1	759	
+005a38d8	FUN_005a38d8	1	57	
+005a386c	FUN_005a386c	1	25	
+00527d20	FUN_00527d20	1	314	
+004d9d04	FUN_004d9d04	1	803	
+00583114	FUN_00583114	1	1343	
+0058301c	FUN_0058301c	1	31	
+00574328	FUN_00574328	1	202	
+005742ac	FUN_005742ac	1	62	
+00581c9c	FUN_00581c9c	1	68	
+01a15db0	FUN_01a15db0	1	465	
+009610a0	FUN_009610a0	1	2718	
+01a713eb	FUN_01a713eb	1	3188	
+01a72060	FUN_01a72060	1	45	
+013089fc	FUN_013089fc	1	130	
+01308e34	FUN_01308e34	1	57	
+01a71378	FUN_01a71378	1	100	
+01308a84	FUN_01308a84	1	130	
+0057d4f0	FUN_0057d4f0	1	75	
+019895b0	FUN_019895b0	1	264	
+01311590	FUN_01311590	1	310	
+0054ceb4	FUN_0054ceb4	1	1105	
+01989464	FUN_01989464	1	319	
+0057ffd0	FUN_0057ffd0	1	181	
+005837f0	FUN_005837f0	1	368	
+00581b04	FUN_00581b04	1	128	
+005827d8	FUN_005827d8	1	58	
+00581a54	FUN_00581a54	1	170	
+0198add0	FUN_0198add0	1	43	
+0050a390	FUN_0050a390	1	1782	
+00588548	FUN_00588548	1	158	
+0058785c	FUN_0058785c	1	1799	
+00583b04	FUN_00583b04	1	37	
+005a9f54	FUN_005a9f54	1	597	
+005a90d8	FUN_005a90d8	1	303	
+005a3f98	FUN_005a3f98	1	38	
+005a4f68	FUN_005a4f68	1	781	
+005a4240	FUN_005a4240	1	246	
+005af2d4	FUN_005af2d4	1	157	
+005af25c	FUN_005af25c	1	119	
+005af21c	FUN_005af21c	1	30	
+004715e4	FUN_004715e4	1	56	
+0049924c	FUN_0049924c	1	191	
+005c1a2c	FUN_005c1a2c	1	27	
+009793c4	FUN_009793c4	1	10	
+0050492c	FUN_0050492c	1	2906	
+005c71d8	FUN_005c71d8	1	108	
+009793b8	FUN_009793b8	1	10	
+005b202c	FUN_005b202c	1	89	
+00505490	FUN_00505490	1	436	
+005b4e90	FUN_005b4e90	1	343	
+00497824	FUN_00497824	1	70	
+00536970	FUN_00536970	1	22715	
+005013b0	FUN_005013b0	1	143	
+005d8770	FUN_005d8770	1	30	
+005b6c34	FUN_005b6c34	1	189	
+007a0084	FUN_007a0084	1	28	
+005d5dac	FUN_005d5dac	1	115	
+005f0558	FUN_005f0558	1	82	
+005b2088	FUN_005b2088	1	77	
+004962e0	FUN_004962e0	1	250	
+00497a18	FUN_00497a18	1	67	
+00498640	FUN_00498640	1	350	
+00496054	FUN_00496054	1	645	
+0050129c	FUN_0050129c	1	271	
+005d8cec	FUN_005d8cec	1	476	
+00497898	FUN_00497898	1	384	
+0049860c	FUN_0049860c	1	47	
+00562b3c	FUN_00562b3c	1	1851	
+00495e94	FUN_00495e94	1	437	
+005d5cc8	FUN_005d5cc8	1	225	
+005b111c	FUN_005b111c	1	22	
+00497a5c	FUN_00497a5c	1	2990	
+0198afe0	FUN_0198afe0	1	185	
+004ebbd0	FUN_004ebbd0	1	13	
+005d58f8	FUN_005d58f8	1	204	
+005d5820	FUN_005d5820	1	82	
+005d5704	FUN_005d5704	1	92	
+0198af30	FUN_0198af30	1	165	
+005f06d0	FUN_005f06d0	1	47	
+004fd8fc	FUN_004fd8fc	1	131	
+005d2a8c	FUN_005d2a8c	1	31	
+005d2b28	FUN_005d2b28	1	212	
+005b6714	FUN_005b6714	1	120	
+005d24b0	FUN_005d24b0	1	356	
+005d261c	FUN_005d261c	1	376	
+005d27a0	FUN_005d27a0	1	376	
+005d2924	FUN_005d2924	1	351	
+005ce6c4	FUN_005ce6c4	1	115	
+005d2ad8	FUN_005d2ad8	1	78	
+005ce820	FUN_005ce820	1	99	
+005d1e58	FUN_005d1e58	1	37	
+004d9724	FUN_004d9724	1	572	
+00527aac	FUN_00527aac	1	145	
+00495e88	FUN_00495e88	1	11	
+005b1618	FUN_005b1618	1	264	
+005d4560	FUN_005d4560	1	26	
+004109d4	FUN_004109d4	1	106	
+0040cf48	FUN_0040cf48	1	223	
+00527a14	FUN_00527a14	1	145	
+005b1724	FUN_005b1724	1	218	
+0055b1c8	FUN_0055b1c8	1	119	
+0052f1e4	FUN_0052f1e4	1	282	
+00410de0	FUN_00410de0	1	128	
+0050796c	FUN_0050796c	1	5158	
+004270e0	FUN_004270e0	1	100	
+00515f9c	FUN_00515f9c	1	369	
+00410b3c	FUN_00410b3c	1	669	
+00426354	FUN_00426354	1	838	
+00411268	FUN_00411268	1	4338	
+0052f304	FUN_0052f304	1	315	
+00427020	FUN_00427020	1	105	
+005c9688	FUN_005c9688	1	10	
+00415d60	FUN_00415d60	1	3641	
+00425fc4	FUN_00425fc4	1	461	
+005ca2bc	FUN_005ca2bc	1	10	
+00413b50	FUN_00413b50	1	89	
+00413bf0	FUN_00413bf0	1	86	
+005d392c	FUN_005d392c	1	82	
+004d8f0c	FUN_004d8f0c	1	368	
+005d6620	FUN_005d6620	1	223	
+005d58c8	FUN_005d58c8	1	47	
+00403234	FUN_00403234	1	290	
+005d5874	FUN_005d5874	1	81	
+004083f4	FUN_004083f4	1	37	
+005d6844	FUN_005d6844	1	43	
+004060bc	FUN_004060bc	1	402	
+005d59c8	FUN_005d59c8	1	101	
+0065f158	FUN_0065f158	1	3236	
+0040841c	FUN_0040841c	1	45	
+005d6418	FUN_005d6418	1	509	
+0065bfa8	FUN_0065bfa8	1	12716	
+004028f8	FUN_004028f8	1	179	
+00402a50	FUN_00402a50	1	2000	
+005c0374	FUN_005c0374	1	84	
+004a27c4	FUN_004a27c4	1	178	
+004c88c8	FUN_004c88c8	1	29	
+004c873c	FUN_004c873c	1	15	
+004c88ac	FUN_004c88ac	1	27	
+004cc920	FUN_004cc920	1	4896	
+004cdc58	FUN_004cdc58	1	4770	
+004cb54c	FUN_004cb54c	1	5059	
+004c874c	FUN_004c874c	1	344	
+005d6704	FUN_005d6704	1	308	
+004a183c	FUN_004a183c	1	214	
+005d5c40	FUN_005d5c40	1	129	
+005d5b6c	FUN_005d5b6c	1	204	
+004db0b0	FUN_004db0b0	1	254	
+004c86a0	FUN_004c86a0	1	154	
+005d5f50	FUN_005d5f50	1	215	
+004ca59c	FUN_004ca59c	1	4000	
+004a0860	FUN_004a0860	1	165	
+005048fc	FUN_005048fc	1	46	
+004987a4	FUN_004987a4	1	1103	
+0049751c	FUN_0049751c	1	676	
+004968d4	FUN_004968d4	1	856	
+00496fb8	FUN_00496fb8	1	398	
+00498c00	FUN_00498c00	1	147	
+004972d0	FUN_004972d0	1	580	
+004965fc	FUN_004965fc	1	706	
+004971d4	FUN_004971d4	1	239	
+00496c30	FUN_00496c30	1	898	
+004963dc	FUN_004963dc	1	535	
+0054c4cc	FUN_0054c4cc	1	135	
+005a34e0	FUN_005a34e0	1	25	
+005562dc	FUN_005562dc	1	152	
+00426b04	FUN_00426b04	1	111	
+004da500	FUN_004da500	1	116	
+0053d420	FUN_0053d420	1	298	
+00515ac4	FUN_00515ac4	1	89	
+00531388	FUN_00531388	1	220	
+0052f0cc	FUN_0052f0cc	1	277	
+005af374	FUN_005af374	1	185	
+0052fc08	FUN_0052fc08	1	72	
+00533f48	FUN_00533f48	1	158	
+0052d510	FUN_0052d510	1	1211	
+005af19c	FUN_005af19c	1	49	
+005c8a34	FUN_005c8a34	1	191	
+00410718	FUN_00410718	1	147	
+004fd7c4	FUN_004fd7c4	1	212	
+004fd6ac	FUN_004fd6ac	1	278	
+004f60f4	FUN_004f60f4	1	79	
+004f60a4	FUN_004f60a4	1	80	
+00536830	FUN_00536830	1	231	
+004111d0	FUN_004111d0	1	139	
+004fd980	FUN_004fd980	1	122	
+0041125c	FUN_0041125c	1	10	
+00507934	FUN_00507934	1	28	
+00507950	FUN_00507950	1	26	
+005cdb98	FUN_005cdb98	1	249	
+005b0224	FUN_005b0224	1	29	
+005c181c	FUN_005c181c	1	434	
+00410aec	FUN_00410aec	1	77	
+004f6094	FUN_004f6094	1	15	
+005cd9a8	FUN_005cd9a8	1	154	
+004fd89c	FUN_004fd89c	1	93	
+005b04b8	FUN_005b04b8	1	92	
+004f6144	FUN_004f6144	1	43	
+005c1cc8	FUN_005c1cc8	1	42	
+005c19d8	FUN_005c19d8	1	80	
+00556684	FUN_00556684	1	107	
+004792b4	FUN_004792b4	1	332	
+005ca368	FUN_005ca368	1	13	
+005743f4	FUN_005743f4	1	61	
+0040cca4	FUN_0040cca4	1	669	
+0040d02c	FUN_0040d02c	1	320	
+004b7a74	FUN_004b7a74	1	24	
+004cf158	FUN_004cf158	1	2255	
+00485c0c	FUN_00485c0c	1	294	
+00468130	FUN_00468130	1	778	
+0047199c	FUN_0047199c	1	1509	
+004d9080	FUN_004d9080	1	152	
+00499310	FUN_00499310	1	149	
+012fba88	FUN_012fba88	1	98	
+005d61ac	FUN_005d61ac	1	314	
+005d62ec	FUN_005d62ec	1	297	
+005002d0	FUN_005002d0	1	4025	
+01989f0c	FUN_01989f0c	1	277	
+019fbc70	FUN_019fbc70	1	107	
+019b5c94	FUN_019b5c94	1	58	
+0198a028	FUN_0198a028	1	159	
+019f35a4	FUN_019f35a4	1	94	
+0199b5f0	FUN_0199b5f0	1	173	
+019ed5d4	FUN_019ed5d4	1	16	
+019c5fb0	FUN_019c5fb0	1	76	
+019e951c	FUN_019e951c	1	65	
+019fbb40	FUN_019fbb40	1	86	
+019ceeb0	FUN_019ceeb0	1	12	
+019f3bcc	FUN_019f3bcc	1	92	
+01980688	FUN_01980688	1	207	
+019fb200	FUN_019fb200	1	79	
+019c2cf4	FUN_019c2cf4	1	83	
+019aeeac	FUN_019aeeac	1	405	
+019ffdb4	FUN_019ffdb4	1	175	
+019967b0	FUN_019967b0	1	68	
+019edfc8	FUN_019edfc8	1	73	
+01a031d4	FUN_01a031d4	1	22	
+005dad20	FUN_005dad20	1	972	
+005ea9d8	FUN_005ea9d8	1	208	
+00536080	FUN_00536080	1	227	
+019fbe48	FUN_019fbe48	1	688	
+019fc838	FUN_019fc838	1	119	
+005bfd0c	FUN_005bfd0c	1	22	
+005bf6a4	FUN_005bf6a4	1	12	
+005bfdb4	FUN_005bfdb4	1	12	
+005ea9c8	FUN_005ea9c8	1	15	
+00536070	FUN_00536070	1	15	
+005dc7e0	FUN_005dc7e0	1	434	
+01a06788	FUN_01a06788	1	423	
+005bfdc0	FUN_005bfdc0	1	12	
+019fa95c	FUN_019fa95c	1	104	
+019fc460	FUN_019fc460	1	66	
+005bf63c	FUN_005bf63c	1	101	
+019d0278	FUN_019d0278	1	208	
+004df4e8	FUN_004df4e8	1	135	
+005365dc	FUN_005365dc	1	10	
+005366a8	FUN_005366a8	1	38	
+005366d0	FUN_005366d0	1	71	
+005eaae8	FUN_005eaae8	1	10	
+005da780	FUN_005da780	1	328	
+005eaaf4	FUN_005eaaf4	1	189	
+005db4f8	FUN_005db4f8	1	1295	
+005dbdd0	FUN_005dbdd0	1	1275	
+00536424	FUN_00536424	1	132	
+005365e8	FUN_005365e8	1	191	
+005bff8c	FUN_005bff8c	1	304	
+005d1d30	FUN_005d1d30	1	291	
+0199b138	FUN_0199b138	1	213	
+019ee3d8	FUN_019ee3d8	1	109	
+019ff2b4	FUN_019ff2b4	1	239	
+019fc8d0	FUN_019fc8d0	1	88	
+005ea52c	FUN_005ea52c	1	188	
+019af90c	FUN_019af90c	1	149	
+019ae57c	FUN_019ae57c	1	148	
+019fc9ec	FUN_019fc9ec	1	209	
+005364a8	FUN_005364a8	1	84	
+005363e8	FUN_005363e8	1	59	
+005e384c	FUN_005e384c	1	591	
+005d2aac	FUN_005d2aac	1	41	
+005c1cf4	FUN_005c1cf4	1	47	
+019baa54	FUN_019baa54	1	78	
+019f607c	FUN_019f607c	1	113	
+00660460	FUN_00660460	1	122	
+019d1f98	FUN_019d1f98	1	119	
+019c1c54	FUN_019c1c54	1	80	
+019b8cac	FUN_019b8cac	1	76	
+019f7c94	FUN_019f7c94	1	69	
+019f0754	FUN_019f0754	1	65	
+019f0858	FUN_019f0858	1	813	
+019f4374	FUN_019f4374	1	113	
+019f45e4	FUN_019f45e4	1	91	
+019af264	FUN_019af264	1	144	
+005eb518	FUN_005eb518	1	3088	
+005f1390	FUN_005f1390	1	49	
+005eaee4	FUN_005eaee4	1	527	
+005e8124	FUN_005e8124	1	36	
+019f0cc8	FUN_019f0cc8	1	141	
+019fe788	FUN_019fe788	1	33	
+019fbce0	FUN_019fbce0	1	94	
+01989714	FUN_01989714	1	403	
+019cc6f4	FUN_019cc6f4	1	112	
+019cce8c	FUN_019cce8c	1	128	
+01a06ea4	FUN_01a06ea4	1	435	
+019ccffc	FUN_019ccffc	1	170	
+01a02edc	FUN_01a02edc	1	31	
+01a02e70	FUN_01a02e70	1	25	
+019ccf0c	FUN_019ccf0c	1	13	
+019ccf1c	FUN_019ccf1c	1	112	
+019cd0a8	FUN_019cd0a8	1	14	
+00661514	FUN_00661514	1	154	
+019c4470	FUN_019c4470	1	114	
+019ed16c	FUN_019ed16c	1	37	
+019b5e64	FUN_019b5e64	1	83	
+019c1988	FUN_019c1988	1	285	
+005fc710	FUN_005fc710	1	78	
+005fc760	FUN_005fc760	1	84	
+005fc7b8	FUN_005fc7b8	1	86	
+005fc674	FUN_005fc674	1	150	
+0199949c	FUN_0199949c	1	41	
+005fc110	FUN_005fc110	1	774	
+0199de80	FUN_0199de80	1	21	
+005fccf0	FUN_005fccf0	1	146	
+019fc928	FUN_019fc928	1	178	
+019c5f70	FUN_019c5f70	1	62	
+00696bc0	FUN_00696bc0	1	9	
+00697580	FUN_00697580	1	82	
+00698360	FUN_00698360	1	193	
+006965a0	FUN_006965a0	1	101	
+00698190	FUN_00698190	1	33	
+00697310	FUN_00697310	1	254	
+00698510	FUN_00698510	1	135	
+00697430	FUN_00697430	1	271	
+00697420	FUN_00697420	1	9	
+006981c0	FUN_006981c0	1	406	
+00697190	FUN_00697190	1	144	
+00698ec0	FUN_00698ec0	1	150	
+006952c0	FUN_006952c0	1	242	
+00696b30	FUN_00696b30	1	119	
+00696bd0	FUN_00696bd0	1	290	
+005f9694	FUN_005f9694	1	374	
+005faa40	FUN_005faa40	1	454	
+00686660	FUN_00686660	1	25	
+0067e810	FUN_0067e810	1	86	
+00687a60	FUN_00687a60	1	64	
+00685f50	FUN_00685f50	1	16	
+00687200	FUN_00687200	1	239	
+0067d770	FUN_0067d770	1	18	
+006899f0	FUN_006899f0	1	245	
+00687f00	FUN_00687f00	1	1065	
+00687aa0	FUN_00687aa0	1	488	
+006876e0	FUN_006876e0	1	101	
+00723074	FUN_00723074	1	593	
+007232c8	FUN_007232c8	1	211	
+00728098	FUN_00728098	1	79	
+005fa768	FUN_005fa768	1	513	
+01980b1c	FUN_01980b1c	1	84	
+019b8d74	FUN_019b8d74	1	14	
+019bd330	FUN_019bd330	1	231	
+019bd540	FUN_019bd540	1	69	
+019f14e0	FUN_019f14e0	1	153	
+005bfdcc	FUN_005bfdcc	1	35	
+00628d88	FUN_00628d88	1	310	
+019b5a14	FUN_019b5a14	1	495	
+019fce2c	FUN_019fce2c	1	15	
+006002ac	FUN_006002ac	1	592	
+00616e88	FUN_00616e88	1	17	
+00623344	FUN_00623344	1	30	
+00625570	FUN_00625570	1	1315	
+006233c4	FUN_006233c4	1	24	
+0061ded0	FUN_0061ded0	1	64	
+006007cc	FUN_006007cc	1	274	
+0060fea8	FUN_0060fea8	1	37	
+019d0f78	FUN_019d0f78	1	52	
+00536774	FUN_00536774	1	13	
+005eeca0	FUN_005eeca0	1	112	
+019f2874	FUN_019f2874	1	683	
+019fe884	FUN_019fe884	1	47	
+019d1aec	FUN_019d1aec	1	424	
+0060ce2c	FUN_0060ce2c	1	799	
+00662d58	FUN_00662d58	1	44	
+00662b18	FUN_00662b18	1	25	
+00662d84	FUN_00662d84	1	45	
+00662b6c	FUN_00662b6c	1	26	
+019ed614	FUN_019ed614	1	13	
+00662ed4	FUN_00662ed4	1	168	
+00662d10	FUN_00662d10	1	69	
+0060a59c	FUN_0060a59c	1	1038	
+019ed5b0	FUN_019ed5b0	1	33	
+0060ddd8	FUN_0060ddd8	1	759	
+006042b4	FUN_006042b4	1	49	
+0060b10c	FUN_0060b10c	1	1313	
+0060e144	FUN_0060e144	1	1273	
+019ede80	FUN_019ede80	1	315	
+00625c10	FUN_00625c10	1	515	
+0060b798	FUN_0060b798	1	691	
+019ed624	FUN_019ed624	1	245	
+019af2f8	FUN_019af2f8	1	320	
+0060d7e4	FUN_0060d7e4	1	688	
+00661970	FUN_00661970	1	42	
+01999ec8	FUN_01999ec8	1	271	
+006095a4	FUN_006095a4	1	2011	
+019d22e0	FUN_019d22e0	1	34	
+019d208c	FUN_019d208c	1	103	
+019ff1b4	FUN_019ff1b4	1	253	
+0199eaf0	FUN_0199eaf0	1	48	
+00672e3c	FUN_00672e3c	1	110	
+00672dc4	FUN_00672dc4	1	120	
+019ee3b4	FUN_019ee3b4	1	13	
+006086ec	FUN_006086ec	1	1779	
+01980b9c	FUN_01980b9c	1	12	
+0199dfc8	FUN_0199dfc8	1	68	
+0060352c	FUN_0060352c	1	1219	
+019f77d4	FUN_019f77d4	1	735	
+0060bb18	FUN_0060bb18	1	1870	
+019ed84c	FUN_019ed84c	1	1549	
+019d42d0	FUN_019d42d0	1	168	
+019fa584	FUN_019fa584	1	283	
+00662a0c	FUN_00662a0c	1	171	
+019ecfac	FUN_019ecfac	1	65	
+006619c8	FUN_006619c8	1	56	
+00660680	FUN_00660680	1	101	
+01980758	FUN_01980758	1	21	
+019eb028	FUN_019eb028	1	79	
+006617e8	FUN_006617e8	1	365	
+019c5400	FUN_019c5400	1	44	
+019d18a0	FUN_019d18a0	1	218	
+019d2188	FUN_019d2188	1	196	
+019c53c0	FUN_019c53c0	1	62	
+019cf51c	FUN_019cf51c	1	45	
+00619564	FUN_00619564	1	160	
+006197c8	FUN_006197c8	1	614	
+00620060	FUN_00620060	1	995	
+0061df74	FUN_0061df74	1	159	
+00616218	FUN_00616218	1	1292	
+0061a15c	FUN_0061a15c	1	43	
+0061a014	FUN_0061a014	1	66	
+0061870c	FUN_0061870c	1	3640	
+0199e864	FUN_0199e864	1	42	
+00619a30	FUN_00619a30	1	496	
+019c5388	FUN_019c5388	1	56	
+019c5878	FUN_019c5878	1	40	
+0061aa08	FUN_0061aa08	1	56	
+01996494	FUN_01996494	1	787	
+006251fc	FUN_006251fc	1	322	
+00601900	FUN_00601900	1	650	
+0061d558	FUN_0061d558	1	2059	
+0061ddc0	FUN_0061ddc0	1	115	
+0061c3d8	FUN_0061c3d8	1	23	
+0061de8c	FUN_0061de8c	1	65	
+019d197c	FUN_019d197c	1	114	
+019ce33c	FUN_019ce33c	1	429	
+019fe2fc	FUN_019fe2fc	1	32	
+005de888	FUN_005de888	1	177	
+005c0298	FUN_005c0298	1	12	
+006333cc	FUN_006333cc	1	4045	
+006297e4	FUN_006297e4	1	86	
+0062bae8	FUN_0062bae8	1	26	
+0062bb70	FUN_0062bb70	1	12	
+00629738	FUN_00629738	1	24	
+0064f970	FUN_0064f970	1	2132	
+0062970c	FUN_0062970c	1	42	
+006501c8	FUN_006501c8	1	412	
+00629750	FUN_00629750	1	140	
+0062964c	FUN_0062964c	1	189	
+0062bb64	FUN_0062bb64	1	12	
+0064e5bc	FUN_0064e5bc	1	2545	
+0062b798	FUN_0062b798	1	653	
+019f0d58	FUN_019f0d58	1	140	
+019e94c0	FUN_019e94c0	1	20	
+00627410	FUN_00627410	1	243	
+006273b4	FUN_006273b4	1	90	
+0052f7a4	FUN_0052f7a4	2	57	
+0052f9b0	FUN_0052f9b0	2	179	
+0055928c	FUN_0055928c	2	531	
+0055ac28	FUN_0055ac28	2	164	
+0055ad10	FUN_0055ad10	2	654	
+0040d474	FUN_0040d474	2	72	
+00410944	FUN_00410944	2	81	
+019896c0	FUN_019896c0	2	84	
+005264cc	FUN_005264cc	2	624	
+005261e0	FUN_005261e0	2	742	
+0052614c	FUN_0052614c	2	146	
+00502624	FUN_00502624	2	164	
+004f3bc8	FUN_004f3bc8	2	764	
+004f607c	FUN_004f607c	2	22	
+004e00c8	FUN_004e00c8	2	269	
+004f5e78	FUN_004f5e78	2	203	
+004e01e0	FUN_004e01e0	2	84	
+004dffec	FUN_004dffec	2	216	
+004e029c	FUN_004e029c	2	1294	
+004f5bb0	FUN_004f5bb0	2	55	
+00506568	FUN_00506568	2	244	
+004f5f4c	FUN_004f5f4c	2	301	
+004e0958	FUN_004e0958	2	2133	
+004e11b0	FUN_004e11b0	2	657	
+005020d8	FUN_005020d8	2	380	
+00502268	FUN_00502268	2	927	
+004e07c0	FUN_004e07c0	2	401	
+00502fa8	FUN_00502fa8	2	246	
+004f11e8	FUN_004f11e8	2	3333	
+00545868	FUN_00545868	2	271	
+00545688	FUN_00545688	2	394	
+0052e934	FUN_0052e934	2	588	
+0198b0a0	FUN_0198b0a0	2	132	
+0054be44	FUN_0054be44	2	1479	
+00553a18	FUN_00553a18	2	1565	
+004d81d0	FUN_004d81d0	2	611	
+006b4ab0	FUN_006b4ab0	2	90	
+006bd580	FUN_006bd580	2	1431	
+0053c240	FUN_0053c240	2	232	
+00545f7c	FUN_00545f7c	2	87	
+00548e84	FUN_00548e84	2	116	
+00545a40	FUN_00545a40	2	128	
+00545a10	FUN_00545a10	2	46	
+004db824	FUN_004db824	2	94	
+004dc2e4	FUN_004dc2e4	2	163	
+004dc43c	FUN_004dc43c	2	70	
+0041236c	FUN_0041236c	2	564	
+0050bc30	FUN_0050bc30	2	455	
+005490d8	FUN_005490d8	2	270	
+00554268	FUN_00554268	2	1558	
+0054be10	FUN_0054be10	2	51	
+0055a750	FUN_0055a750	2	1172	
+005a345c	FUN_005a345c	2	5	
+0053d828	FUN_0053d828	2	78	
+005741b0	FUN_005741b0	2	194	
+00534894	FUN_00534894	2	311	
+00515e40	FUN_00515e40	2	58	
+004db6ac	FUN_004db6ac	2	80	
+004db6fc	FUN_004db6fc	2	291	
+0053428c	FUN_0053428c	2	515	
+00534498	FUN_00534498	2	1002	
+00553630	FUN_00553630	2	469	
+00556558	FUN_00556558	2	213	
+004da578	FUN_004da578	2	223	
+00549270	FUN_00549270	2	43	
+0054929c	FUN_0054929c	2	2130	
+00549af8	FUN_00549af8	2	106	
+0040eb44	FUN_0040eb44	2	5785	
+00549b68	FUN_00549b68	2	2813	
+0053f9a4	FUN_0053f9a4	2	204	
+00553814	FUN_00553814	2	247	
+0052df54	FUN_0052df54	2	710	
+0055a114	FUN_0055a114	2	299	
+0052f478	FUN_0052f478	2	79	
+00548efc	FUN_00548efc	2	361	
+0052f4c8	FUN_0052f4c8	2	120	
+00545d58	FUN_00545d58	2	230	
+0052f540	FUN_0052f540	2	124	
+005742ec	FUN_005742ec	2	24	
+00574274	FUN_00574274	2	51	
+005744e0	FUN_005744e0	2	52	
+004733e4	FUN_004733e4	2	232	
+004da02c	FUN_004da02c	2	1148	
+00551128	FUN_00551128	2	3706	
+00546088	FUN_00546088	2	369	
+00545408	FUN_00545408	2	636	
+00512e50	FUN_00512e50	2	179	
+0198b750	FUN_0198b750	2	281	
+0198b6f0	FUN_0198b6f0	2	93	
+0054d42c	FUN_0054d42c	2	285	
+0198b920	FUN_0198b920	2	477	
+005594b0	FUN_005594b0	2	112	
+0055b30c	FUN_0055b30c	2	48	
+0096cc08	FUN_0096cc08	2	53	
+012fe524	FUN_012fe524	2	39	
+00582dfc	FUN_00582dfc	2	132	
+00582d78	FUN_00582d78	2	132	
+00582e80	FUN_00582e80	2	339	
+00582c5c	FUN_00582c5c	2	98	
+00582d1c	FUN_00582d1c	2	90	
+00582cc0	FUN_00582cc0	2	89	
+00582c3c	FUN_00582c3c	2	30	
+00962710	FUN_00962710	2	183	
+013026d4	FUN_013026d4	2	96	
+012fcd14	FUN_012fcd14	2	44	
+00968390	FUN_00968390	2	46	
+01a1690c	FUN_01a1690c	2	211	
+00983ab8	FUN_00983ab8	2	126	
+0130a7f0	FUN_0130a7f0	2	134	
+0098c788	FUN_0098c788	2	50	
+009683c4	FUN_009683c4	2	46	
+01300924	FUN_01300924	2	44	
+0096ba18	FUN_0096ba18	2	1111	
+00969b9c	FUN_00969b9c	2	102	
+00967644	FUN_00967644	2	116	
+012fe54c	FUN_012fe54c	2	102	
+0130a96c	FUN_0130a96c	2	234	
+00967200	FUN_00967200	2	733	
+013020c4	FUN_013020c4	2	359	
+009844e4	FUN_009844e4	2	51	
+01300864	FUN_01300864	2	186	
+009675d0	FUN_009675d0	2	116	
+009683f8	FUN_009683f8	2	137	
+01309d10	FUN_01309d10	2	775	
+01313fb8	FUN_01313fb8	2	160	
+012fc574	FUN_012fc574	2	183	
+0098c694	FUN_0098c694	2	238	
+0130cb9c	FUN_0130cb9c	2	216	
+009626b4	FUN_009626b4	2	89	
+01313b64	FUN_01313b64	2	596	
+0130222c	FUN_0130222c	2	151	
+012fa340	FUN_012fa340	2	23	
+01300d30	FUN_01300d30	2	91	
+0164ab74	FUN_0164ab74	2	43	
+01300954	FUN_01300954	2	121	
+0164e438	FUN_0164e438	2	294	
+012fa528	FUN_012fa528	2	38	
+012fa5c8	FUN_012fa5c8	2	26	
+01647608	FUN_01647608	2	68	
+013022c8	FUN_013022c8	2	77	
+01a73270	FUN_01a73270	2	5928	
+01a749e0	FUN_01a749e0	2	790	
+0164764c	FUN_0164764c	2	427	
+0164bd44	FUN_0164bd44	2	1268	
+01305a40	FUN_01305a40	2	541	
+013069f8	FUN_013069f8	2	490	
+01306dc8	FUN_01306dc8	2	347	
+0198a7ac	FUN_0198a7ac	2	36	
+0054cdd8	FUN_0054cdd8	2	209	
+0198b130	FUN_0198b130	2	220	
+00582fd4	FUN_00582fd4	2	69	
+005ade8c	FUN_005ade8c	2	104	
+005ade48	FUN_005ade48	2	66	
+005ad5d0	FUN_005ad5d0	2	129	
+005ade0c	FUN_005ade0c	2	59	
+005ad3a4	FUN_005ad3a4	2	23	
+005036f4	FUN_005036f4	2	366	
+004fe6d4	FUN_004fe6d4	2	3742	
+00463e8c	FUN_00463e8c	2	726	
+00544484	FUN_00544484	2	1139	
+004d9968	FUN_004d9968	2	192	
+0054a6b0	FUN_0054a6b0	2	72	
+004e19d0	FUN_004e19d0	2	201	
+004f57d4	FUN_004f57d4	2	10	
+0130da30	FUN_0130da30	2	462	
+00535cc0	FUN_00535cc0	2	486	
+005b127c	FUN_005b127c	2	64	
+004e1924	FUN_004e1924	2	161	
+004db888	FUN_004db888	2	97	
+0053586c	FUN_0053586c	2	84	
+0041e0e8	FUN_0041e0e8	2	61	
+0055abec	FUN_0055abec	2	58	
+004f5e60	FUN_004f5e60	2	23	
+0040b0ac	FUN_0040b0ac	2	205	
+004e1aa4	FUN_004e1aa4	2	927	
+005b12bc	FUN_005b12bc	2	97	
+004257fc	FUN_004257fc	2	1959	
+004db5c8	FUN_004db5c8	2	33	
+004fd6a0	FUN_004fd6a0	2	10	
+005c9e48	FUN_005c9e48	2	5	
+0054438c	FUN_0054438c	2	141	
+0040b074	FUN_0040b074	2	54	
+005605ec	FUN_005605ec	2	623	
+005608a4	FUN_005608a4	2	65	
+00561568	FUN_00561568	2	2105	
+005604cc	FUN_005604cc	2	40	
+00560ea8	FUN_00560ea8	2	21	
+00562150	FUN_00562150	2	620	
+00560e44	FUN_00560e44	2	97	
+005605c4	FUN_005605c4	2	40	
+00561344	FUN_00561344	2	63	
+00561da8	FUN_00561da8	2	929	
+00560ec0	FUN_00560ec0	2	63	
+005605ac	FUN_005605ac	2	24	
+00560cec	FUN_00560cec	2	81	
+00561090	FUN_00561090	2	485	
+00560d40	FUN_00560d40	2	255	
+00561044	FUN_00561044	2	74	
+0056132c	FUN_0056132c	2	21	
+0048a1a8	FUN_0048a1a8	2	23334	
+019898b4	FUN_019898b4	2	279	
+00573cc4	FUN_00573cc4	2	141	
+00559528	FUN_00559528	2	89	
+005026cc	FUN_005026cc	2	300	
+00423158	FUN_00423158	2	145	
+005032dc	FUN_005032dc	2	263	
+00502808	FUN_00502808	2	49	
+00536918	FUN_00536918	2	84	
+0050283c	FUN_0050283c	2	352	
+004f42a4	FUN_004f42a4	2	1347	
+0054c874	FUN_0054c874	2	1368	
+004d2110	FUN_004d2110	2	4806	
+004f49bc	FUN_004f49bc	2	811	
+0051c0b4	FUN_0051c0b4	2	20	
+00517cd8	FUN_00517cd8	2	693	
+004101ec	FUN_004101ec	2	849	
+00527c18	FUN_00527c18	2	65	
+00527c5c	FUN_00527c5c	2	125	
+00527bf4	FUN_00527bf4	2	33	
+00535360	FUN_00535360	2	379	
+005354e0	FUN_005354e0	2	246	
+0044e228	FUN_0044e228	2	137	
+0041054c	FUN_0041054c	2	445	
+00410e60	FUN_00410e60	2	83	
+00501918	FUN_00501918	2	1945	
+004f583c	FUN_004f583c	2	877	
+00427090	FUN_00427090	2	79	
+00426894	FUN_00426894	2	79	
+00410800	FUN_00410800	2	59	
+00412638	FUN_00412638	2	2200	
+00426b74	FUN_00426b74	2	192	
+0041329c	FUN_0041329c	2	425	
+004136d0	FUN_004136d0	2	1136	
+012fe518	FUN_012fe518	2	11	
+00716e00	FUN_00716e00	2	305	
+006572ac	FUN_006572ac	2	5109	
+0065a63c	FUN_0065a63c	2	6456	
+0040839c	FUN_0040839c	2	88	
+006586b0	FUN_006586b0	2	3528	
+0062cca4	FUN_0062cca4	2	207	
+00401c6c	FUN_00401c6c	2	283	
+004029ac	FUN_004029ac	2	161	
+0062c8f0	FUN_0062c8f0	2	937	
+0062c610	FUN_0062c610	2	204	
+0062c6f4	FUN_0062c6f4	2	103	
+0062c760	FUN_0062c760	2	55	
+0062c6dc	FUN_0062c6dc	2	21	
+004a1918	FUN_004a1918	2	3744	
+004be43c	FUN_004be43c	2	209	
+007a00a0	FUN_007a00a0	2	59	
+004a0908	FUN_004a0908	2	3879	
+0049f9d0	FUN_0049f9d0	2	3712	
+004e4634	FUN_004e4634	2	106	
+004f5d14	FUN_004f5d14	2	223	
+004f5be8	FUN_004f5be8	2	298	
+004f5df4	FUN_004f5df4	2	108	
+00553914	FUN_00553914	2	255	
+007929f8	FUN_007929f8	2	4372	
+0040c5c8	FUN_0040c5c8	2	1505	
+00573d58	FUN_00573d58	2	1097	
+004bf214	FUN_004bf214	2	611	
+0047d76c	FUN_0047d76c	2	611	
+00465fb4	FUN_00465fb4	2	611	
+00486238	FUN_00486238	2	1053	
+012fb6a0	FUN_012fb6a0	2	766	
+004f66c8	FUN_004f66c8	2	125	
+01311560	FUN_01311560	2	21	
+004f630c	FUN_004f630c	2	167	
+004f8d20	FUN_004f8d20	2	8052	
+004fbc50	FUN_004fbc50	2	3035	
+01989b34	FUN_01989b34	2	36	
+01989aec	FUN_01989aec	2	36	
+01989b10	FUN_01989b10	2	36	
+01989bf0	FUN_01989bf0	2	158	
+01997ff8	FUN_01997ff8	2	184	
+0199af9c	FUN_0199af9c	2	43	
+019b5f70	FUN_019b5f70	2	109	
+019d034c	FUN_019d034c	2	681	
+01980528	FUN_01980528	2	350	
+01981df4	FUN_01981df4	2	95	
+01981eac	FUN_01981eac	2	1517	
+0198a3b4	FUN_0198a3b4	2	249	
+019fc4a4	FUN_019fc4a4	2	126	
+019b52dc	FUN_019b52dc	2	206	
+019b2e14	FUN_019b2e14	2	100	
+019aadf8	FUN_019aadf8	2	1918	
+019ee018	FUN_019ee018	2	173	
+01a03198	FUN_01a03198	2	53	
+019fc524	FUN_019fc524	2	773	
+01a0326c	FUN_01a0326c	2	93	
+01a0469c	FUN_01a0469c	2	34	
+01a069e4	FUN_01a069e4	2	513	
+005bf760	FUN_005bf760	2	12	
+005da52c	FUN_005da52c	2	546	
+00536164	FUN_00536164	2	293	
+00536548	FUN_00536548	2	85	
+005eabb8	FUN_005eabb8	2	279	
+005bf76c	FUN_005bf76c	2	12	
+005c8340	FUN_005c8340	2	1749	
+019b53b0	FUN_019b53b0	2	376	
+019af0b0	FUN_019af0b0	2	424	
+019c6ad4	FUN_019c6ad4	2	240	
+019ee3c4	FUN_019ee3c4	2	10	
+005eaaac	FUN_005eaaac	2	56	
+005365a0	FUN_005365a0	2	56	
+019f58c4	FUN_019f58c4	2	471	
+019f5aac	FUN_019f5aac	2	225	
+0199d964	FUN_0199d964	2	1303	
+019f7b18	FUN_019f7b18	2	218	
+01998ce0	FUN_01998ce0	2	262	
+01a037f4	FUN_01a037f4	2	29	
+019b91c4	FUN_019b91c4	2	1096	
+019f0bcc	FUN_019f0bcc	2	245	
+019f0de8	FUN_019f0de8	2	35	
+019f13bc	FUN_019f13bc	2	128	
+005eb0f4	FUN_005eb0f4	2	25	
+005eb110	FUN_005eb110	2	20	
+005f0b10	FUN_005f0b10	2	45	
+01a0195c	FUN_01a0195c	2	76	
+019fe7ac	FUN_019fe7ac	2	203	
+019cd5b0	FUN_019cd5b0	2	2667	
+019cd0b8	FUN_019cd0b8	2	1086	
+01a06d8c	FUN_01a06d8c	2	272	
+019cc60c	FUN_019cc60c	2	227	
+019cc830	FUN_019cc830	2	1246	
+019fcae0	FUN_019fcae0	2	195	
+019b5cd0	FUN_019b5cd0	2	285	
+01a05aac	FUN_01a05aac	2	1159	
+005fa2a0	FUN_005fa2a0	2	42	
+019bc614	FUN_019bc614	2	807	
+005fa53c	FUN_005fa53c	2	243	
+005fbf04	FUN_005fbf04	2	477	
+019b9bc4	FUN_019b9bc4	2	101	
+019b6ff0	FUN_019b6ff0	2	7244	
+00699180	FUN_00699180	2	43	
+00698120	FUN_00698120	2	102	
+006976f0	FUN_006976f0	2	65	
+00699130	FUN_00699130	2	73	
+00697120	FUN_00697120	2	105	
+0069b090	FUN_0069b090	2	246	
+00699690	FUN_00699690	2	331	
+00697b00	FUN_00697b00	2	132	
+00697f80	FUN_00697f80	2	164	
+00696770	FUN_00696770	2	628	
+0069a180	FUN_0069a180	2	85	
+00695220	FUN_00695220	2	147	
+0068a630	FUN_0068a630	2	118	
+00687750	FUN_00687750	2	766	
+0068a6b0	FUN_0068a6b0	2	41	
+0067def0	FUN_0067def0	2	1398	
+00686ff0	FUN_00686ff0	2	521	
+0068a5c0	FUN_0068a5c0	2	56	
+0067d890	FUN_0067d890	2	832	
+00692760	FUN_00692760	2	332	
+0068ff90	FUN_0068ff90	2	156	
+0067dc60	FUN_0067dc60	2	107	
+0068fef0	FUN_0068fef0	2	153	
+00692a70	FUN_00692a70	2	225	
+00692d80	FUN_00692d80	2	775	
+00690180	FUN_00690180	2	301	
+0068fe40	FUN_0068fe40	2	168	
+00693090	FUN_00693090	2	697	
+00689ec0	FUN_00689ec0	2	158	
+00692260	FUN_00692260	2	337	
+00692b60	FUN_00692b60	2	533	
+006902c0	FUN_006902c0	2	333	
+00690030	FUN_00690030	2	163	
+006928b0	FUN_006928b0	2	448	
+006900e0	FUN_006900e0	2	156	
+00687c90	FUN_00687c90	2	619	
+00690a20	FUN_00690a20	2	52	
+00685ff0	FUN_00685ff0	2	37	
+00687400	FUN_00687400	2	645	
+0074367c	FUN_0074367c	2	515	
+013160a8	FUN_013160a8	2	317	
+01a0be94	FUN_01a0be94	2	632	
+007251cc	FUN_007251cc	2	10176	
+01a019ac	FUN_01a019ac	2	67	
+019c787c	FUN_019c787c	2	116	
+019c78f4	FUN_019c78f4	2	67	
+019f1000	FUN_019f1000	2	312	
+01a01ac8	FUN_01a01ac8	2	2480	
+005ccda4	FUN_005ccda4	2	215	
+005deb30	FUN_005deb30	2	130	
+0199afc8	FUN_0199afc8	2	225	
+0060850c	FUN_0060850c	2	400	
+0199eb4c	FUN_0199eb4c	2	42	
+0061a0ec	FUN_0061a0ec	2	109	
+019f6130	FUN_019f6130	2	67	
+01a046ec	FUN_01a046ec	2	43	
+019d320c	FUN_019d320c	2	13	
+019b4d28	FUN_019b4d28	2	302	
+00662b34	FUN_00662b34	2	53	
+01a05f4c	FUN_01a05f4c	2	143	
+00662e64	FUN_00662e64	2	109	
+019d2304	FUN_019d2304	2	2468	
+0060c88c	FUN_0060c88c	2	39	
+01a06c54	FUN_01a06c54	2	77	
+00661958	FUN_00661958	2	24	
+019cf4e4	FUN_019cf4e4	2	53	
+019a9610	FUN_019a9610	2	214	
+019ce4f4	FUN_019ce4f4	2	131	
+019ed1d4	FUN_019ed1d4	2	494	
+019d0610	FUN_019d0610	2	10	
+019bb970	FUN_019bb970	2	118	
+006731ac	FUN_006731ac	2	373	
+00673324	FUN_00673324	2	24	
+019fc3ac	FUN_019fc3ac	2	178	
+019b6468	FUN_019b6468	2	38	
+019b6348	FUN_019b6348	2	38	
+019b6270	FUN_019b6270	2	17	
+019b6454	FUN_019b6454	2	17	
+019cf734	FUN_019cf734	2	15	
+019fbd44	FUN_019fbd44	2	87	
+019c5484	FUN_019c5484	2	946	
+006159e8	FUN_006159e8	2	98	
+006168b8	FUN_006168b8	2	660	
+00619e60	FUN_00619e60	2	413	
+019963e4	FUN_019963e4	2	104	
+01996380	FUN_01996380	2	98	
+01996a5c	FUN_01996a5c	2	241	
+019969a8	FUN_019969a8	2	77	
+019976b8	FUN_019976b8	2	69	
+0199644c	FUN_0199644c	2	70	
+0199b794	FUN_0199b794	2	103	
+0199b9a8	FUN_0199b9a8	2	299	
+0199683c	FUN_0199683c	2	212	
+0199b730	FUN_0199b730	2	98	
+019a46e0	FUN_019a46e0	2	284	
+0061b54c	FUN_0061b54c	2	3407	
+019a2a24	FUN_019a2a24	2	828	
+006180c8	FUN_006180c8	2	30	
+00616de0	FUN_00616de0	2	165	
+00615fc4	FUN_00615fc4	2	140	
+00616ce8	FUN_00616ce8	2	236	
+00616b5c	FUN_00616b5c	2	193	
+00615930	FUN_00615930	2	94	
+00616780	FUN_00616780	2	304	
+0061d3a8	FUN_0061d3a8	2	359	
+0061b0dc	FUN_0061b0dc	2	279	
+006171bc	FUN_006171bc	2	186	
+019d47b0	FUN_019d47b0	2	187	
+019fcc90	FUN_019fcc90	2	184	
+0064b864	FUN_0064b864	2	3000	
+00649898	FUN_00649898	2	4247	
+0064d960	FUN_0064d960	2	488	
+0064a98c	FUN_0064a98c	2	3755	
+0064e154	FUN_0064e154	2	209	

@@ -1,0 +1,298 @@
+/* FUN_005e8148 @ 005e8148  depth=0 */
+/*   str: Video Setting */
+/*   str: Bps(kb): */
+/*   str: vAspect: */
+/*   str: Fps(vs): */
+/*   str: 29.97(ntsc) */
+/*   str: 25(pal) */
+/*   str: 24(film) */
+/*   str: 15(anim) */
+/*   str: 10(3gp) */
+/*   str: 23.97(ext) */
+/*   str: 59.94(ext) */
+/*   str: 30(ext) */
+/*   str: 50(ext) */
+/*   str: 60(ext) */
+/*   str: -1 x -1 means keep original size */
+/*   str: Width */
+/*   str: Height */
+
+int FUN_005e8148(void)
+
+{
+  undefined1 uVar1;
+  undefined1 *local_9c;
+  char *local_98;
+  undefined4 local_94;
+  undefined4 local_90;
+  undefined4 local_8c;
+  char *local_88;
+  undefined1 *local_6c;
+  undefined1 *local_68;
+  undefined1 *local_64;
+  undefined1 *local_60;
+  undefined1 *local_5c;
+  undefined1 *local_58;
+  undefined1 *local_54;
+  undefined1 *local_50;
+  undefined1 *local_4c;
+  undefined1 *local_48;
+  undefined1 *local_44;
+  undefined1 local_40 [4];
+  undefined4 local_3c;
+  code *local_28;
+  undefined *local_24;
+  undefined1 *local_20;
+  undefined1 *local_1c;
+  undefined1 *local_18;
+  undefined1 local_c [8];
+  
+  local_18 = (undefined1 *)&local_9c;
+  local_28 = FUN_0197ff40;
+  local_24 = &DAT_01a756ee;
+  local_20 = local_c;
+  local_1c = &LAB_005e87ec;
+  local_9c = local_40;
+  FUN_01989f0c();
+  local_44 = DAT_021bb000;
+  if (DAT_021bb000 == (undefined1 *)0x0) {
+    local_9c = (undefined1 *)0xa8;
+    local_3c = 0xffffffff;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Video Setting";
+    local_8c = 0xf0;
+    local_90 = 0xd2;
+    local_94 = 200;
+    local_98 = (char *)0x64;
+    local_3c = 1;
+    local_44 = local_9c;
+    FUN_019c5fb0();
+    DAT_021bb000 = local_44;
+    local_44[0x4e] = 0xb;
+    local_9c = (undefined1 *)0x98;
+    local_3c = 0xffffffff;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Bps(kb):";
+    local_8c = 0x19;
+    local_90 = 0x82;
+    local_94 = 10;
+    local_98 = (char *)0x46;
+    local_3c = 2;
+    local_64 = local_9c;
+    FUN_019b8cac();
+    DAT_021bb00c = local_64;
+    local_3c = 0xffffffff;
+    FUN_0199b5f0();
+    local_9c = DAT_021bb00c;
+    DAT_021bb00c[0x4e] = 3;
+    local_98 = "6000";
+    FUN_019f607c();
+    *(code **)(DAT_021bb00c + 8) = FUN_005e51ac;
+    local_9c = (undefined1 *)0x6c;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "vAspect:";
+    local_8c = 0x19;
+    local_90 = 0x82;
+    local_94 = 0x32;
+    local_98 = (char *)0x46;
+    local_3c = 3;
+    local_68 = local_9c;
+    FUN_019f45e4();
+    DAT_021bb004 = local_68;
+    local_3c = 0xffffffff;
+    uVar1 = FUN_0199b5f0();
+    DAT_021bb004[0x4e] = uVar1;
+    uVar1 = FUN_0199b5f0();
+    local_9c = DAT_021bb004;
+    DAT_021bb004[0x5d] = uVar1;
+    local_98 = "1:1";
+    FUN_019f0858();
+    local_98 = "4:3";
+    local_9c = DAT_021bb004;
+    FUN_019f0858();
+    local_98 = "16:9";
+    local_9c = DAT_021bb004;
+    FUN_019f0858();
+    local_98 = (char *)0x0;
+    local_9c = DAT_021bb004;
+    FUN_019f4374();
+    *(undefined1 **)(DAT_021bb004 + 8) = &LAB_005e4b74;
+    local_9c = (undefined1 *)0x6c;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Fps(vs):";
+    local_8c = 0x19;
+    local_90 = 0x82;
+    local_94 = 0x5a;
+    local_98 = (char *)0x46;
+    local_3c = 4;
+    local_6c = local_9c;
+    FUN_019f45e4();
+    DAT_021bb008 = local_6c;
+    local_3c = 0xffffffff;
+    uVar1 = FUN_0199b5f0();
+    DAT_021bb008[0x4e] = uVar1;
+    uVar1 = FUN_0199b5f0();
+    local_9c = DAT_021bb008;
+    DAT_021bb008[0x5d] = uVar1;
+    local_98 = "29.97(ntsc)";
+    FUN_019f0858();
+    local_98 = "25(pal)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "24(film)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "15(anim)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "10(3gp)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "23.97(ext)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "59.94(ext)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "30(ext)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "50(ext)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = "60(ext)";
+    local_9c = DAT_021bb008;
+    FUN_019f0858();
+    local_98 = (char *)0x1;
+    local_9c = DAT_021bb008;
+    FUN_019f4374();
+    *(code **)(DAT_021bb008 + 8) = FUN_005e4bb8;
+    local_9c = (undefined1 *)0x54;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "-1 x -1 means keep original size";
+    local_8c = 10;
+    local_90 = 200;
+    local_94 = 0x7d;
+    local_98 = (char *)0xa;
+    local_3c = 5;
+    local_50 = local_9c;
+    FUN_019e951c();
+    *(undefined4 *)(local_50 + 0x38) = 0x14;
+    *(undefined4 *)(local_50 + 0x30) = 0xc;
+    *(undefined4 *)(local_50 + 0x34) = 0xd8;
+    local_9c = (undefined1 *)0x98;
+    local_3c = 0xffffffff;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Width";
+    local_8c = 0x19;
+    local_90 = 0x32;
+    local_94 = 0x8c;
+    local_98 = (char *)0x32;
+    local_3c = 6;
+    local_54 = local_9c;
+    FUN_019b8cac();
+    DAT_021bb010 = local_54;
+    *(undefined4 *)(local_54 + 0x38) = 4;
+    local_98 = "720";
+    local_9c = local_54;
+    local_3c = 0xffffffff;
+    FUN_019f607c();
+    *(undefined1 **)(DAT_021bb010 + 8) = &LAB_005e51f4;
+    local_9c = (undefined1 *)0x98;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Height";
+    local_8c = 0x19;
+    local_90 = 0x32;
+    local_94 = 0x8c;
+    local_98 = (char *)0x96;
+    local_3c = 7;
+    local_58 = local_9c;
+    FUN_019b8cac();
+    DAT_021bb014 = local_58;
+    *(undefined4 *)(local_58 + 0x38) = 4;
+    local_98 = "576";
+    local_9c = local_58;
+    local_3c = 0xffffffff;
+    FUN_019f607c();
+    *(code **)(DAT_021bb014 + 8) = FUN_005e51c8;
+    local_9c = (undefined1 *)0x98;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = (char *)0x0;
+    local_8c = 0x19;
+    local_90 = 0xbe;
+    local_94 = 0xaa;
+    local_98 = (char *)0xa;
+    local_3c = 8;
+    local_5c = local_9c;
+    FUN_019f7c94();
+    DAT_021bb0d0 = local_5c;
+    local_98 = "";
+    local_9c = local_5c;
+    local_3c = 0xffffffff;
+    FUN_019f607c();
+    local_9c = DAT_021bb0d0;
+    FUN_019fbc70();
+    local_9c = (undefined1 *)0x5c;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Logo";
+    local_8c = 0x1e;
+    local_90 = 0x41;
+    local_94 = 200;
+    local_98 = (char *)0xa;
+    local_3c = 9;
+    local_4c = local_9c;
+    FUN_019c1c54();
+    *(undefined4 *)(local_4c + 0x38) = 0x14;
+    local_3c = 0xffffffff;
+    uVar1 = FUN_0199b5f0();
+    local_4c[0x4e] = uVar1;
+    *(undefined1 **)(local_4c + 8) = &LAB_005e8f68;
+    local_98 = (char *)0x0;
+    local_9c = local_4c;
+    FUN_019f35a4();
+    local_9c = (undefined1 *)0x5c;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Crop";
+    local_8c = 0x1e;
+    local_90 = 0x2d;
+    local_94 = 200;
+    local_98 = (char *)0x50;
+    local_3c = 10;
+    local_60 = local_9c;
+    FUN_019f3bcc();
+    local_3c = 0xffffffff;
+    uVar1 = FUN_0199b5f0();
+    local_60[0x4e] = uVar1;
+    *(undefined1 **)(local_60 + 8) = &LAB_005e5220;
+    local_9c = (undefined1 *)0x5c;
+    local_9c = (undefined1 *)FUN_01980688();
+    local_88 = "Okay";
+    local_8c = 0x1e;
+    local_90 = 0x46;
+    local_94 = 200;
+    local_98 = (char *)0x82;
+    local_3c = 0xb;
+    local_48 = local_9c;
+    FUN_019f3bcc();
+    local_3c = 0xffffffff;
+    uVar1 = FUN_0199b5f0();
+    local_48[0x4e] = uVar1;
+    *(undefined4 *)(local_48 + 0x2c) = 1;
+    *(undefined4 *)(local_48 + 0x34) = 0xd;
+    *(undefined **)(local_48 + 0x24) = &DAT_021bea20;
+    *(code **)(local_48 + 8) = FUN_005e4bfc;
+    *(undefined4 *)(local_48 + 0x38) = 0x100;
+    local_9c = DAT_021bb000;
+    *(uint *)(DAT_021bb000 + 0x40) = *(uint *)(DAT_021bb000 + 0x40) | 0x4000;
+    FUN_019ed5d4();
+    local_44 = DAT_021bb000;
+    local_9c = local_40;
+    FUN_0198a028();
+    return (int)local_44;
+  }
+  local_9c = local_40;
+  FUN_0198a028();
+  return (int)local_44;
+}
+
+

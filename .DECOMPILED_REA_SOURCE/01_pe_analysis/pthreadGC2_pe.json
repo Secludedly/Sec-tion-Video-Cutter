@@ -1,0 +1,750 @@
+{
+ "file": "pthreadGC2.dll",
+ "size": 39424,
+ "sha256": "83c444d4979c97e4361766093b5ab1b5918adbda3e23ea6a9bac6fa49db31879",
+ "machine": "0x14c",
+ "timestamp": 1284349726,
+ "image_base": "0x62480000",
+ "entry_point_rva": "0x10c0",
+ "subsystem": 3,
+ "linker": "2.20",
+ "sections": [
+  {
+   "name": ".text",
+   "rva": "0x1000",
+   "vsize": 26696,
+   "rawsize": 27136,
+   "entropy": 6.132
+  },
+  {
+   "name": ".data",
+   "rva": "0x8000",
+   "vsize": 44,
+   "rawsize": 512,
+   "entropy": 0.308
+  },
+  {
+   "name": ".rdata",
+   "rva": "0x9000",
+   "vsize": 444,
+   "rawsize": 512,
+   "entropy": 4.828
+  },
+  {
+   "name": ".eh_fram",
+   "rva": "0xa000",
+   "vsize": 72,
+   "rawsize": 512,
+   "entropy": 0.899
+  },
+  {
+   "name": ".bss",
+   "rva": "0xb000",
+   "vsize": 452,
+   "rawsize": 0,
+   "entropy": 0.0
+  },
+  {
+   "name": ".edata",
+   "rva": "0xc000",
+   "vsize": 3783,
+   "rawsize": 4096,
+   "entropy": 4.757
+  },
+  {
+   "name": ".idata",
+   "rva": "0xd000",
+   "vsize": 1868,
+   "rawsize": 2048,
+   "entropy": 4.526
+  },
+  {
+   "name": ".CRT",
+   "rva": "0xe000",
+   "vsize": 24,
+   "rawsize": 512,
+   "entropy": 0.151
+  },
+  {
+   "name": ".tls",
+   "rva": "0xf000",
+   "vsize": 32,
+   "rawsize": 512,
+   "entropy": 0.29
+  },
+  {
+   "name": ".rsrc",
+   "rva": "0x10000",
+   "vsize": 1124,
+   "rawsize": 1536,
+   "entropy": 2.709
+  },
+  {
+   "name": ".reloc",
+   "rva": "0x11000",
+   "vsize": 960,
+   "rawsize": 1024,
+   "entropy": 6.176
+  }
+ ],
+ "imports": {
+  "KERNEL32.dll": [
+   "CloseHandle",
+   "CreateEventA",
+   "CreateSemaphoreA",
+   "DeleteCriticalSection",
+   "DuplicateHandle",
+   "EnterCriticalSection",
+   "FreeLibrary",
+   "GetCurrentProcess",
+   "GetCurrentProcessId",
+   "GetCurrentThread",
+   "GetCurrentThreadId",
+   "GetLastError",
+   "GetModuleHandleA",
+   "GetProcAddress",
+   "GetProcessAffinityMask",
+   "GetThreadContext",
+   "GetThreadPriority",
+   "InitializeCriticalSection",
+   "InterlockedDecrement",
+   "InterlockedExchange",
+   "InterlockedExchangeAdd",
+   "LeaveCriticalSection",
+   "LoadLibraryA",
+   "OpenProcess",
+   "ReleaseSemaphore",
+   "ResetEvent",
+   "ResumeThread",
+   "SetEvent",
+   "SetLastError",
+   "SetThreadContext",
+   "SetThreadPriority",
+   "Sleep",
+   "SuspendThread",
+   "TlsAlloc",
+   "TlsFree",
+   "TlsGetValue",
+   "TlsSetValue",
+   "VirtualProtect",
+   "VirtualQuery",
+   "WaitForMultipleObjects",
+   "WaitForSingleObject"
+  ],
+  "msvcrt.dll": [
+   "__dllonexit",
+   "_beginthreadex",
+   "_endthreadex",
+   "_errno",
+   "_ftime",
+   "_iob",
+   "_setjmp",
+   "_winmajor",
+   "abort",
+   "calloc",
+   "exit",
+   "fflush",
+   "free",
+   "fwrite",
+   "longjmp",
+   "malloc",
+   "memcpy",
+   "vfprintf"
+  ],
+  "WSOCK32.DLL": [
+   "WSAGetLastError",
+   "WSASetLastError"
+  ]
+ },
+ "exports": [
+  {
+   "name": "pthreadCancelableTimedWait",
+   "ordinal": 1,
+   "rva": "0x2f8c"
+  },
+  {
+   "name": "pthreadCancelableWait",
+   "ordinal": 2,
+   "rva": "0x2e7c"
+  },
+  {
+   "name": "pthread_attr_destroy",
+   "ordinal": 3,
+   "rva": "0x12ec"
+  },
+  {
+   "name": "pthread_attr_getdetachstate",
+   "ordinal": 4,
+   "rva": "0x1330"
+  },
+  {
+   "name": "pthread_attr_getinheritsched",
+   "ordinal": 5,
+   "rva": "0x594c"
+  },
+  {
+   "name": "pthread_attr_getschedparam",
+   "ordinal": 6,
+   "rva": "0x58d4"
+  },
+  {
+   "name": "pthread_attr_getschedpolicy",
+   "ordinal": 7,
+   "rva": "0x5898"
+  },
+  {
+   "name": "pthread_attr_getscope",
+   "ordinal": 8,
+   "rva": "0x1478"
+  },
+  {
+   "name": "pthread_attr_getstackaddr",
+   "ordinal": 9,
+   "rva": "0x13a8"
+  },
+  {
+   "name": "pthread_attr_getstacksize",
+   "ordinal": 10,
+   "rva": "0x1410"
+  },
+  {
+   "name": "pthread_attr_init",
+   "ordinal": 11,
+   "rva": "0x1280"
+  },
+  {
+   "name": "pthread_attr_setdetachstate",
+   "ordinal": 12,
+   "rva": "0x136c"
+  },
+  {
+   "name": "pthread_attr_setinheritsched",
+   "ordinal": 13,
+   "rva": "0x5910"
+  },
+  {
+   "name": "pthread_attr_setschedparam",
+   "ordinal": 14,
+   "rva": "0x5ae0"
+  },
+  {
+   "name": "pthread_attr_setschedpolicy",
+   "ordinal": 15,
+   "rva": "0x586c"
+  },
+  {
+   "name": "pthread_attr_setscope",
+   "ordinal": 16,
+   "rva": "0x148c"
+  },
+  {
+   "name": "pthread_attr_setstackaddr",
+   "ordinal": 17,
+   "rva": "0x13dc"
+  },
+  {
+   "name": "pthread_attr_setstacksize",
+   "ordinal": 18,
+   "rva": "0x1444"
+  },
+  {
+   "name": "pthread_barrier_destroy",
+   "ordinal": 19,
+   "rva": "0x1594"
+  },
+  {
+   "name": "pthread_barrier_init",
+   "ordinal": 20,
+   "rva": "0x14bc"
+  },
+  {
+   "name": "pthread_barrier_wait",
+   "ordinal": 21,
+   "rva": "0x161c"
+  },
+  {
+   "name": "pthread_barrierattr_destroy",
+   "ordinal": 22,
+   "rva": "0x16f4"
+  },
+  {
+   "name": "pthread_barrierattr_getpshared",
+   "ordinal": 23,
+   "rva": "0x1724"
+  },
+  {
+   "name": "pthread_barrierattr_init",
+   "ordinal": 24,
+   "rva": "0x16b4"
+  },
+  {
+   "name": "pthread_barrierattr_setpshared",
+   "ordinal": 25,
+   "rva": "0x174c"
+  },
+  {
+   "name": "pthread_cancel",
+   "ordinal": 26,
+   "rva": "0x19e4"
+  },
+  {
+   "name": "pthread_cond_broadcast",
+   "ordinal": 27,
+   "rva": "0x2694"
+  },
+  {
+   "name": "pthread_cond_destroy",
+   "ordinal": 28,
+   "rva": "0x20a0"
+  },
+  {
+   "name": "pthread_cond_init",
+   "ordinal": 29,
+   "rva": "0x1f14"
+  },
+  {
+   "name": "pthread_cond_signal",
+   "ordinal": 30,
+   "rva": "0x2590"
+  },
+  {
+   "name": "pthread_cond_timedwait",
+   "ordinal": 31,
+   "rva": "0x2428"
+  },
+  {
+   "name": "pthread_cond_wait",
+   "ordinal": 32,
+   "rva": "0x22c8"
+  },
+  {
+   "name": "pthread_condattr_destroy",
+   "ordinal": 33,
+   "rva": "0x1e8c"
+  },
+  {
+   "name": "pthread_condattr_getpshared",
+   "ordinal": 34,
+   "rva": "0x1ec4"
+  },
+  {
+   "name": "pthread_condattr_init",
+   "ordinal": 35,
+   "rva": "0x1e60"
+  },
+  {
+   "name": "pthread_condattr_setpshared",
+   "ordinal": 36,
+   "rva": "0x1eec"
+  },
+  {
+   "name": "pthread_create",
+   "ordinal": 37,
+   "rva": "0x27a4"
+  },
+  {
+   "name": "pthread_delay_np",
+   "ordinal": 38,
+   "rva": "0x3af8"
+  },
+  {
+   "name": "pthread_detach",
+   "ordinal": 39,
+   "rva": "0x68f0"
+  },
+  {
+   "name": "pthread_equal",
+   "ordinal": 40,
+   "rva": "0x2ad0"
+  },
+  {
+   "name": "pthread_exit",
+   "ordinal": 41,
+   "rva": "0x2978"
+  },
+  {
+   "name": "pthread_getconcurrency",
+   "ordinal": 42,
+   "rva": "0x2b10"
+  },
+  {
+   "name": "pthread_getschedparam",
+   "ordinal": 43,
+   "rva": "0x5988"
+  },
+  {
+   "name": "pthread_getspecific",
+   "ordinal": 44,
+   "rva": "0x6be0"
+  },
+  {
+   "name": "pthread_getw32threadhandle_np",
+   "ordinal": 45,
+   "rva": "0x3ae0"
+  },
+  {
+   "name": "pthread_getw32threadid_np",
+   "ordinal": 46,
+   "rva": "0x3aec"
+  },
+  {
+   "name": "pthread_join",
+   "ordinal": 47,
+   "rva": "0x69c4"
+  },
+  {
+   "name": "pthread_key_create",
+   "ordinal": 48,
+   "rva": "0x6a9c"
+  },
+  {
+   "name": "pthread_key_delete",
+   "ordinal": 49,
+   "rva": "0x6b1c"
+  },
+  {
+   "name": "pthread_kill",
+   "ordinal": 50,
+   "rva": "0x29c4"
+  },
+  {
+   "name": "pthread_mutex_destroy",
+   "ordinal": 51,
+   "rva": "0x39e8"
+  },
+  {
+   "name": "pthread_mutex_init",
+   "ordinal": 52,
+   "rva": "0x309c"
+  },
+  {
+   "name": "pthread_mutex_lock",
+   "ordinal": 53,
+   "rva": "0x3320"
+  },
+  {
+   "name": "pthread_mutex_timedlock",
+   "ordinal": 54,
+   "rva": "0x351c"
+  },
+  {
+   "name": "pthread_mutex_trylock",
+   "ordinal": 55,
+   "rva": "0x3894"
+  },
+  {
+   "name": "pthread_mutex_unlock",
+   "ordinal": 56,
+   "rva": "0x37d4"
+  },
+  {
+   "name": "pthread_mutexattr_destroy",
+   "ordinal": 57,
+   "rva": "0x3250"
+  },
+  {
+   "name": "pthread_mutexattr_getkind_np",
+   "ordinal": 58,
+   "rva": "0x3ad4"
+  },
+  {
+   "name": "pthread_mutexattr_getpshared",
+   "ordinal": 59,
+   "rva": "0x3280"
+  },
+  {
+   "name": "pthread_mutexattr_gettype",
+   "ordinal": 60,
+   "rva": "0x32f8"
+  },
+  {
+   "name": "pthread_mutexattr_init",
+   "ordinal": 61,
+   "rva": "0x3208"
+  },
+  {
+   "name": "pthread_mutexattr_setkind_np",
+   "ordinal": 62,
+   "rva": "0x3ac8"
+  },
+  {
+   "name": "pthread_mutexattr_setpshared",
+   "ordinal": 63,
+   "rva": "0x32a8"
+  },
+  {
+   "name": "pthread_mutexattr_settype",
+   "ordinal": 64,
+   "rva": "0x32d0"
+  },
+  {
+   "name": "pthread_num_processors_np",
+   "ordinal": 65,
+   "rva": "0x3c14"
+  },
+  {
+   "name": "pthread_once",
+   "ordinal": 66,
+   "rva": "0x2a2c"
+  },
+  {
+   "name": "pthread_rwlock_destroy",
+   "ordinal": 67,
+   "rva": "0x4df4"
+  },
+  {
+   "name": "pthread_rwlock_init",
+   "ordinal": 68,
+   "rva": "0x4cec"
+  },
+  {
+   "name": "pthread_rwlock_rdlock",
+   "ordinal": 69,
+   "rva": "0x5004"
+  },
+  {
+   "name": "pthread_rwlock_timedrdlock",
+   "ordinal": 70,
+   "rva": "0x510c"
+  },
+  {
+   "name": "pthread_rwlock_timedwrlock",
+   "ordinal": 71,
+   "rva": "0x53cc"
+  },
+  {
+   "name": "pthread_rwlock_tryrdlock",
+   "ordinal": 72,
+   "rva": "0x5624"
+  },
+  {
+   "name": "pthread_rwlock_trywrlock",
+   "ordinal": 73,
+   "rva": "0x572c"
+  },
+  {
+   "name": "pthread_rwlock_unlock",
+   "ordinal": 74,
+   "rva": "0x5580"
+  },
+  {
+   "name": "pthread_rwlock_wrlock",
+   "ordinal": 75,
+   "rva": "0x524c"
+  },
+  {
+   "name": "pthread_rwlockattr_destroy",
+   "ordinal": 76,
+   "rva": "0x4f84"
+  },
+  {
+   "name": "pthread_rwlockattr_getpshared",
+   "ordinal": 77,
+   "rva": "0x4fb4"
+  },
+  {
+   "name": "pthread_rwlockattr_init",
+   "ordinal": 78,
+   "rva": "0x4f44"
+  },
+  {
+   "name": "pthread_rwlockattr_setpshared",
+   "ordinal": 79,
+   "rva": "0x4fdc"
+  },
+  {
+   "name": "pthread_self",
+   "ordinal": 80,
+   "rva": "0x2c80"
+  },
+  {
+   "name": "pthread_setcancelstate",
+   "ordinal": 81,
+   "rva": "0x17a0"
+  },
+  {
+   "name": "pthread_setcanceltype",
+   "ordinal": 82,
+   "rva": "0x1860"
+  },
+  {
+   "name": "pthread_setconcurrency",
+   "ordinal": 83,
+   "rva": "0x2af4"
+  },
+  {
+   "name": "pthread_setschedparam",
+   "ordinal": 84,
+   "rva": "0x5b3c"
+  },
+  {
+   "name": "pthread_setspecific",
+   "ordinal": 85,
+   "rva": "0x6c38"
+  },
+  {
+   "name": "pthread_spin_destroy",
+   "ordinal": 86,
+   "rva": "0x6618"
+  },
+  {
+   "name": "pthread_spin_init",
+   "ordinal": 87,
+   "rva": "0x6514"
+  },
+  {
+   "name": "pthread_spin_lock",
+   "ordinal": 88,
+   "rva": "0x66c4"
+  },
+  {
+   "name": "pthread_spin_trylock",
+   "ordinal": 89,
+   "rva": "0x6810"
+  },
+  {
+   "name": "pthread_spin_unlock",
+   "ordinal": 90,
+   "rva": "0x67a0"
+  },
+  {
+   "name": "pthread_testcancel",
+   "ordinal": 91,
+   "rva": "0x1920"
+  },
+  {
+   "name": "pthread_timechange_handler_np",
+   "ordinal": 92,
+   "rva": "0x3f4c"
+  },
+  {
+   "name": "pthread_win32_process_attach_np",
+   "ordinal": 93,
+   "rva": "0x3c38"
+  },
+  {
+   "name": "pthread_win32_process_detach_np",
+   "ordinal": 94,
+   "rva": "0x3de0"
+  },
+  {
+   "name": "pthread_win32_test_features_np",
+   "ordinal": 95,
+   "rva": "0x3f34"
+  },
+  {
+   "name": "pthread_win32_thread_attach_np",
+   "ordinal": 96,
+   "rva": "0x3e90"
+  },
+  {
+   "name": "pthread_win32_thread_detach_np",
+   "ordinal": 97,
+   "rva": "0x3e9c"
+  },
+  {
+   "name": "ptw32_get_exception_services_code",
+   "ordinal": 98,
+   "rva": "0x4b20"
+  },
+  {
+   "name": "ptw32_pop_cleanup",
+   "ordinal": 99,
+   "rva": "0x1b4c"
+  },
+  {
+   "name": "ptw32_push_cleanup",
+   "ordinal": 100,
+   "rva": "0x1b98"
+  },
+  {
+   "name": "sched_get_priority_max",
+   "ordinal": 101,
+   "rva": "0x59e4"
+  },
+  {
+   "name": "sched_get_priority_min",
+   "ordinal": 102,
+   "rva": "0x5a0c"
+  },
+  {
+   "name": "sched_getscheduler",
+   "ordinal": 103,
+   "rva": "0x5ca0"
+  },
+  {
+   "name": "sched_setscheduler",
+   "ordinal": 104,
+   "rva": "0x5c28"
+  },
+  {
+   "name": "sched_yield",
+   "ordinal": 105,
+   "rva": "0x5d00"
+  },
+  {
+   "name": "sem_close",
+   "ordinal": 106,
+   "rva": "0x63b4"
+  },
+  {
+   "name": "sem_destroy",
+   "ordinal": 107,
+   "rva": "0x5ea0"
+  },
+  {
+   "name": "sem_getvalue",
+   "ordinal": 108,
+   "rva": "0x632c"
+  },
+  {
+   "name": "sem_init",
+   "ordinal": 109,
+   "rva": "0x5dd8"
+  },
+  {
+   "name": "sem_open",
+   "ordinal": 110,
+   "rva": "0x639c"
+  },
+  {
+   "name": "sem_post",
+   "ordinal": 111,
+   "rva": "0x6190"
+  },
+  {
+   "name": "sem_post_multiple",
+   "ordinal": 112,
+   "rva": "0x6248"
+  },
+  {
+   "name": "sem_timedwait",
+   "ordinal": 113,
+   "rva": "0x60a4"
+  },
+  {
+   "name": "sem_trywait",
+   "ordinal": 114,
+   "rva": "0x5f64"
+  },
+  {
+   "name": "sem_unlink",
+   "ordinal": 115,
+   "rva": "0x63cc"
+  },
+  {
+   "name": "sem_wait",
+   "ordinal": 116,
+   "rva": "0x5ff0"
+  }
+ ],
+ "resources": [
+  {
+   "type": "RT_VERSION",
+   "name": "1",
+   "lang": 1033,
+   "size": 1036,
+   "file": "RT_VERSION_1_1033.bin"
+  }
+ ]
+}

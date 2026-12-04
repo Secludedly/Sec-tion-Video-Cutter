@@ -1,0 +1,19 @@
+/* FUN_0199b138 @ 0199b138  depth=1 */
+
+undefined4 FUN_0199b138(void)
+
+{
+  FUN_0199af9c(0x26,FUN_0199fb04);
+  FUN_0199af9c(0x27,FUN_019a2d7c);
+  FUN_0199af9c(0x28,FUN_019a2e2c);
+  FUN_0199af9c(0x29,FUN_019a5050);
+  FUN_0199af9c(0x2a,FUN_019a6638);
+  FUN_0199af9c(0x2b,FUN_019a744c);
+  FUN_0199af9c(0x2c,FUN_019a74bc);
+  FUN_0199af9c(0x2d,FUN_019a7f68);
+  FUN_0199af9c(0x2e,FUN_019a7124);
+  FUN_0199af9c(0x2f,&LAB_019a79e4);
+  return 0x26;
+}
+
+

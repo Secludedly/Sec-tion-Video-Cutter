@@ -1,0 +1,167 @@
+{
+ "file": "MsVc17.dll",
+ "size": 954368,
+ "sha256": "f32cca9c02555164071ee783e53726070c7ac4b97dcb5ae09ca6ab8842b354af",
+ "machine": "0x14c",
+ "timestamp": 1270798060,
+ "image_base": "0x10000000",
+ "entry_point_rva": "0xa25dc",
+ "subsystem": 2,
+ "linker": "6.0",
+ "sections": [
+  {
+   "name": ".text",
+   "rva": "0x1000",
+   "vsize": 695764,
+   "rawsize": 696320,
+   "entropy": 6.5
+  },
+  {
+   "name": ".rdata",
+   "rva": "0xab000",
+   "vsize": 144111,
+   "rawsize": 147456,
+   "entropy": 3.131
+  },
+  {
+   "name": ".data",
+   "rva": "0xcf000",
+   "vsize": 104884,
+   "rawsize": 81920,
+   "entropy": 4.705
+  },
+  {
+   "name": ".rsrc",
+   "rva": "0xe9000",
+   "vsize": 912,
+   "rawsize": 4096,
+   "entropy": 0.932
+  },
+  {
+   "name": ".reloc",
+   "rva": "0xea000",
+   "vsize": 17214,
+   "rawsize": 20480,
+   "entropy": 5.092
+  }
+ ],
+ "imports": {
+  "KERNEL32.dll": [
+   "QueryPerformanceCounter",
+   "QueryPerformanceFrequency",
+   "HeapAlloc",
+   "HeapFree",
+   "ExitProcess",
+   "TerminateProcess",
+   "GetCurrentProcess",
+   "EnterCriticalSection",
+   "LeaveCriticalSection",
+   "GetLastError",
+   "SetFilePointer",
+   "CloseHandle",
+   "GetFileType",
+   "CreateFileA",
+   "ReadFile",
+   "HeapReAlloc",
+   "WriteFile",
+   "GetLocalTime",
+   "GetCommandLineA",
+   "GetVersion",
+   "FlushFileBuffers",
+   "InitializeCriticalSection",
+   "DeleteCriticalSection",
+   "HeapDestroy",
+   "HeapCreate",
+   "VirtualFree",
+   "VirtualAlloc",
+   "GetProcAddress",
+   "GetModuleHandleA",
+   "SetHandleCount",
+   "GetStdHandle",
+   "GetStartupInfoA",
+   "InterlockedDecrement",
+   "InterlockedIncrement",
+   "SetStdHandle",
+   "GetCurrentThreadId",
+   "TlsSetValue",
+   "TlsAlloc",
+   "TlsFree",
+   "SetLastError",
+   "TlsGetValue",
+   "MultiByteToWideChar",
+   "GetStringTypeA",
+   "GetStringTypeW",
+   "RaiseException",
+   "SetEndOfFile",
+   "GetModuleFileNameA",
+   "FreeEnvironmentStringsA",
+   "FreeEnvironmentStringsW",
+   "WideCharToMultiByte",
+   "GetEnvironmentStrings",
+   "GetEnvironmentStringsW",
+   "GetCPInfo",
+   "LCMapStringA",
+   "LCMapStringW",
+   "RtlUnwind",
+   "GetACP",
+   "GetOEMCP",
+   "LoadLibraryA"
+  ]
+ },
+ "exports": [
+  {
+   "name": "?fnMsVc17@@YAHXZ",
+   "ordinal": 1,
+   "rva": "0x9fe40"
+  },
+  {
+   "name": "?nMsVc17@@3HA",
+   "ordinal": 2,
+   "rva": "0xe48a0"
+  },
+  {
+   "name": "get_num_src_buf",
+   "ordinal": 3,
+   "rva": "0x2b170"
+  },
+  {
+   "name": "get_src_data",
+   "ordinal": 4,
+   "rva": "0x292d0"
+  },
+  {
+   "name": "l_main",
+   "ordinal": 5,
+   "rva": "0x283f0"
+  },
+  {
+   "name": "lib17encode",
+   "ordinal": 6,
+   "rva": "0x2ad70"
+  },
+  {
+   "name": "lib17init",
+   "ordinal": 7,
+   "rva": "0x29340"
+  },
+  {
+   "name": "lib17uninit",
+   "ordinal": 8,
+   "rva": "0x2b180"
+  },
+  {
+   "name": "put_src_data",
+   "ordinal": 9,
+   "rva": "0x29280"
+  }
+ ],
+ "resources": [
+  {
+   "type": "RT_VERSION",
+   "name": "1",
+   "lang": 2052,
+   "size": 816,
+   "file": "RT_VERSION_1_2052.bin"
+  }
+ ]
+}
