@@ -8,6 +8,10 @@
 - Supports SDR, HDR, and all resolutions.
 - **NO ENCODING, SUPPORTS ALL VIDEO CODECS/FORMATS**
 
+<p align="center">
+  <img src="build_assets/SecVideoCutter_yEik0OqCoY.gif" alt="SecVideoCutter demonstration" width="850">
+</p>
+
 ## Original REA Content
 - Included in the ".DECOMPILED_REA_SOURCE" folder so you can build your own version.
 
