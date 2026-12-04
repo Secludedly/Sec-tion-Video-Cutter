@@ -5,10 +5,22 @@
 - Reverse engineered with REA & rebuilt with Claude Code.
 - Seek to any frame, mark the parts to keep or remove, then write to a new file.
 - Keeps all original video/audio/subtitle data, copied bit-for-bit.
+- Supports SDR, HDR, and all resolutions.
 - **NO ENCODING, SUPPORTS ALL VIDEO CODECS/FORMATS**
 
 ## Original REA Content
 - Included in the ".DECOMPILED_REA_SOURCE" folder so you can build your own version.
+
+## What does this program actually let me do?
+- Trim commercials from TV rips and downloaded streams, seamlessly.
+- Remove parts of videos that you don't want to share.
+- Clipping segments of video for social media.
+- Lower the filesize by removing unwanted footage and/or audio from a video.
+- Split a video in pieces to bypass filesize limits when uploading on certain platforms.
+- Create quick highlight compilations of events, from sports to gaming videos.
+- Trim security camera video to only save the piece of footage you want.
+- Cut footage as a base to create YouTube videos before importing it into your video editor.
+- Remove portions of a movie that bore you or do not feel necessary to keep.
 
 ## Running
 
