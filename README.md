@@ -85,7 +85,6 @@ secvc/core/   media.py (probe, keyframe index/locator), decoder.py (frame-exact 
               project.py (segments, undo, projects, EDL)
 secvc/ui/     mainwindow.py, timeline.py, frameview.py, export_dialog.py, convert.py (HDR preview),
               worker.py (background decode/index threads), theme.py
-tests/        test_export.py (bit-identical output check), test_seek.py, test_gui.py, ...
 ```
 
 ## Building the exe
